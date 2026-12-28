@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<style>
+  html, body { margin: 0; padding: 0; width: 100%; height: 100%; background: #000; overflow: hidden; }
+  #player { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
+  #player iframe { width: 100%; height: 100%; border: 0; display: block; }
+  #fallback { position: absolute; inset: 0; display: none; align-items: center; justify-content: center;
+              color: #d9d3c3; font: 14px sans-serif; text-align: center; padding: 16px; }
+</style>
+</head>
+<body>
+<div id="player"></div>
+<div id="fallback">Loading YouTube player…</div>
+<script>
+  /*
+   * Official YouTube IFrame Player API wrapper for the in-app player.
+   * The page is loaded inside a WebView with https://www.youtube.com as its base URL,
+   * so the embedded player runs on the official youtube.com origin. No video streams
+   * are extracted or downloaded; all playback is handled by YouTube's own player.
+   */
+  var player = null;
+  var ready = false;
+  var pendingCommand = null;
+  var currentVideoId = "__VIDEO_ID__";
+  var errorSent = false;
+
+  function notifyError(code) {
+    if (window.AndroidPlayer && AndroidPlayer.onError) AndroidPlayer.onError(String(code));
+  }
+
+  function post(method) {
+    if (errorSent) return;
+    if (!ready || !player) { pendingCommand = method; return; }
+    try {
+      if (method === "play") player.playVideo();
+      else if (method === "pause") player.pauseVideo();
+      else if (method === "mute") player.mute();
+      else if (method === "unmute") player.unMute();
+      else if (method === "stop") player.stopVideo();
+      else if (method.indexOf("seek:") === 0) player.seekTo(parseFloat(method.substring(5)), true);
+      else if (method.indexOf("volume:") === 0) {
+        var v = parseFloat(method.substring(7));
+        player.setVolume(v);
+        if (v > 0) player.unMute();
+      }
+    } catch (e) { notifyError(-1); }
+  }
+
+  function onYouTubeIframeAPIReady() {
+    try {
+      player = new YT.Player('player', {
+        width: '100%',
+        height: '100%',
+        videoId: currentVideoId,
+        playerVars: {
+          playsinline: 1,
+          rel: 0,
+          controls: 0,
+          modestbranding: 1,
+          fs: 0,
+          iv_load_policy: 3,
+          disablekb: 1,
+          enablejsapi: 1,
+          origin: 'https://www.youtube.com'
+        },
+        events: {
+          'onReady': function (e) {
+            ready = true;
+            try {
+              var data = player.getVideoData ? player.getVideoData() : null;
+              if (data && data.errorCode) { errorSent = true; notifyError(data.errorCode); return; }
+              if (window.AndroidPlayer && AndroidPlayer.onReady) AndroidPlayer.onReady(player.getDuration() || 0);
+            } catch (err) {}
+            if (pendingCommand) { var c = pendingCommand; pendingCommand = null; post(c); }
+          },
+          'onStateChange': function (e) {
+            try { if (window.AndroidPlayer && AndroidPlayer.onState) AndroidPlayer.onState(e.data); } catch (err) {}
+            try {
+              if (window.AndroidPlayer && AndroidPlayer.onTime) {
+                AndroidPlayer.onTime(player.getCurrentTime() || 0, player.getDuration() || 0);
+              }
+            } catch (err) {}
+          },
+          'onError': function (e) {
+            errorSent = true;
+            notifyError(e.data);
+          }
+        }
+      });
+      document.getElementById('fallback').style.display = 'none';
+    } catch (e) {
+      notifyError(-1);
+    }
+  }
+
+  // If the IFrame API script cannot load (offline / blocked), report an error after a timeout.
+  setTimeout(function () {
+    if (!ready && !errorSent && !(window.YT && window.YT.Player)) {
+      notifyError(-3);
+    }
+  }, 12000);
+
+  setInterval(function () {
+    if (ready && player && typeof player.getCurrentTime === 'function' && !errorSent) {
+      try {
+        var t = player.getCurrentTime() || 0;
+        var d = player.getDuration() || 0;
+        var f = player.getVideoLoadedFraction ? (player.getVideoLoadedFraction() || 0) : 0;
+        if (window.AndroidPlayer && AndroidPlayer.onTime) AndroidPlayer.onTime(t, d);
+        if (window.AndroidPlayer && AndroidPlayer.onBuffer) AndroidPlayer.onBuffer(f);
+      } catch (err) {}
+    }
+  }, 500);
+</script>
+<script src="https://www.youtube.com/iframe_api"></script>
+</body>
+</html>

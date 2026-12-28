@@ -1,0 +1,5104 @@
+{
+ "meta": {
+  "gameVersion": "1.7",
+  "contentVersion": "academy-2026-12-28",
+  "lastUpdated": "2026-12-28",
+  "sources": [
+   "Endfield Talos Wiki (https://endfield.wiki.gg) — Cargo tables Items, Enemies, Facilities and wiki pages, reviewed 2026-12-28",
+   "Arknights: Endfield official game menus and item descriptions — © Gryphline / Hypergryph",
+   "Community wiki text is CC BY-SA 4.0; game names, trademarks and referenced artwork remain © Gryphline / Hypergryph. No game artwork is bundled in this public build."
+  ],
+  "disclaimer": {
+   "en": "Item uses and rates reflect game version 1.7 as reviewed on 2026-12-28. Always compare against the live client after updates.",
+   "fa": "کاربرد اقلام و نرخ‌ها بازتاب نسخهٔ ۱٫۷ بازی در تاریخ ۲۰۲۶-۱۲-۲۸ هستند. پس از به‌روزرسانی‌ها همیشه با کلاینت زندهٔ بازی مقایسه کنید."
+  }
+ },
+ "items": [
+  {
+   "id": "origeometry",
+   "name": "Origeometry",
+   "nameFa": "اوریجئومتری",
+   "category": "currency",
+   "rarity": 6,
+   "wikiType": "Currencies",
+   "icon": "guides/items/origeometry.webp",
+   "assetStatus": "not_bundled",
+   "summary": {
+    "en": "The premium currency purchased with real money; the only currency that converts directly into both Oroberyl and Arsenal Tickets.",
+    "fa": "ارز پرمیوم که با پول واقعی خریداری می‌شود و تنها ارزی است که مستقیماً به Oroberyl و Arsenal Ticket تبدیل می‌شود."
+   },
+   "use": {
+    "en": "1 Origeometry converts to 75 Oroberyl or 25 Arsenal Tickets. It can also unlock the Protocol Pass upgrade, but spending it on Sanity refills is inefficient.",
+    "fa": "هر 1 اوریجئومتری به 75 Oroberyl یا 25 Arsenal Ticket تبدیل می‌شود. همچنین ارتقای Protocol Pass را باز می‌کند، اما خرج‌کردن آن برای شارژ Sanity به‌صرفه نیست."
+   },
+   "relatedLessons": [
+    "currencies_quotas",
+    "headhunting_rates",
+    "weapon_gacha",
+    "credit_store_priority"
+   ],
+   "sourcePage": "Origeometry",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Origeometry",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "oroberyl",
+   "name": "Oroberyl",
+   "nameFa": "اوروبریل",
+   "category": "currency",
+   "rarity": 6,
+   "wikiType": "Currencies",
+   "icon": "guides/items/oroberyl.webp",
+   "assetStatus": "not_bundled",
+   "summary": {
+    "en": "The main Headhunting currency, earned from missions, events, the Protocol Pass and Origeometry conversion.",
+    "fa": "ارز اصلی Headhunting که از مأموریت‌ها، رویدادها، Protocol Pass و تبدیل Origeometry به دست می‌آید."
+   },
+   "use": {
+    "en": "One Headhunting pull costs 500 Oroberyl. Keep a reserve for banners you actually want instead of spending it on stamina.",
+    "fa": "هر پول Headhunting 500 Oroberyl هزینه دارد. به‌جای خرج‌کردن برای استقامت، برای بنرهایی که واقعاً می‌خواهید ذخیره کنید."
+   },
+   "relatedLessons": [
+    "headhunting_rates",
+    "banners_planning",
+    "pull_planning_math"
+   ],
+   "sourcePage": "Oroberyl",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Oroberyl",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "basic_hh_permit",
+   "name": "Basic HH Permit",
+   "nameFa": "مجوز پایهٔ Headhunting",
+   "category": "permit",
+   "rarity": 6,
+   "wikiType": "Headhunting",
+   "icon": "guides/items/basic_hh_permit.webp",
+   "assetStatus": "not_bundled",
+   "summary": {
+    "en": "A single-pull Headhunting permit for Basic Headhunting, the permanent standard banner.",
+    "fa": "مجوز تک‌پولی Headhunting برای بنر پایه (استاندارد دائمی)."
+   },
+   "use": {
+    "en": "Use it on Basic Headhunting only; it cannot be spent on Chartered, RE-Factor or other limited banners.",
+    "fa": "فقط در Basic Headhunting مصرف می‌شود و برای بنرهای Chartered، RE-Factor یا سایر بنرهای محدود قابل استفاده نیست."
+   },
+   "relatedLessons": [
+    "permits_guide",
+    "banners_planning"
+   ],
+   "sourcePage": "Basic HH Permit",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Basic_HH_Permit",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "chartered_hh_permit",
+   "name": "Chartered HH Permit",
+   "nameFa": "مجوز Chartered Headhunting",
+   "category": "permit",
+   "rarity": 6,
+   "wikiType": "Headhunting",
+   "icon": "guides/items/chartered_hh_permit.webp",
+   "assetStatus": "not_bundled",
+   "summary": {
+    "en": "The standard single-pull permit for Chartered Headhunting and RE-Factor Headhunting. It does not expire.",
+    "fa": "مجوز تک‌پولی استاندارد Chartered Headhunting و RE-Factor Headhunting که منقضی نمی‌شود."
+   },
+   "use": {
+    "en": "Buy it in the Bond Quota Exchange (25 Bond Quota) or earn it from events. The separate Limited-time Chartered HH Permit is the one that expires with a named banner.",
+    "fa": "آن را در تبادل سهمیهٔ پیوند (25 Bond Quota) بخرید یا از رویدادها به دست آورید. «مجوز زمان‌دار Chartered» جداگانه است و با پایان بنر نام‌برده منقضی می‌شود."
+   },
+   "relatedLessons": [
+    "permits_guide",
+    "banners_planning"
+   ],
+   "sourcePage": "Chartered HH Permit",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Chartered_HH_Permit",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "chartered_hh_ten_permit",
+   "name": "Chartered HH-10×Permit",
+   "nameFa": "مجوز 10تایی Chartered",
+   "category": "permit",
+   "rarity": 6,
+   "wikiType": "Headhunting",
+   "icon": "guides/items/chartered_hh_ten_permit.webp",
+   "assetStatus": "not_bundled",
+   "summary": {
+    "en": "A ten-pull permit for Chartered Headhunting, obtained from exploring and gathering.",
+    "fa": "مجوز ده‌پولی Chartered Headhunting که از کاوش و جمع‌آوری به دست می‌آید."
+   },
+   "use": {
+    "en": "One permit performs 10 pulls on Chartered Headhunting and counts toward the 80-pull 6★ pity and the 120-pull featured guarantee like normal pulls.",
+    "fa": "هر مجوز 10 پول در Chartered Headhunting انجام می‌دهد و مانند پول‌های عادی در پیتی 80 پولی 6ستاره و تضمین 120 پولی اپراتور ویژه شمرده می‌شود."
+   },
+   "relatedLessons": [
+    "banners_planning",
+    "permits_guide"
+   ],
+   "sourcePage": "Chartered HH-10×Permit",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Chartered_HH-10%C3%97Permit",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "new_horizons_hh_ten_permit",
+   "name": "New Horizons HH-10×Permit",
+   "nameFa": "مجوز 10تایی New Horizons",
+   "category": "permit",
+   "rarity": 6,
+   "wikiType": "Headhunting",
+   "icon": "guides/items/new_horizons_hh_ten_permit.webp",
+   "assetStatus": "not_bundled",
+   "summary": {
+    "en": "Free ten-pull permits for the beginner New Horizons Headhunting banner.",
+    "fa": "مجوزهای 10پولی رایگان برای بنر مبتدیان New Horizons."
+   },
+   "use": {
+    "en": "They cost no Oroberyl and are limited to 40 total pulls on New Horizons, which guarantees a standard 6★ operator.",
+    "fa": "هزینهٔ Oroberyl ندارند و مجموعاً تا 40 پول در New Horizons محدودند که یک اپراتور 6ستارهٔ استاندارد را تضمین می‌کند."
+   },
+   "relatedLessons": [
+    "first_steps",
+    "permits_guide",
+    "banners_planning"
+   ],
+   "sourcePage": "New Horizons HH-10×Permit",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/New_Horizons_HH-10%C3%97Permit",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "headhunting_dossier",
+   "name": "Headhunting Dossier",
+   "nameFa": "پروندهٔ Headhunting",
+   "category": "permit",
+   "rarity": 6,
+   "wikiType": "Headhunting",
+   "icon": "guides/items/headhunting_dossier.webp",
+   "assetStatus": "not_bundled",
+   "summary": {
+    "en": "A reward after 60 pulls on a Chartered banner. The first headhunt on the next Chartered banner consumes it to perform a free 10-pull.",
+    "fa": "پاداشی پس از 60 پول در یک بنر Chartered. نخستین پول در بنر Chartered بعدی آن را برای یک 10پول رایگان مصرف می‌کند."
+   },
+   "use": {
+    "en": "That 10-pull is treated as a normal 10-pull: it advances guarantee counters and benefits from soft pity. Do not expect it to work on Basic or RE-Factor banners.",
+    "fa": "آن 10پول مانند 10پول عادی است: شمارنده‌های تضمین را جلو می‌برد و از پیتی نرم بهره می‌برد. انتظار مصرف آن در بنرهای Basic یا RE-Factor را نداشته باشید."
+   },
+   "relatedLessons": [
+    "banners_planning",
+    "banners_planning"
+   ],
+   "sourcePage": "Headhunting Dossier",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Headhunting_Dossier",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "arsenal_ticket",
+   "name": "Arsenal Ticket",
+   "nameFa": "بلیت Arsenal",
+   "category": "currency",
+   "rarity": 6,
+   "wikiType": "Currencies",
+   "icon": "guides/items/arsenal_ticket.webp",
+   "assetStatus": "not_bundled",
+   "summary": {
+    "en": "The weapon-gacha currency used for Arsenal Issues and direct weapon purchases in the Arsenal Exchange.",
+    "fa": "ارز گاچای سلاح برای Issueهای Arsenal و خرید مستقیم سلاح در Arsenal Exchange."
+   },
+   "use": {
+    "en": "An Issue of 10 weapons costs 1,980 Arsenal Tickets or an Issue Cert; direct purchases cost 20 for 4★, 400 for 5★ and 2,480 for 6★ weapons.",
+    "fa": "هر Issue ده‌سلاحی 1980 بلیت یا یک Issue Cert هزینه دارد؛ خرید مستقیم 4ستاره 20، 5ستاره 400 و 6ستاره 2480 بلیت است."
+   },
+   "relatedLessons": [
+    "weapon_gacha",
+    "arsenal_exchange_guide"
+   ],
+   "sourcePage": "Arsenal Ticket",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Arsenal_Ticket",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "aic_quota",
+   "name": "AIC Quota",
+   "nameFa": "سهمیهٔ AIC",
+   "category": "currency",
+   "rarity": 4,
+   "wikiType": "Currencies",
+   "icon": "guides/items/aic_quota.webp",
+   "assetStatus": "not_bundled",
+   "summary": {
+    "en": "A quota token earned from first-time operator acquisitions (+30), Arsenal Issue weapons (+10 for 5★, +50 for 6★), excess operator tokens and Arms OC containers.",
+    "fa": "توکن سهمیه‌ای که از نخستین به‌دست‌آوردن اپراتور (+30)، سلاح‌های Issue در Arsenal (+10 برای 5ستاره، +50 برای 6ستاره)، توکن‌های اضافهٔ اپراتور و جعبه‌های Arms OC به دست می‌آید."
+   },
+   "use": {
+    "en": "Spend it in the AIC Quota Exchange on progression materials, Protodisk, Cast Die and limited permits; check stock resets before buying.",
+    "fa": "آن را در تبادل سهمیهٔ AIC برای متریال‌های پیشرفت، Protodisk، Cast Die و مجوزهای محدود خرج کنید و پیش از خرید به تازه‌سازی موجودی دقت کنید."
+   },
+   "relatedLessons": [
+    "currencies_quotas",
+    "quota_exchange_guide",
+    "shops_acquisition"
+   ],
+   "sourcePage": "AIC Quota",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/AIC_Quota",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "bond_quota",
+   "name": "Bond Quota",
+   "nameFa": "سهمیهٔ پیوند",
+   "category": "currency",
+   "rarity": 5,
+   "wikiType": "Currencies",
+   "icon": "guides/items/bond_quota.webp",
+   "assetStatus": "not_bundled",
+   "summary": {
+    "en": "A quota earned from duplicate operators: 50 for a duplicate 6★ and 10 for a duplicate 5★.",
+    "fa": "سهمیه‌ای که از اپراتورهای تکراری به دست می‌آید: 50 برای 6ستارهٔ تکراری و 10 برای 5ستارهٔ تکراری."
+   },
+   "use": {
+    "en": "Exchange it in the Bond Quota shop for operator-focused progression items, especially rare promotion and skill materials.",
+    "fa": "آن را در فروشگاه Bond Quota برای اقلام پیشرفت اپراتور، به‌ویژه متریال‌های کمیاب ارتقا و مهارت، خرج کنید."
+   },
+   "relatedLessons": [
+    "currencies_quotas",
+    "quota_exchange_guide",
+    "shops_acquisition"
+   ],
+   "sourcePage": "Bond Quota",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Bond_Quota",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "endpoint_quota",
+   "name": "Endpoint Quota",
+   "nameFa": "سهمیهٔ Endpoint",
+   "category": "currency",
+   "rarity": 6,
+   "wikiType": "Currencies",
+   "icon": "guides/items/endpoint_quota.webp",
+   "assetStatus": "not_bundled",
+   "summary": {
+    "en": "A rare quota used in the Endpoint Quota Exchange, including high-value weapon and operator items.",
+    "fa": "سهمیه‌ای کمیاب برای تبادل Endpoint که شامل اقلام ارزشمند سلاح و اپراتور می‌شود."
+   },
+   "use": {
+    "en": "All current Endpoint Quota Exchange goods cost 20 each, including the 6★ weapon offer when available; save it for high-impact purchases.",
+    "fa": "همهٔ کالاهای فعلی تبادل Endpoint هرکدام 20 هزینه دارند، از جمله پیشنهاد سلاح 6ستاره در صورت وجود؛ آن را برای خریدهای پرارزش نگه دارید."
+   },
+   "relatedLessons": [
+    "shops_acquisition",
+    "quota_exchange_guide",
+    "weapon_gacha"
+   ],
+   "sourcePage": "Endpoint Quota",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Endpoint_Quota",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "t_creds",
+   "name": "T-Creds",
+   "nameFa": "T-Creds",
+   "category": "currency",
+   "rarity": 4,
+   "wikiType": "Currencies",
+   "icon": "guides/items/t_creds.webp",
+   "assetStatus": "not_bundled",
+   "summary": {
+    "en": "The basic upgrade currency used across operator and weapon progression.",
+    "fa": "ارز پایهٔ ارتقا که در پیشرفت اپراتور و سلاح به کار می‌رود."
+   },
+   "use": {
+    "en": "Earned from Protocol Spaces, daily missions and AIC trading; spent on levels, promotions, skills and tuning.",
+    "fa": "از Protocol Spaceها، مأموریت‌های روزانه و تجارت AIC به دست می‌آید و برای سطح، ارتقا، مهارت و تیون خرج می‌شود."
+   },
+   "relatedLessons": [
+    "currencies_quotas",
+    "progression_materials",
+    "credit_store_priority"
+   ],
+   "sourcePage": "T-Creds",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/T-Creds",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "credits",
+   "name": "Credits",
+   "nameFa": "کردیت",
+   "category": "currency",
+   "rarity": 4,
+   "wikiType": "Currencies",
+   "icon": "guides/items/credits.webp",
+   "assetStatus": "not_bundled",
+   "summary": {
+    "en": "The daily Credit Store currency used for discounted progression materials and stock refreshes.",
+    "fa": "ارز روزانهٔ Credit Store برای متریال‌های پیشرفت با تخفیف و تازه‌سازی موجودی."
+   },
+   "use": {
+    "en": "Only 300 unspent Credits carry over to the next day. Spend the rest before daily reset on useful materials.",
+    "fa": "فقط 300 کردیت مصرف‌نشده به روز بعد منتقل می‌شود؛ باقی را پیش از ریست روزانه برای متریال‌های کاربردی خرج کنید."
+   },
+   "relatedLessons": [
+    "credit_store_priority",
+    "shops_acquisition",
+    "currencies_quotas"
+   ],
+   "sourcePage": "Credits",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Credits",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "sanity",
+   "name": "Sanity",
+   "nameFa": "Sanity",
+   "category": "currency",
+   "rarity": 6,
+   "wikiType": "Sanity",
+   "icon": "guides/items/sanity.webp",
+   "assetStatus": "not_bundled",
+   "summary": {
+    "en": "The stamina resource required to claim rewards from Protocol Spaces and similar stages.",
+    "fa": "منبع استقامت لازم برای دریافت پاداش Protocol Spaceها و مراحل مشابه."
+   },
+   "use": {
+    "en": "It regenerates over time up to a cap. Refilling with Origeometry is expensive and should be reserved for urgent late-game pushes.",
+    "fa": "با گذر زمان تا سقف مشخصی بازیابی می‌شود. شارژ آن با Origeometry گران است و باید برای فشارهای فوری پایان‌بازی نگه داشته شود."
+   },
+   "relatedLessons": [
+    "exploration_regions",
+    "daily_routine",
+    "credit_store_priority"
+   ],
+   "sourcePage": "Sanity",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Sanity",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "valley_stock_bill",
+   "name": "Valley Stock Bill",
+   "nameFa": "Stock Bill والی",
+   "category": "currency",
+   "rarity": 5,
+   "wikiType": "Currencies",
+   "icon": "guides/items/valley_stock_bill.webp",
+   "assetStatus": "not_bundled",
+   "summary": {
+    "en": "Valley IV's regional currency, issued under the Band Accord and accepted at the Valley Stock Redistribution terminal.",
+    "fa": "ارز منطقه‌ای Valley IV که در پایانهٔ بازتوزیع موجودی والی پذیرفته می‌شود."
+   },
+   "use": {
+    "en": "Redeem it for Valley IV goods and regional development. It does not work in Wuling.",
+    "fa": "آن را برای کالاهای Valley IV و توسعهٔ منطقه‌ای مصرف کنید؛ در وولینگ کاربرد ندارد."
+   },
+   "relatedLessons": [
+    "regional_stock_bills",
+    "shops_acquisition",
+    "valley_iv_guide"
+   ],
+   "sourcePage": "Valley Stock Bill",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Valley_Stock_Bill",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "wuling_stock_bill",
+   "name": "Wuling Stock Bill",
+   "nameFa": "Stock Bill وولینگ",
+   "category": "currency",
+   "rarity": 5,
+   "wikiType": "Currencies",
+   "icon": "guides/items/wuling_stock_bill.webp",
+   "assetStatus": "not_bundled",
+   "summary": {
+    "en": "Wuling's regional currency, accepted at the Wuling Stock Redistribution terminal.",
+    "fa": "ارز منطقه‌ای وولینگ که در پایانهٔ بازتوزیع موجودی وولینگ پذیرفته می‌شود."
+   },
+   "use": {
+    "en": "Use it for Wuling goods and high-level gear artificing; it is separate from Valley IV's bills.",
+    "fa": "آن را برای کالاهای وولینگ و artificing تجهیزات سطح بالا به کار ببرید؛ از Stock Bill والی جداست."
+   },
+   "relatedLessons": [
+    "regional_stock_bills",
+    "wuling_blight_guide",
+    "shops_acquisition"
+   ],
+   "sourcePage": "Wuling Stock Bill",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Wuling_Stock_Bill",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "talosite",
+   "name": "Talosite",
+   "nameFa": "Talosite",
+   "category": "currency",
+   "rarity": 5,
+   "wikiType": "Currencies",
+   "icon": "guides/items/talosite.webp",
+   "assetStatus": "not_bundled",
+   "summary": {
+    "en": "A collectible currency found in areas added since the Homecoming version, such as Yinglung Pass, North Wuling Exclusion Zone and the Snowy Forest.",
+    "fa": "ارز جمع‌کردنی در مناطقی که از نسخهٔ Homecoming اضافه شده‌اند، مانند گردنهٔ یینگ‌لونگ، منطقهٔ محروم شمالی وولینگ و جنگل برفی."
+   },
+   "use": {
+    "en": "A white Talosite gives 1 and a blue one gives 3. Spend it at the Talosite Exchange (unlocked at Yinglung Pass) on supplies, gear templates, ornaments, camera poses and vinyls.",
+    "fa": "Talosite سفید 1 و آبی 3 می‌دهد. آن را در تبادل Talosite (بازشده در گردنهٔ یینگ‌لونگ) برای ملزومات، قالب تجهیزات، تزئینات، حالت‌های دوربین و وینیل خرج کنید."
+   },
+   "relatedLessons": [
+    "currencies_quotas",
+    "exploration_checklist",
+    "shops_acquisition"
+   ],
+   "sourcePage": "Talosite",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Talosite",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "wuling_artificing_catalyst",
+   "name": "Wuling Artificing Catalyst",
+   "nameFa": "کاتالیست artificing وولینگ",
+   "category": "currency",
+   "rarity": 5,
+   "wikiType": "Currencies",
+   "icon": "guides/items/wuling_artificing_catalyst.webp",
+   "assetStatus": "not_bundled",
+   "summary": {
+    "en": "A Wuling-region material used to perform artificing on Wuling gear pieces.",
+    "fa": "متریال منطقهٔ وولینگ برای انجام artificing روی تکه‌های تجهیزات وولینگ."
+   },
+   "use": {
+    "en": "Buy it from the Wuling Stock Redistribution terminal or earn it from terminal upgrade rewards.",
+    "fa": "آن را از پایانهٔ بازتوزیع موجودی وولینگ بخرید یا از پاداش‌های ارتقای پایانه به دست آورید."
+   },
+   "relatedLessons": [
+    "regional_stock_bills",
+    "gear_crafting_etching",
+    "wuling_blight_guide"
+   ],
+   "sourcePage": "Wuling Artificing Catalyst",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Wuling_Artificing_Catalyst",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "valley_engraving_permit",
+   "name": "Valley Engraving Permit",
+   "nameFa": "مجوز حکاکی والی",
+   "category": "permit",
+   "rarity": 5,
+   "wikiType": "Engraving Permit",
+   "icon": "guides/items/valley_engraving_permit.webp",
+   "assetStatus": "not_bundled",
+   "summary": {
+    "en": "A Valley IV engraving permit bought from the Valley Stock Redistribution store or its terminal upgrades.",
+    "fa": "مجوز حکاکی والی که از فروشگاه بازتوزیع موجودی Valley IV یا ارتقاهای پایانهٔ آن خریداری می‌شود."
+   },
+   "use": {
+    "en": "Stock it only when you plan to engrave gear: permits are region-locked and cannot be used in Wuling.",
+    "fa": "فقط وقتی قصد حکاکی تجهیزات را دارید آن را تهیه کنید: مجوزها به منطقه محدودند و در وولینگ کاربرد ندارند."
+   },
+   "relatedLessons": [
+    "gear_crafting_etching",
+    "regional_stock_bills"
+   ],
+   "sourcePage": "Valley Engraving Permit",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Valley_Engraving_Permit",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "coolant_gel",
+   "name": "Coolant Gel",
+   "nameFa": "ژل خنک‌کننده",
+   "category": "currency",
+   "rarity": 5,
+   "wikiType": "Currencies",
+   "icon": "guides/items/coolant_gel.webp",
+   "assetStatus": "not_bundled",
+   "summary": {
+    "en": "A resource used to guarantee a successful Essence Etch.",
+    "fa": "منبعی برای تضمین موفقیت در Essence Etch."
+   },
+   "use": {
+    "en": "Save it for higher-tier etches, whose success chances are extremely low; lower tiers can often be attempted with essences alone.",
+    "fa": "آن را برای حکاکی‌های ردهٔ بالاتر که شانس موفقیتشان بسیار پایین است نگه دارید؛ رده‌های پایین‌تر را می‌توان اغلب فقط با اسنس‌ها امتحان کرد."
+   },
+   "relatedLessons": [
+    "gear_crafting_etching",
+    "currencies_quotas"
+   ],
+   "sourcePage": "Coolant Gel",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Coolant_Gel",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "elementary_combat_record",
+   "name": "Elementary Combat Record",
+   "nameFa": "رکورد رزمی ابتدایی",
+   "category": "material",
+   "rarity": 1,
+   "wikiType": "Progression Materials",
+   "icon": "guides/items/elementary_combat_record.webp",
+   "assetStatus": "not_bundled",
+   "summary": {
+    "en": "The smallest operator EXP book (200 EXP), used for levels 1 to 60.",
+    "fa": "کوچک‌ترین کتاب تجربهٔ اپراتور برای سطح 1 تا 60 (200 تجربه)."
+   },
+   "use": {
+    "en": "Feed it to new operators during early leveling; higher tiers give far more EXP per item once available.",
+    "fa": "در سطح‌های ابتدایی به اپراتورهای تازه بدهید؛ پس از دسترسی به رده‌های بالاتر، تجربهٔ هر قلم بسیار بیشتر می‌شود."
+   },
+   "relatedLessons": [
+    "progression_materials",
+    "operator_progression",
+    "operator_progression"
+   ],
+   "sourcePage": "Elementary Combat Record",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Elementary_Combat_Record",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "intermediate_combat_record",
+   "name": "Intermediate Combat Record",
+   "nameFa": "رکورد رزمی میانی",
+   "category": "material",
+   "rarity": 2,
+   "wikiType": "Progression Materials",
+   "icon": "guides/items/intermediate_combat_record.webp",
+   "assetStatus": "not_bundled",
+   "summary": {
+    "en": "The mid-tier operator EXP book (1,000 EXP) for levels 1 to 60.",
+    "fa": "کتاب تجربهٔ میان‌ردهٔ اپراتور (1000 تجربه) برای سطح 1 تا 60."
+   },
+   "use": {
+    "en": "Use it when Elementary books would take too many slots; both become useless once the operator reaches level 61.",
+    "fa": "وقتی کتاب‌های ابتدایی برای رسیدن به هدف کافی نیستند مصرف کنید؛ هر دو پس از سطح 61 بی‌اثر می‌شوند."
+   },
+   "relatedLessons": [
+    "progression_materials",
+    "operator_progression"
+   ],
+   "sourcePage": "Intermediate Combat Record",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Intermediate_Combat_Record",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "advanced_combat_record",
+   "name": "Advanced Combat Record",
+   "nameFa": "رکورد رزمی پیشرفته",
+   "category": "material",
+   "rarity": 3,
+   "wikiType": "Progression Materials",
+   "icon": "guides/items/advanced_combat_record.webp",
+   "assetStatus": "not_bundled",
+   "summary": {
+    "en": "The highest-tier operator EXP book (10,000 EXP) for levels 1 to 60.",
+    "fa": "بالاترین ردهٔ کتاب تجربهٔ اپراتور (10000 تجربه) برای سطح 1 تا 60."
+   },
+   "use": {
+    "en": "Best EXP per item for the 1–60 range; stop using Combat Records and switch to Cognitive Carriers at level 61.",
+    "fa": "بهترین تجربه به ازای هر قلم در بازهٔ 1 تا 60؛ در سطح 61 مصرف رکوردهای رزمی را متوقف و به حامل‌های شناختی روی بیاورید."
+   },
+   "relatedLessons": [
+    "progression_materials",
+    "operator_progression",
+    "team_building"
+   ],
+   "sourcePage": "Advanced Combat Record",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Advanced_Combat_Record",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "elementary_cognitive_carrier",
+   "name": "Elementary Cognitive Carrier",
+   "nameFa": "حامل شناختی ابتدایی",
+   "category": "material",
+   "rarity": 4,
+   "wikiType": "Progression Materials",
+   "icon": "guides/items/elementary_cognitive_carrier.webp",
+   "assetStatus": "not_bundled",
+   "summary": {
+    "en": "An operator EXP item (1,000 EXP) for levels 61 to 90.",
+    "fa": "قلم تجربهٔ اپراتور (1000 تجربه) برای سطح 61 تا 90."
+   },
+   "use": {
+    "en": "Combat Records no longer work after level 60; use Cognitive Carriers for the final 30 levels.",
+    "fa": "رکوردهای رزمی پس از سطح 60 کار نمی‌کنند؛ برای 30 سطح پایانی از حامل‌های شناختی استفاده کنید."
+   },
+   "relatedLessons": [
+    "progression_materials",
+    "operator_progression",
+    "operator_progression"
+   ],
+   "sourcePage": "Elementary Cognitive Carrier",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Elementary_Cognitive_Carrier",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "advanced_cognitive_carrier",
+   "name": "Advanced Cognitive Carrier",
+   "nameFa": "حامل شناختی پیشرفته",
+   "category": "material",
+   "rarity": 5,
+   "wikiType": "Progression Materials",
+   "icon": "guides/items/advanced_cognitive_carrier.webp",
+   "assetStatus": "not_bundled",
+   "summary": {
+    "en": "The high-tier operator EXP item (10,000 EXP) for levels 61 to 90.",
+    "fa": "قلم تجربهٔ ردهٔ بالای اپراتور (10000 تجربه) برای سطح 61 تا 90."
+   },
+   "use": {
+    "en": "Use Advanced Carriers for the 61–90 range to save T-Creds and inventory space compared with lower tiers.",
+    "fa": "برای بازهٔ 61 تا 90 از حامل پیشرفته استفاده کنید تا در T-Creds و فضای انبار صرفه‌جویی شود."
+   },
+   "relatedLessons": [
+    "progression_materials",
+    "operator_progression"
+   ],
+   "sourcePage": "Advanced Cognitive Carrier",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Advanced_Cognitive_Carrier",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "protoprism",
+   "name": "Protoprism",
+   "nameFa": "پروتوپریسم",
+   "category": "material",
+   "rarity": 3,
+   "wikiType": "Progression Materials",
+   "icon": "guides/items/protoprism.webp",
+   "assetStatus": "not_bundled",
+   "summary": {
+    "en": "The entry-level operator skill upgrade material.",
+    "fa": "متریال آغازین ارتقای مهارت اپراتور."
+   },
+   "use": {
+    "en": "Used for early skill ranks (up to the first skill cap); farm it from Skill Up Protocol Spaces when you start raising skills.",
+    "fa": "برای رده‌های اولیهٔ مهارت مصرف می‌شود؛ هنگام شروع ارتقای مهارت‌ها آن را از Protocol Space نوع Skill Up فارم کنید."
+   },
+   "relatedLessons": [
+    "progression_materials",
+    "operator_progression",
+    "promotion_talent_potential"
+   ],
+   "sourcePage": "Protoprism",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Protoprism",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "protohedron",
+   "name": "Protohedron",
+   "nameFa": "پروتوهدرون",
+   "category": "material",
+   "rarity": 4,
+   "wikiType": "Progression Materials",
+   "icon": "guides/items/protohedron.webp",
+   "assetStatus": "not_bundled",
+   "summary": {
+    "en": "The mid-tier operator skill upgrade material.",
+    "fa": "متریال میان‌ردهٔ ارتقای مهارت اپراتور."
+   },
+   "use": {
+    "en": "Needed after early ranks and before high-tier skill training; check the skill rank costs before spending Sanity.",
+    "fa": "پس از رده‌های اولیه و پیش از آموزش ردهٔ بالای مهارت لازم است؛ پیش از خرج Sanity هزینهٔ رده‌های مهارت را ببینید."
+   },
+   "relatedLessons": [
+    "progression_materials",
+    "promotion_talent_potential"
+   ],
+   "sourcePage": "Protohedron",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Protohedron",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "protodisk",
+   "name": "Protodisk",
+   "nameFa": "پروتودیسه",
+   "category": "material",
+   "rarity": 3,
+   "wikiType": "Progression Materials",
+   "icon": "guides/items/protodisk.webp",
+   "assetStatus": "not_bundled",
+   "summary": {
+    "en": "Promotion material for E1 and E2 (level caps 20 and 40).",
+    "fa": "متریال ارتقا برای E1 و E2 (سقف سطح 20 و 40)."
+   },
+   "use": {
+    "en": "Farm it in Promotions Protocol Space. It is only used for the first two promotions, so do not over-farm.",
+    "fa": "آن را در Protocol Space نوع Promotions فارم کنید؛ فقط برای دو ارتقای اول مصرف می‌شود، پس بیش از نیاز فارم نکنید."
+   },
+   "relatedLessons": [
+    "progression_materials",
+    "operator_progression",
+    "promotion_talent_potential"
+   ],
+   "sourcePage": "Protodisk",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Protodisk",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "protoset",
+   "name": "Protoset",
+   "nameFa": "پروتوسِت",
+   "category": "material",
+   "rarity": 4,
+   "wikiType": "Progression Materials",
+   "icon": "guides/items/protoset.webp",
+   "assetStatus": "not_bundled",
+   "summary": {
+    "en": "Promotion material for E3 and E4 (level caps 60 and 80).",
+    "fa": "متریال ارتقا برای E3 و E4 (سقف سطح 60 و 80)."
+   },
+   "use": {
+    "en": "Needed to break the level 60 and level 80 caps. Plan it before raising an operator's level to the current cap.",
+    "fa": "برای شکستن سقف‌های 60 و 80 لازم است؛ پیش از رساندن اپراتور به سقف فعلی، آن را برنامه‌ریزی کنید."
+   },
+   "relatedLessons": [
+    "progression_materials",
+    "operator_progression",
+    "operator_progression"
+   ],
+   "sourcePage": "Protoset",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Protoset",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "mark_of_perseverance",
+   "name": "Mark of Perseverance",
+   "nameFa": "نشان پایداری",
+   "category": "material",
+   "rarity": 5,
+   "wikiType": "Progression Materials",
+   "icon": "guides/items/mark_of_perseverance.webp",
+   "assetStatus": "not_bundled",
+   "summary": {
+    "en": "The rare material needed to upgrade operator skills to Mastery ranks: 1 for M1, 2 for M2 and 3 for M3 (six per skill).",
+    "fa": "متریال کمیاب لازم برای ارتقای مهارت‌های اپراتور به رده‌های Mastery: 1 برای M1، 2 برای M2 و 3 برای M3 (شش عدد برای هر مهارت)."
+   },
+   "use": {
+    "en": "Earned from events, Umbral Monument, Echoes of War, Protocol Pass and similar sources. Reserve it for skills you actually use in endgame content.",
+    "fa": "از رویدادها، Umbral Monument، Echoes of War، Protocol Pass و منابع مشابه به دست می‌آید. آن را برای مهارت‌هایی نگه دارید که واقعاً در اندگیم استفاده می‌کنید."
+   },
+   "relatedLessons": [
+    "progression_materials",
+    "build_mastery",
+    "operator_progression"
+   ],
+   "sourcePage": "Mark of Perseverance",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Mark_of_Perseverance",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "arms_insp_kit",
+   "name": "Arms INSP Kit",
+   "nameFa": "کیت بازرسی سلاح",
+   "category": "material",
+   "rarity": 3,
+   "wikiType": "Progression Materials",
+   "icon": "guides/items/arms_insp_kit.webp",
+   "assetStatus": "not_bundled",
+   "summary": {
+    "en": "A mid-tier weapon EXP item (1,000 weapon EXP).",
+    "fa": "قلم تجربهٔ میان‌ردهٔ سلاح (1000 تجربهٔ سلاح)."
+   },
+   "use": {
+    "en": "Use it to level weapons after the lowest tier; farm Weapon EXP Protocol Spaces when leveling multiple weapons.",
+    "fa": "برای ارتقای سطح سلاح پس از ردهٔ پایین‌تر مصرف کنید؛ هنگام ارتقای چند سلاح، Protocol Space نوع Weapon EXP را فارم کنید."
+   },
+   "relatedLessons": [
+    "progression_materials",
+    "weapon_upgrade_tuning"
+   ],
+   "sourcePage": "Arms INSP Kit",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Arms_INSP_Kit",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "arms_insp_set",
+   "name": "Arms INSP Set",
+   "nameFa": "ست بازرسی سلاح",
+   "category": "material",
+   "rarity": 4,
+   "wikiType": "Progression Materials",
+   "icon": "guides/items/arms_insp_set.webp",
+   "assetStatus": "not_bundled",
+   "summary": {
+    "en": "The high-tier weapon EXP item (10,000 weapon EXP).",
+    "fa": "قلم تجربهٔ ردهٔ بالای سلاح (10000 تجربهٔ سلاح)."
+   },
+   "use": {
+    "en": "Use it for fast weapon leveling; weapon level is capped by the weapon's current ascension/tuning progression.",
+    "fa": "برای افزایش سریع سطح سلاح مصرف کنید؛ سقف سطح سلاح به پیشرفت ارتقا/تیون سلاح وابسته است."
+   },
+   "relatedLessons": [
+    "progression_materials",
+    "weapon_upgrade_tuning"
+   ],
+   "sourcePage": "Arms INSP Set",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Arms_INSP_Set",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "cast_die",
+   "name": "Cast Die",
+   "nameFa": "قالب ریخته‌گری",
+   "category": "material",
+   "rarity": 3,
+   "wikiType": "Progression Materials",
+   "icon": "guides/items/cast_die.webp",
+   "assetStatus": "not_bundled",
+   "summary": {
+    "en": "The standard weapon tuning material.",
+    "fa": "متریال استاندارد تیون سلاح."
+   },
+   "use": {
+    "en": "Used in early weapon tuning stages; farm it from Weapon Tune Protocol Spaces.",
+    "fa": "در مراحل ابتدایی تیون سلاح مصرف می‌شود؛ آن را از Protocol Space نوع Weapon Tune فارم کنید."
+   },
+   "relatedLessons": [
+    "progression_materials",
+    "weapon_upgrade_tuning"
+   ],
+   "sourcePage": "Cast Die",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Cast_Die",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "heavy_cast_die",
+   "name": "Heavy Cast Die",
+   "nameFa": "قالب ریخته‌گری سنگین",
+   "category": "material",
+   "rarity": 4,
+   "wikiType": "Progression Materials",
+   "icon": "guides/items/heavy_cast_die.webp",
+   "assetStatus": "not_bundled",
+   "summary": {
+    "en": "The higher-tier weapon tuning material used for later tuning stages (T3–T4).",
+    "fa": "متریال ردهٔ بالاتر تیون سلاح برای مراحل پایانی (T3 تا T4)."
+   },
+   "use": {
+    "en": "Save Heavy Cast Dies for T3–T4 tuning where Cast Die is no longer accepted.",
+    "fa": "قالب‌های سنگین را برای تیون T3 تا T4 که دیگر Cast Die پذیرفته نمی‌شود نگه دارید."
+   },
+   "relatedLessons": [
+    "progression_materials",
+    "weapon_upgrade_tuning",
+    "growth_roadmap"
+   ],
+   "sourcePage": "Heavy Cast Die",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Heavy_Cast_Die",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "ferrium_ore",
+   "name": "Ferrium Ore",
+   "nameFa": "سنگ آهن فریم",
+   "category": "resource",
+   "rarity": 1,
+   "wikiType": "Naturals",
+   "icon": "guides/items/ferrium_ore.webp",
+   "assetStatus": "not_bundled",
+   "summary": {
+    "en": "A basic iron-bearing ore extracted from Ferrium deposits.",
+    "fa": "سنگ آهن پایه که از ذخایر فریم استخراج می‌شود."
+   },
+   "use": {
+    "en": "Refined into Ferrium components in the AIC and used in early construction and crafting chains.",
+    "fa": "در AIC به اجزای فریم تصفیه می‌شود و در ساخت‌وساز و زنجیره‌های تولید ابتدایی به کار می‌رود."
+   },
+   "relatedLessons": [
+    "material_farming_routes",
+    "production_chains_blueprints",
+    "factory_layout_logistics"
+   ],
+   "sourcePage": "Ferrium Ore",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Ferrium_Ore",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "cuprium_ore",
+   "name": "Cuprium Ore",
+   "nameFa": "سنگ مس کوپریم",
+   "category": "resource",
+   "rarity": 1,
+   "wikiType": "Naturals",
+   "icon": "guides/items/cuprium_ore.webp",
+   "assetStatus": "not_bundled",
+   "summary": {
+    "en": "A copper-bearing ore extracted from Cuprium deposits.",
+    "fa": "سنگ مس‌دار که از ذخایر کوپریم استخراج می‌شود."
+   },
+   "use": {
+    "en": "Refined into Cuprium components, a common input for intermediate AIC products and facility construction.",
+    "fa": "به اجزای کوپریم تصفیه می‌شود که ورودی رایج محصولات میانی AIC و ساخت تأسیسات است."
+   },
+   "relatedLessons": [
+    "material_farming_routes",
+    "production_chains_blueprints"
+   ],
+   "sourcePage": "Cuprium Ore",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Cuprium_Ore",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "originium_ore",
+   "name": "Originium Ore",
+   "nameFa": "سنگ اوریجینیوم",
+   "category": "resource",
+   "rarity": 1,
+   "wikiType": "Naturals",
+   "icon": "guides/items/originium_ore.webp",
+   "assetStatus": "not_bundled",
+   "summary": {
+    "en": "Raw Originium in its natural mined form.",
+    "fa": "اوریجینیوم خام به شکل طبیعی استخراج‌شده."
+   },
+   "use": {
+    "en": "A core industrial input for Originium-based components, power and advanced production chains.",
+    "fa": "ورودی صنعتی اصلی برای اجزای مبتنی بر اوریجینیوم، نیرو و زنجیره‌های تولید پیشرفته است."
+   },
+   "relatedLessons": [
+    "material_farming_routes",
+    "power_and_mining",
+    "production_chains_blueprints"
+   ],
+   "sourcePage": "Originium Ore",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Originium_Ore",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "amethyst_ore",
+   "name": "Amethyst Ore",
+   "nameFa": "سنگ آمتیست",
+   "category": "resource",
+   "rarity": 1,
+   "wikiType": "Naturals",
+   "icon": "guides/items/amethyst_ore.webp",
+   "assetStatus": "not_bundled",
+   "summary": {
+    "en": "A quartz-family ore used for glass and fiber production.",
+    "fa": "سنگی از خانوادهٔ کوارتز برای تولید شیشه و الیاف."
+   },
+   "use": {
+    "en": "Refine it into Amethyst Powder and then Amethyst Fiber for bottles, components and advanced products.",
+    "fa": "آن را به پودر آمتیست و سپس الیاف آمتیست برای بطری‌ها، اجزا و محصولات پیشرفته تصفیه کنید."
+   },
+   "relatedLessons": [
+    "material_farming_routes",
+    "production_chains_blueprints"
+   ],
+   "sourcePage": "Amethyst Ore",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Amethyst_Ore",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "jincao",
+   "name": "Jincao",
+   "nameFa": "جین‌کائو",
+   "category": "resource",
+   "rarity": 1,
+   "wikiType": "Naturals",
+   "icon": "guides/items/jincao.webp",
+   "assetStatus": "not_bundled",
+   "summary": {
+    "en": "A plant gathered in the wild or grown in AIC planting units and the Growth Chamber.",
+    "fa": "گیاهی که از طبیعت جمع می‌شود یا در واحدهای کاشت AIC و اتاق رشد پرورش می‌یابد."
+   },
+   "use": {
+    "en": "Shred it for food and production inputs; it is a backbone of Wuling-era farming and cooking chains.",
+    "fa": "آن را برای غذا و ورودی‌های تولید خرد کنید؛ ستون فقرات زنجیره‌های کشاورزی و آشپزی دورهٔ وولینگ است."
+   },
+   "relatedLessons": [
+    "material_farming_routes",
+    "production_chains_blueprints",
+    "factory_layout_logistics"
+   ],
+   "sourcePage": "Jincao",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Jincao",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "buckflower",
+   "name": "Buckflower",
+   "nameFa": "گل‌سگک (باک‌فلاور)",
+   "category": "resource",
+   "rarity": 1,
+   "wikiType": "Naturals",
+   "icon": "guides/items/buckflower.webp",
+   "assetStatus": "not_bundled",
+   "summary": {
+    "en": "A common wild flower gathered on Talos-II and grown in plots.",
+    "fa": "گل وحشی رایج در تالوس-II که در زمین‌های کشاورزی هم پرورش می‌یابد."
+   },
+   "use": {
+    "en": "Used for early herbal products and consumables; a steady AIC plot keeps a free supply.",
+    "fa": "برای محصولات گیاهی و اقلام مصرفی ابتدایی مصرف می‌شود؛ یک زمین AIC پایدار عرضهٔ رایگان آن را تأمین می‌کند."
+   },
+   "relatedLessons": [
+    "material_farming_routes",
+    "production_chains_blueprints"
+   ],
+   "sourcePage": "Buckflower",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Buckflower",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "clean_water",
+   "name": "Clean Water",
+   "nameFa": "آب پاک",
+   "category": "resource",
+   "rarity": 1,
+   "wikiType": "Naturals",
+   "icon": "guides/items/clean_water.webp",
+   "assetStatus": "not_bundled",
+   "summary": {
+    "en": "Pure water extracted by Fluid Pumps or collected in Wuling.",
+    "fa": "آب خالصی که با پمپ‌های سیال استخراج یا در وولینگ جمع‌آوری می‌شود."
+   },
+   "use": {
+    "en": "A universal AIC input for bottles, solutions, cooking and many production chains.",
+    "fa": "ورودی همه‌جای AIC برای بطری‌ها، محلول‌ها، آشپزی و بسیاری از زنجیره‌های تولید."
+   },
+   "relatedLessons": [
+    "material_farming_routes",
+    "production_chains_blueprints",
+    "factory_layout_logistics"
+   ],
+   "sourcePage": "Clean Water",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Clean_Water",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "inergen",
+   "name": "Inergen",
+   "nameFa": "اینرژن",
+   "category": "resource",
+   "rarity": 1,
+   "wikiType": "Naturals",
+   "icon": "guides/items/inergen.webp",
+   "assetStatus": "not_bundled",
+   "summary": {
+    "en": "An inert gas collected from Inergen vents or gas extractors.",
+    "fa": "گاز خنثی که از دریچه‌های اینرژن یا گازکش‌ها جمع‌آوری می‌شود."
+   },
+   "use": {
+    "en": "Used in gas processing and advanced chemical production chains; pipe it from a Gas Extractor.",
+    "fa": "در پردازش گاز و زنجیره‌های تولید شیمیایی پیشرفته مصرف می‌شود؛ آن را با لوله از Gas Extractor منتقل کنید."
+   },
+   "relatedLessons": [
+    "material_farming_routes",
+    "power_and_mining",
+    "production_chains_blueprints"
+   ],
+   "sourcePage": "Inergen",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Inergen",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "carbon",
+   "name": "Carbon",
+   "nameFa": "کربن",
+   "category": "resource",
+   "rarity": 2,
+   "wikiType": "AIC Products",
+   "icon": "guides/items/carbon.webp",
+   "assetStatus": "not_bundled",
+   "summary": {
+    "en": "Carbon captured from refinery incineration of plant matter.",
+    "fa": "کربنی که از سوزاندن گیاهان در پالایشگر به دست می‌آید."
+   },
+   "use": {
+    "en": "A refined AIC product used to make other materials; production lines often need a steady Carbon feed.",
+    "fa": "محصول تصفیه‌شدهٔ AIC برای ساخت متریال‌های دیگر؛ خطوط تولید اغلب به تغذیهٔ پیوستهٔ کربن نیاز دارند."
+   },
+   "relatedLessons": [
+    "production_chains_blueprints",
+    "factory_layout_logistics"
+   ],
+   "sourcePage": "Carbon",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Carbon",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "amethyst_fiber",
+   "name": "Amethyst Fiber",
+   "nameFa": "الیاف آمتیست",
+   "category": "resource",
+   "rarity": 2,
+   "wikiType": "AIC Products",
+   "icon": "guides/items/amethyst_fiber.webp",
+   "assetStatus": "not_bundled",
+   "summary": {
+    "en": "Fiber refined from Amethyst Ore in the AIC.",
+    "fa": "الیاف تصفیه‌شده از سنگ آمتیست در AIC."
+   },
+   "use": {
+    "en": "Used in crafting and intermediate products; produce it locally instead of hauling raw ore across the map.",
+    "fa": "در ساخت و محصولات میانی مصرف می‌شود؛ آن را به‌جای حمل سنگ خام در سراسر نقشه، در محل تولید کنید."
+   },
+   "relatedLessons": [
+    "production_chains_blueprints",
+    "factory_layout_logistics"
+   ],
+   "sourcePage": "Amethyst Fiber",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Amethyst_Fiber",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "auronyx",
+   "name": "Auronyx",
+   "nameFa": "اورونیکس",
+   "category": "rare",
+   "rarity": 4,
+   "wikiType": "Rare Materials",
+   "icon": "guides/items/auronyx.webp",
+   "assetStatus": "not_bundled",
+   "summary": {
+    "en": "A rare mineral gathered from the wild or cultivated in the Growth Chamber.",
+    "fa": "کانی کمیابی که از طبیعت جمع یا در اتاق رشد پرورش داده می‌شود."
+   },
+   "use": {
+    "en": "Used to tune all Lv.40 weapons. Grow it from Auronyx Seeds in the Growth Chamber or gather it at rare mining sites.",
+    "fa": "برای تیون همهٔ سلاح‌های سطح 40 مصرف می‌شود. آن را از بذر Auronyx در اتاق رشد پرورش دهید یا از معادن کمیاب جمع کنید."
+   },
+   "relatedLessons": [
+    "gathering_planning",
+    "weapon_upgrade_tuning",
+    "material_farming_routes"
+   ],
+   "sourcePage": "Auronyx",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Auronyx",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "bloodcap",
+   "name": "Bloodcap",
+   "nameFa": "قارچ خون‌کلاه",
+   "category": "rare",
+   "rarity": 5,
+   "wikiType": "Rare Materials",
+   "icon": "guides/items/bloodcap.webp",
+   "assetStatus": "not_bundled",
+   "summary": {
+    "en": "A rare fungus gathered in the wild or cultivated as Fungal Matter in the Growth Chamber.",
+    "fa": "قارچ کمیابی که از طبیعت جمع یا به‌عنوان Fungal Matter در اتاق رشد پرورش می‌یابد."
+   },
+   "use": {
+    "en": "Used in promotions of certain Lv.80 operators and high-tier recipes. Cultivate it passively in the Growth Chamber.",
+    "fa": "برای ارتقای برخی اپراتورهای سطح 80 و دستورهای ردهٔ بالا مصرف می‌شود؛ آن را به‌صورت غیرفعال در اتاق رشد پرورش دهید."
+   },
+   "relatedLessons": [
+    "gathering_planning",
+    "material_farming_routes",
+    "promotion_talent_potential"
+   ],
+   "sourcePage": "Bloodcap",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Bloodcap",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "blighted_jadeleaf",
+   "name": "Blighted Jadeleaf",
+   "nameFa": "برگ یشم بلایت‌زده",
+   "category": "rare",
+   "rarity": 5,
+   "wikiType": "Rare Materials",
+   "icon": "guides/items/blighted_jadeleaf.webp",
+   "assetStatus": "not_bundled",
+   "summary": {
+    "en": "A rare plant gathered in the wild or cultivated as a Vitrified Plant.",
+    "fa": "گیاه کمیابی که از طبیعت جمع یا به‌عنوان Vitrified Plant پرورش می‌یابد."
+   },
+   "use": {
+    "en": "Its extracts are used in certain operators' skill Mastery. Reserve it for operators you have committed to.",
+    "fa": "عصارهٔ آن در Mastery مهارت برخی اپراتورها مصرف می‌شود؛ آن را برای اپراتورهایی که رویشان سرمایه‌گذاری کرده‌اید نگه دارید."
+   },
+   "relatedLessons": [
+    "gathering_planning",
+    "build_mastery",
+    "material_farming_routes"
+   ],
+   "sourcePage": "Blighted Jadeleaf",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Blighted_Jadeleaf",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "igneosite",
+   "name": "Igneosite",
+   "nameFa": "ایگنیوسایت",
+   "category": "rare",
+   "rarity": 5,
+   "wikiType": "Rare Materials",
+   "icon": "guides/items/igneosite.webp",
+   "assetStatus": "not_bundled",
+   "summary": {
+    "en": "A rare mineral gathered in the wild or cultivated in the Growth Chamber.",
+    "fa": "کانی کمیابی که از طبیعت جمع یا در اتاق رشد پرورش می‌یابد."
+   },
+   "use": {
+    "en": "Used to tune certain Lv.80 weapons. Check the weapon's tuning recipe before choosing which rare mineral to grow or gather.",
+    "fa": "برای تیون برخی سلاح‌های سطح 80 مصرف می‌شود؛ پیش از انتخاب کانی کمیاب برای پرورش یا جمع‌آوری، دستور تیون سلاح را ببینید."
+   },
+   "relatedLessons": [
+    "gathering_planning",
+    "weapon_upgrade_tuning",
+    "build_mastery"
+   ],
+   "sourcePage": "Igneosite",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Igneosite",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "wulingstone",
+   "name": "Wulingstone",
+   "nameFa": "وولینگ‌استون",
+   "category": "rare",
+   "rarity": 5,
+   "wikiType": "Rare Materials",
+   "icon": "guides/items/wulingstone.webp",
+   "assetStatus": "not_bundled",
+   "summary": {
+    "en": "A mineral formed by complex hydrological changes and first documented in Wuling.",
+    "fa": "کانی‌ای که در اثر تغییرات پیچیدهٔ آبی شکل گرفته و نخستین بار در وولینگ ثبت شده است."
+   },
+   "use": {
+    "en": "Used to tune certain Lv.80 weapons; grow it in the Growth Chamber or gather it from rare mining sites.",
+    "fa": "برای تیون برخی سلاح‌های سطح 80 مصرف می‌شود؛ آن را در اتاق رشد پرورش دهید یا از معادن کمیاب جمع کنید."
+   },
+   "relatedLessons": [
+    "wuling_blight_guide",
+    "gathering_planning",
+    "material_farming_routes"
+   ],
+   "sourcePage": "Wulingstone",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Wulingstone",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "protocolith",
+   "name": "Protocolith",
+   "nameFa": "پروتکلایت",
+   "category": "rare",
+   "rarity": 5,
+   "wikiType": "Rare Materials",
+   "icon": "guides/items/protocolith.webp",
+   "assetStatus": "not_bundled",
+   "summary": {
+    "en": "A rare mineral gathered in the wild or cultivated as a rare mineral in the Growth Chamber.",
+    "fa": "کانی کمیابی که از طبیعت جمع یا به‌عنوان کانی کمیاب در اتاق رشد پرورش می‌یابد."
+   },
+   "use": {
+    "en": "Used to tune certain Lv.80 weapons; grow it in the Growth Chamber or gather it from rare mining sites.",
+    "fa": "برای تیون برخی سلاح‌های سطح 80 مصرف می‌شود؛ آن را در اتاق رشد پرورش دهید یا از معادن کمیاب جمع کنید."
+   },
+   "relatedLessons": [
+    "gathering_planning",
+    "build_mastery",
+    "material_farming_routes"
+   ],
+   "sourcePage": "Protocolith",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Protocolith",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  }
+ ],
+ "glossary": [
+  {
+   "id": "academy",
+   "term": "Academy",
+   "termFa": "آکادمی",
+   "category": "Basics",
+   "definition": {
+    "en": "The step-by-step learning path inside the Guides tab: stages, lessons, quizzes and progress tracking.",
+    "fa": "مسیر یادگیری گام‌به‌گام در زبانهٔ راهنماها: مرحله‌ها، درس‌ها، آزمون‌ها و پیگیری پیشرفت."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "aic",
+   "term": "AIC (Automated Industry Complex)",
+   "termFa": "AIC (مجموعهٔ صنعت خودکار)",
+   "category": "Factory",
+   "definition": {
+    "en": "Endfield's modular automated factory network. It extracts, refines, crafts and moves materials while you explore or fight.",
+    "fa": "شبکهٔ کارخانهٔ خودکار ماژولار اندفیلد. هنگامی که شما در حال کاوش یا نبرد هستید، منابع را استخراج، تصفیه، تولید و جابه‌جا می‌کند."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "aic_factory_plan",
+   "term": "AIC Factory Plan",
+   "termFa": "طرح کارخانهٔ AIC",
+   "category": "Factory",
+   "definition": {
+    "en": "The upgrade tree for the AIC. Completing its objectives raises facility limits, unlocks new machines and improves production.",
+    "fa": "درخت ارتقای AIC. کامل‌کردن هدف‌های آن سقف تأسیسات را بالا می‌برد، ماشین‌های تازه باز می‌کند و تولید را بهبود می‌دهد."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "aic_index",
+   "term": "AIC Index",
+   "termFa": "شاخص AIC",
+   "category": "Factory",
+   "definition": {
+    "en": "A measure of how developed your AIC production network is. Raising it is tied to Factory Plan milestones and regional development.",
+    "fa": "معیاری از میزان توسعهٔ شبکهٔ تولید AIC. بالا بردن آن به نقاط عطف طرح کارخانه و توسعهٔ منطقه‌ای گره خورده است."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "aic_quota",
+   "term": "AIC Quota",
+   "termFa": "سهمیهٔ AIC",
+   "category": "Economy",
+   "definition": {
+    "en": "A quota token earned mainly from duplicate pulls and Arsenal pulls. Spend it in the AIC Quota Exchange on progression items.",
+    "fa": "توکن سهمیه‌ای که بیشتر از پول‌های تکراری و Arsenal به دست می‌آید. آن را در تبادل سهمیهٔ AIC برای اقلام پیشرفت خرج کنید."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "arsenal_exchange",
+   "term": "Arsenal Exchange",
+   "termFa": "تبادل Arsenal",
+   "category": "Gacha",
+   "definition": {
+    "en": "The weapon acquisition system. You either pull a rotating Arsenal Issue or buy specific weapons directly with Arsenal Tickets.",
+    "fa": "سامانهٔ به‌دست‌آوردن سلاح. می‌توانید در Issue چرخشی Arsenal پول بزنید یا سلاح مشخصی را مستقیم با Arsenal Ticket بخرید."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "arsenal_ticket",
+   "term": "Arsenal Ticket",
+   "termFa": "بلیت Arsenal",
+   "category": "Gacha",
+   "definition": {
+    "en": "The paid weapon-issue currency, exchanged from Origeometry (1 Origeometry = 25 Arsenal Tickets on the wiki's reviewed rate).",
+    "fa": "ارز پولی Issue سلاح که از Origeometry تبدیل می‌شود (بر پایهٔ نرخ بررسی‌شدهٔ ویکی: 1 Origeometry = 25 Arsenal Ticket)."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "arts_reaction",
+   "term": "Arts Reaction",
+   "termFa": "واکنش آرتس",
+   "category": "Combat",
+   "definition": {
+    "en": "A bonus effect triggered by combining two element statuses on an enemy — for example Heat plus Electric causes Combust.",
+    "fa": "اثر پاداشی که با ترکیب دو وضعیت عنصری روی دشمن فعال می‌شود؛ مثلاً گرما به‌علاوهٔ الکتریسیته «اشتعال» ایجاد می‌کند."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "aurylene",
+   "term": "Aurylene",
+   "termFa": "اوریلن",
+   "category": "World",
+   "definition": {
+    "en": "A collectible turned in at TP Points for region progress, AIC development and rewards. It is not gacha currency.",
+    "fa": "شیء جمع‌کردنی که در نقاط TP برای پیشرفت منطقه، توسعهٔ AIC و پاداش تحویل داده می‌شود؛ ارز گاچا نیست."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "authority_level",
+   "term": "Authority Level",
+   "termFa": "سطح اختیار",
+   "category": "Progression",
+   "definition": {
+    "en": "Your account's main progression level. Main missions and milestones raise it and unlock regions, systems and modes.",
+    "fa": "سطح اصلی پیشرفت حساب شما. مأموریت‌های اصلی و نقاط عطف آن را بالا می‌برند و مناطق، سامانه‌ها و حالت‌ها را باز می‌کنند."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "basic_hh_permit",
+   "term": "Basic HH Permit",
+   "termFa": "مجوز پایهٔ Headhunting",
+   "category": "Gacha",
+   "definition": {
+    "en": "A single-pull permit used only on Basic Headhunting (the standard banner) and not on time-limited banners.",
+    "fa": "مجوز تک‌پولی که فقط در Headhunting پایه (بنر استاندارد) مصرف می‌شود، نه در بنرهای زمان‌دار."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "blight",
+   "term": "Blight",
+   "termFa": "بلایت",
+   "category": "World",
+   "definition": {
+    "en": "An Æther-linked hazard that corrupts terrain, water and creatures. Wuling's Blight rift and Blight Tides are central to its story.",
+    "fa": "خطری مرتبط با اتر که زمین، آب و موجودات را آلوده می‌کند. شکاف بلایت و مدهای بلایت در وولینگ محور داستان آن منطقه‌اند."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "bond_quota",
+   "term": "Bond Quota",
+   "termFa": "سهمیهٔ پیوند",
+   "category": "Economy",
+   "definition": {
+    "en": "A quota token earned from duplicate operators, used in the Bond Quota Exchange for operator progression items.",
+    "fa": "توکن سهمیه‌ای که از اپراتورهای تکراری به دست می‌آید و در تبادل سهمیهٔ پیوند برای اقلام پیشرفت اپراتور خرج می‌شود."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "chartered_headhunting",
+   "term": "Chartered Headhunting",
+   "termFa": "Headhunting شارتر",
+   "category": "Gacha",
+   "definition": {
+    "en": "Limited-time featured operator banners. They use Chartered permits, share 80-pull 6★ pity and have a 120-pull featured guarantee that does not carry over.",
+    "fa": "بنرهای زمان‌دار اپراتور ویژه. از مجوزهای Chartered استفاده می‌کنند، pity 80 پولی 6ستاره دارند و تضمین 120 پولی اپراتور ویژه دارند که منتقل نمی‌شود."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "chartered_hh_permit",
+   "term": "Chartered HH Permit",
+   "termFa": "مجوز Chartered Headhunting",
+   "category": "Gacha",
+   "definition": {
+    "en": "The standard permit for Chartered and RE-Factor Headhunting. It can be bought in the Bond Quota Exchange and does not expire.",
+    "fa": "مجوز استاندارد Chartered و RE-Factor Headhunting که در تبادل سهمیهٔ پیوند خریدنی است و منقضی نمی‌شود."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "class",
+   "term": "Operator Class",
+   "termFa": "کلاس اپراتور",
+   "category": "Progression",
+   "definition": {
+    "en": "A combat role such as Guard, Striker, Vanguard, Defender, Caster or Supporter. It defines the operator's basic job in a squad.",
+    "fa": "نقش رزمی اپراتور مانند گارد، مهاجم، پیشرو، مدافع، کستر یا حامی. کلاس، وظیفهٔ اصلی اپراتور را در تیم مشخص می‌کند."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "cognitive_carrier",
+   "term": "Cognitive Carrier",
+   "termFa": "حامل شناختی",
+   "category": "Progression",
+   "definition": {
+    "en": "Operator EXP item used from level 61 to 90. Elementary and Advanced versions grant different amounts of EXP.",
+    "fa": "قلم تجربهٔ اپراتور برای سطح 61 تا 90. نسخه‌های ابتدایی و پیشرفته مقدار متفاوتی تجربه می‌دهند."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "combat_record",
+   "term": "Combat Record",
+   "termFa": "رکورد رزمی",
+   "category": "Progression",
+   "definition": {
+    "en": "Operator EXP item used from level 1 to 60. There are Elementary, Intermediate and Advanced tiers.",
+    "fa": "قلم تجربهٔ اپراتور برای سطح 1 تا 60 که در سه ردهٔ ابتدایی، میانی و پیشرفته موجود است."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "combo_skill",
+   "term": "Combo Skill",
+   "termFa": "مهارت کمبو",
+   "category": "Combat",
+   "definition": {
+    "en": "An operator's follow-up skill that becomes available when its trigger condition is met, such as an ally's reaction or attack.",
+    "fa": "مهارت پیرو اپراتور که با برقرار شدن شرط فعال‌سازی (مثلاً واکنش یا حملهٔ هم‌تیمی) قابل استفاده می‌شود."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "contingency_contract",
+   "term": "Contingency Contract",
+   "termFa": "قرارداد اضطراری",
+   "category": "Modes",
+   "definition": {
+    "en": "A rotating challenge mode with modifiers and risk levels. Higher risk raises the score and rewards.",
+    "fa": "حالت چالشی چرخشی با اصلاح‌کننده‌ها و سطح‌های خطر. خطر بالاتر امتیاز و پاداش را بیشتر می‌کند."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "credit_store",
+   "term": "Credit Store",
+   "termFa": "فروشگاه کردیت",
+   "category": "Economy",
+   "definition": {
+    "en": "A shop in the Acquisition Center that sells discounted progression materials for Credits. It unlocks after the early Chapter I process.",
+    "fa": "فروشگاهی در مرکز خرید که متریال‌های پیشرفت را با کردیت و تخفیف می‌فروشد و پس از فرایندهای آغازین فصل یک باز می‌شود."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "credits",
+   "term": "Credits",
+   "termFa": "کردیت",
+   "category": "Economy",
+   "definition": {
+    "en": "A daily shop currency used in the Credit Store and to refresh its stock. Only 300 unspent Credits carry over to the next day.",
+    "fa": "ارز روزانهٔ فروشگاه برای خرید از Credit Store و تازه‌سازی موجودی آن. فقط 300 کردیت مصرف‌نشده به روز بعد منتقل می‌شود."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "crisis_drill",
+   "term": "Crisis Drill",
+   "termFa": "مانور بحران",
+   "category": "Modes",
+   "definition": {
+    "en": "A repeatable combat drill for testing squads and earning combat-related rewards. Rules and stages are shown in the mode itself.",
+    "fa": "مانور رزمی تکرارشدنی برای آزمودن تیم و کسب پاداش‌های رزمی. قواعد و مراحل در خود حالت نمایش داده می‌شوند."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "dijiang",
+   "term": "OMV Dijiang",
+   "termFa": "کشتی OMV Dijiang",
+   "category": "World",
+   "definition": {
+    "en": "Endfield Industries' orbital headquarters and the player's home base. It contains operator, manufacturing and reception rooms.",
+    "fa": "مقر مداری Endfield Industries و پایگاه خانگی بازیکن که اتاق‌های اپراتور، تولید و پذیرایی را در خود دارد."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "element",
+   "term": "Element",
+   "termFa": "عنصر",
+   "category": "Combat",
+   "definition": {
+    "en": "One of the combat damage/status types: Physical, Heat, Electric, Cryo and Nature. Elements drive reactions and resistances.",
+    "fa": "یکی از انواع آسیب/وضعیت رزمی: فیزیکی، گرما، الکتریسیته، سرما و طبیعت. عناصر واکنش‌ها و مقاومت‌ها را تعیین می‌کنند."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "endfield_industries",
+   "term": "Endfield Industries",
+   "termFa": "Endfield Industries",
+   "category": "World",
+   "definition": {
+    "en": "The protagonist company on Talos-II, founded by Rhodes Island and partners to explore and develop the moon.",
+    "fa": "شرکت اصلی داستان در تالوس-II که با همکاری Rhodes Island و شرکا برای کاوش و توسعهٔ این قمر تأسیس شد."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "endministrator",
+   "term": "Endministrator",
+   "termFa": "Endministrator",
+   "category": "World",
+   "definition": {
+    "en": "The player character and leader of Endfield Industries' operations on Talos-II. Also a playable operator.",
+    "fa": "شخصیت بازیکن و رهبر عملیات Endfield Industries در تالوس-II که به‌عنوان اپراتور قابل بازی نیز حضور دارد."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "endpoint_quota",
+   "term": "Endpoint Quota",
+   "termFa": "سهمیهٔ Endpoint",
+   "category": "Economy",
+   "definition": {
+    "en": "A rare quota token used in the Endpoint Quota Exchange, including for high-value items such as 6★ weapons.",
+    "fa": "توکن سهمیهٔ کمیاب برای تبادل Endpoint که برای اقلام ارزشمندی مانند سلاح‌های 6ستاره نیز به کار می‌رود."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "essence_etching",
+   "term": "Essence Etching",
+   "termFa": "حکاکی اسنس",
+   "category": "Gear",
+   "definition": {
+    "en": "A gear customization system that etches Essence effects onto gear. Higher-tier etches are harder and may need protection items.",
+    "fa": "سامانهٔ شخصی‌سازی تجهیزات که اثرهای Essence را روی آن‌ها حک می‌کند. حکاکی‌های ردهٔ بالاتر سخت‌ترند و ممکن است به اقلام محافظ نیاز داشته باشند."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "etchspace_salvage",
+   "term": "Etchspace Salvage",
+   "termFa": "بازیابی Etchspace",
+   "category": "Modes",
+   "definition": {
+    "en": "A repeatable gear/Essence-focused mode unlocked through progression, used to farm etching materials.",
+    "fa": "حالت تکرارشدنی متمرکز بر تجهیزات و اسنس که از طریق پیشرفت باز می‌شود و برای فارم متریال حکاکی به کار می‌رود."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "echoes_of_war",
+   "term": "Echoes of War",
+   "termFa": "پژواک نبرد (Echoes of War)",
+   "category": "Modes",
+   "definition": {
+    "en": "A permanent combat mode for Authority Level 40 accounts. Each season has three limited-time cycles of three stages; first-time star ratings give one-time Honor rewards and season titles.",
+    "fa": "حالت رزمی دائمی برای حساب‌های سطح اختیار 40. هر فصل سه دورهٔ زمان‌دار سه‌مرحله‌ای دارد؛ ستاره‌های نخستین بار پاداش افتخار یک‌باره و عنوان فصلی می‌دهند."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "featured_operator",
+   "term": "Featured Operator",
+   "termFa": "اپراتور ویژه",
+   "category": "Gacha",
+   "definition": {
+    "en": "The rate-up 6★ operator shown on a banner. A Chartered banner's 120-pull guarantee refers to this operator.",
+    "fa": "اپراتور 6ستارهٔ نرخ‌بالا در یک بنر. تضمین 120 پولی بنرهای Chartered به همین اپراتور اشاره دارد."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "game_version",
+   "term": "Game Version",
+   "termFa": "نسخهٔ بازی",
+   "category": "Basics",
+   "definition": {
+    "en": "The live client version a guide was checked against. Rates, rewards and shops should be re-checked after a major update.",
+    "fa": "نسخهٔ کلاینت زنده‌ای که راهنما با آن بررسی شده است. پس از به‌روزرسانی بزرگ باید نرخ‌ها، پاداش‌ها و فروشگاه‌ها را دوباره بررسی کرد."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "gear_set",
+   "term": "Gear Set",
+   "termFa": "ست تجهیزات",
+   "category": "Gear",
+   "definition": {
+    "en": "A group of gear pieces sharing a set bonus. Equipping the required number of pieces activates the set effect.",
+    "fa": "گروهی از تکه‌های تجهیزات با پاداش مشترک. پوشیدن تعداد لازم از تکه‌ها اثر ست را فعال می‌کند."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "growth_chamber",
+   "term": "Growth Chamber",
+   "termFa": "اتاق رشد",
+   "category": "Factory",
+   "definition": {
+    "en": "The Dijiang room used to cultivate rare materials such as minerals, plants and fungi over time.",
+    "fa": "اتاقی در Dijiang برای پرورش منابع کمیاب مانند کانی‌ها، گیاهان و قارچ‌ها در طول زمان."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "hard_pity",
+   "term": "Hard Pity",
+   "termFa": "پیتی سخت",
+   "category": "Gacha",
+   "definition": {
+    "en": "The pull number at which a rarity is guaranteed if it has not appeared earlier — 80 pulls for a 6★ on Headhunting.",
+    "fa": "شمارهٔ پولی که در آن کمیابی خاص تضمین می‌شود اگر زودتر نیامده باشد؛ مثلاً 80 پول برای 6ستاره در Headhunting."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "hazardous_material",
+   "term": "Hazardous Material",
+   "termFa": "متریال خطرناک",
+   "category": "Modes",
+   "definition": {
+    "en": "A category of event/mode currency or item earned from challenges such as Contingency Contract and spent in its exchange.",
+    "fa": "دسته‌ای از اقلام یا ارز حالت‌ها/رویدادها که از چالش‌هایی مانند Contingency Contract به دست می‌آید و در تبادل آن خرج می‌شود."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "headhunting",
+   "term": "Headhunting",
+   "termFa": "Headhunting",
+   "category": "Gacha",
+   "definition": {
+    "en": "The operator recruitment gacha. One pull costs 500 Oroberyl and every 10 pulls guarantees at least a 5★.",
+    "fa": "گاچای جذب اپراتور. هر پول 500 Oroberyl هزینه دارد و هر 10 پول دست‌کم یک 5ستاره را تضمین می‌کند."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "headhunting_dossier",
+   "term": "Headhunting Dossier",
+   "termFa": "پروندهٔ Headhunting",
+   "category": "Gacha",
+   "definition": {
+    "en": "A reward after 60 pulls on a Chartered banner. The first headhunt on the next Chartered banner consumes it for a free 10-pull that still counts toward pity.",
+    "fa": "پاداشی پس از 60 پول در بنر Chartered. نخستین پول در بنر Chartered بعدی آن را برای یک 10پول رایگان مصرف می‌کند که همچنان در pity شمرده می‌شود."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "heavy_cast_die",
+   "term": "Heavy Cast Die",
+   "termFa": "قالب ریخته‌گری سنگین",
+   "category": "Progression",
+   "definition": {
+    "en": "The higher-tier weapon tuning material used for later tuning stages.",
+    "fa": "متریال ردهٔ بالاتر تیون سلاح که برای مراحل پایانی تیون به کار می‌رود."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "issue",
+   "term": "Arsenal Issue",
+   "termFa": "Issue سلاح",
+   "category": "Gacha",
+   "definition": {
+    "en": "One 10-weapon pull in the Arsenal Exchange. Each Issue guarantees a 5★ or 6★ weapon and builds toward the 6★ guarantee.",
+    "fa": "یک پول 10تایی سلاح در Arsenal Exchange. هر Issue دست‌کم یک سلاح 5 یا 6ستاره دارد و به تضمین 6ستاره نزدیک می‌شود."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "limited_permit",
+   "term": "Limited-time Chartered HH Permit",
+   "termFa": "مجوز زمان‌دار Chartered",
+   "category": "Gacha",
+   "definition": {
+    "en": "A banner-specific Chartered permit that can only be used on the Chartered banner it names and expires when that banner ends.",
+    "fa": "مجوز Chartered مخصوص یک بنر که فقط روی همان بنر نام‌برده مصرف می‌شود و با پایان آن منقضی می‌شود."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "mark_of_perseverance",
+   "term": "Mark of Perseverance",
+   "termFa": "نشان پایداری",
+   "category": "Progression",
+   "definition": {
+    "en": "The rare material required for Mastery upgrades of operator skills; each skill needs several marks to max out.",
+    "fa": "متریال کمیاب لازم برای ارتقای Mastery مهارت‌های اپراتور؛ هر مهارت برای رسیدن به حداکثر به چند نشان نیاز دارد."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "mastery",
+   "term": "Mastery",
+   "termFa": "مهارت‌آموزی (Mastery)",
+   "category": "Progression",
+   "definition": {
+    "en": "Endgame skill upgrades beyond normal skill rank. Mastery levels substantially improve a skill's multipliers.",
+    "fa": "ارتقای پایان‌بازی مهارت فراتر از ردهٔ معمول. سطوح Mastery ضریب‌های مهارت را به‌طور محسوسی بهبود می‌دهند."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "new_horizons",
+   "term": "New Horizons Headhunting",
+   "termFa": "Headhunting New Horizons",
+   "category": "Gacha",
+   "definition": {
+    "en": "The beginner banner using free New Horizons permits. It costs no Oroberyl, runs up to 40 pulls and guarantees a standard 6★ operator.",
+    "fa": "بنر مبتدیان با مجوزهای رایگان New Horizons. هزینهٔ Oroberyl ندارد، تا 40 پول ادامه دارد و یک اپراتور 6ستارهٔ استاندارد را تضمین می‌کند."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "offline_first",
+   "term": "Offline-first",
+   "termFa": "آفلاین‌محور",
+   "category": "Basics",
+   "definition": {
+    "en": "The app's design principle: bundled lesson text, codex data and progress work without a network; only online content refreshes. Game artwork is not bundled in the public build.",
+    "fa": "اصل طراحی برنامه: متن درس‌ها، داده‌های کدکس و پیشرفت به‌صورت بسته‌بندی‌شده و بدون شبکه کار می‌کنند و فقط محتوای آنلاین به‌روز می‌شود. تصاویر بازی در نسخهٔ عمومی بسته‌بندی نشده‌اند."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "operational_manual",
+   "term": "Operational Manual",
+   "termFa": "راهنمای عملیاتی",
+   "category": "Progression",
+   "definition": {
+    "en": "The mission/reward book on Talos-II. It provides Node and Daily objectives with free Oroberyl, materials and Pass EXP.",
+    "fa": "کتاب مأموریت‌ها و پاداش‌ها در تالوس-II که هدف‌های Node و Daily با Oroberyl، متریال و Pass EXP رایگان ارائه می‌دهد."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "operator",
+   "term": "Operator",
+   "termFa": "اپراتور",
+   "category": "Progression",
+   "definition": {
+    "en": "A playable character recruited by Headhunting and deployed in a squad of four. Operators have a class, element, rarity and weapon.",
+    "fa": "شخصیت قابل بازی که با Headhunting جذب و در تیمی چهارنفره مستقر می‌شود. هر اپراتور کلاس، عنصر، کمیابی و سلاح دارد."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "origeometry",
+   "term": "Origeometry",
+   "termFa": "Origeometry",
+   "category": "Gacha",
+   "definition": {
+    "en": "The premium currency bought with real money. It converts to Oroberyl or Arsenal Tickets and can buy the Protocol Pass upgrade.",
+    "fa": "ارز پرمیوم که با پول واقعی خریداری می‌شود و به Oroberyl یا Arsenal Ticket تبدیل می‌شود و برای خرید ارتقای Protocol Pass نیز به کار می‌رود."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "oroberyl",
+   "term": "Oroberyl",
+   "termFa": "Oroberyl",
+   "category": "Gacha",
+   "definition": {
+    "en": "The main free/paid Headhunting currency: 500 per pull. It comes from missions, events, the Protocol Pass and Origeometry conversion.",
+    "fa": "ارز اصلی Headhunting (رایگان و خریدنی): هر پول 500 واحد. از مأموریت‌ها، رویدادها، Protocol Pass و تبدیل Origeometry به دست می‌آید."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "pac",
+   "term": "PAC",
+   "termFa": "PAC",
+   "category": "Factory",
+   "definition": {
+    "en": "The Primary Area Core — the central power and building zone of the AIC. Most early facilities must be placed inside it.",
+    "fa": "هستهٔ اصلی منطقه؛ مرکز نیرو و ساخت‌وساز AIC. بیشتر تأسیسات اولیه باید درون آن قرار بگیرند."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "perfect_dodge",
+   "term": "Perfect Dodge",
+   "termFa": "جاخالی کامل",
+   "category": "Combat",
+   "definition": {
+    "en": "A dodge timed just before an incoming hit. It avoids damage and grants a useful combat benefit such as SP recovery.",
+    "fa": "جاخالی‌ای که درست پیش از برخورد حمله انجام می‌شود؛ از آسیب جلوگیری می‌کند و مزیت رزمی مانند بازیابی SP می‌دهد."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "pity",
+   "term": "Pity",
+   "termFa": "پیتی (Pity)",
+   "category": "Gacha",
+   "definition": {
+    "en": "A counter that improves or guarantees high-rarity pulls after a streak without one. On Headhunting it resets when a 6★ arrives.",
+    "fa": "شمارنده‌ای که پس از چند پول بدون کمیابی بالا، شانس یا تضمین آن را بهبود می‌دهد. در Headhunting با آمدن 6ستاره صفر می‌شود."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "potential",
+   "term": "Potential",
+   "termFa": "پتانسیل",
+   "category": "Progression",
+   "definition": {
+    "en": "Up to five duplicate-based upgrades for an operator. Each Potential improves a stat or skill; maxed duplicates give tokens instead.",
+    "fa": "حداکثر پنج ارتقای مبتنی بر نسخهٔ تکراری اپراتور. هر پتانسیل یک آمار یا مهارت را بهتر می‌کند و تکراری‌های اضافه پس از سقف، توکن می‌دهند."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "promotion",
+   "term": "Promotion",
+   "termFa": "ارتقا (Promotion)",
+   "category": "Progression",
+   "definition": {
+    "en": "The ascension that breaks an operator's level cap. It uses Protodisk/Protoset materials and unlocks higher levels and skill caps.",
+    "fa": "ارتقایی که سقف سطح اپراتور را می‌شکند، از Protodisk/Protoset استفاده می‌کند و سطوح و سقف مهارت بالاتر را باز می‌کند."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "protocol_capacity",
+   "term": "Protocol Capacity",
+   "termFa": "ظرفیت پروتکل",
+   "category": "Factory",
+   "definition": {
+    "en": "The limit on how many AIC facilities you can run at once. Upgrading regional development and the Factory Plan raises it.",
+    "fa": "سقف تعداد تأسیسات AIC قابل اجرا در یک زمان. ارتقای توسعهٔ منطقه‌ای و طرح کارخانه آن را افزایش می‌دهد."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "protocol_pass",
+   "term": "Protocol Pass",
+   "termFa": "پاس پروتکل",
+   "category": "Economy",
+   "definition": {
+    "en": "The battle-pass style reward track. It gives free and premium reward tiers; the premium track can be unlocked with Origeometry.",
+    "fa": "مسیر پاداش شبیه بتل‌پاس با رده‌های رایگان و ویژه. ردهٔ ویژه با Origeometry باز می‌شود."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "protocol_space",
+   "term": "Protocol Space",
+   "termFa": "فضای پروتکل",
+   "category": "Progression",
+   "definition": {
+    "en": "The repeatable Sanity-spending stages used to farm operator EXP, promotion items, skills, weapon EXP and tuning materials.",
+    "fa": "مراحل تکرارشدنی مصرف‌کنندهٔ Sanity برای فارم تجربهٔ اپراتور، اقلام ارتقا، مهارت، تجربهٔ سلاح و متریال تیون."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "protodisk",
+   "term": "Protodisk",
+   "termFa": "Protodisk",
+   "category": "Progression",
+   "definition": {
+    "en": "Promotion material for E1 and E2 (breaking level caps 20/40).",
+    "fa": "متریال ارتقا برای E1 و E2 (شکستن سقف سطح 20 و 40)."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "protohedron",
+   "term": "Protohedron",
+   "termFa": "Protohedron",
+   "category": "Progression",
+   "definition": {
+    "en": "The mid-tier operator skill upgrade material used for skill ranks in the middle band.",
+    "fa": "متریال میان‌ردهٔ ارتقای مهارت اپراتور که در رده‌های میانی مهارت مصرف می‌شود."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "protoprism",
+   "term": "Protoprism",
+   "termFa": "Protoprism",
+   "category": "Progression",
+   "definition": {
+    "en": "The entry-tier operator skill upgrade material used for early skill ranks.",
+    "fa": "متریال ردهٔ آغازین ارتقای مهارت اپراتور برای رده‌های اولیهٔ مهارت."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "protoset",
+   "term": "Protoset",
+   "termFa": "Protoset",
+   "category": "Progression",
+   "definition": {
+    "en": "Promotion material for E3 and E4 (breaking level caps 60 and 80).",
+    "fa": "متریال ارتقا برای E3 و E4 (شکستن سقف سطح 60 و 80)."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "quota_exchange",
+   "term": "Quota Exchange",
+   "termFa": "تبادل سهمیه",
+   "category": "Economy",
+   "definition": {
+    "en": "The three exchange shops for AIC Quota, Bond Quota and Endpoint Quota. Each has its own stock and refresh rules.",
+    "fa": "سه فروشگاه تبادل برای AIC Quota، Bond Quota و Endpoint Quota که هرکدام موجودی و قواعد تازه‌سازی خود را دارند."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "rare_material",
+   "term": "Rare Material",
+   "termFa": "متریال کمیاب",
+   "category": "Progression",
+   "definition": {
+    "en": "Minerals, plants and fungi needed for high-level promotions, masteries and high-tier weapon tuning.",
+    "fa": "کانی‌ها، گیاهان و قارچ‌های لازم برای ارتقاهای سطح بالا، Mastery و تیون سلاح ردهٔ بالا."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "rate_up",
+   "term": "Rate-up",
+   "termFa": "نرخ‌بالا (Rate-up)",
+   "category": "Gacha",
+   "definition": {
+    "en": "The featured 6★ operator or weapon with a larger share of the 6★ probability than other items of the same rarity.",
+    "fa": "اپراتور یا سلاح 6ستارهٔ ویژه که سهم بیشتری از احتمال 6ستاره نسبت به سایر اقلام همان کمیابی دارد."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "re_crisis",
+   "term": "RE-Crisis",
+   "termFa": "RE-Crisis",
+   "category": "Modes",
+   "definition": {
+    "en": "A challenging combat mode that consumes Sanity for rewards and tests enemy knowledge and team building.",
+    "fa": "حالت رزمی چالشی که برای پاداش Sanity مصرف می‌کند و دانش دشمنان و تیم‌سازی را می‌آزماید."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "re_factor_headhunting",
+   "term": "RE-Factor Headhunting",
+   "termFa": "Headhunting RE-Factor",
+   "category": "Gacha",
+   "definition": {
+    "en": "A recurring special banner series with its own permits and Urgent Recruitment free 10-pulls; it does not use Basic permits.",
+    "fa": "مجموعه بنر ویژهٔ تکرارشونده با مجوزهای خود و 10پول‌های رایگان Urgent Recruitment که از مجوزهای Basic استفاده نمی‌کند."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "regional_development_metric",
+   "term": "Regional Development Metric",
+   "termFa": "شاخص توسعهٔ منطقه‌ای",
+   "category": "World",
+   "definition": {
+    "en": "Progress points earned by turning in Aurylene and developing an outpost. They unlock regional perks and raise AIC capacity.",
+    "fa": "امتیازهای پیشرفتی که با تحویل Aurylene و توسعهٔ پاسگاه به دست می‌آید و مزایای منطقه‌ای را باز و ظرفیت AIC را بالا می‌برد."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "sanity",
+   "term": "Sanity",
+   "termFa": "Sanity",
+   "category": "Progression",
+   "definition": {
+    "en": "The stamina resource spent on Protocol Spaces and similar stages. It regenerates over time (one point every few minutes) and has a cap.",
+    "fa": "منبع استقامت که برای مراحل Protocol Space و مشابه آن خرج می‌شود، با گذر زمان بازیابی می‌شود و سقف دارد."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "soft_pity",
+   "term": "Soft Pity",
+   "termFa": "پیتی نرم",
+   "category": "Gacha",
+   "definition": {
+    "en": "The point after which the 6★ rate increases progressively before hard pity. On Headhunting it starts after 65 pulls without a 6★.",
+    "fa": "نقطه‌ای که پس از آن شانس 6ستاره پیش از پیتی سخت به‌تدریج بالا می‌رود. در Headhunting پس از 65 پول بدون 6ستاره آغاز می‌شود."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "sp",
+   "term": "SP",
+   "termFa": "SP",
+   "category": "Combat",
+   "definition": {
+    "en": "Skill Points spent to use Battle Skills. They build through attacks, Perfect Dodges and allies' actions.",
+    "fa": "نقاط مهارت برای استفاده از مهارت‌های رزمی که با حمله، جاخالی کامل و اقدام هم‌تیمی‌ها پر می‌شود."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "stagger",
+   "term": "Stagger",
+   "termFa": "گیج‌شدن (Stagger)",
+   "category": "Combat",
+   "definition": {
+    "en": "A stagger meter that fills from heavy hits and reactions. Filling it opens a burst window or interrupts the enemy.",
+    "fa": "نوار گیج‌شدنی که با ضربه‌های سنگین و واکنش‌ها پر می‌شود و پنجرهٔ آسیب یا قطع حملهٔ دشمن را باز می‌کند."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "stock_redistribution",
+   "term": "Stock Redistribution",
+   "termFa": "بازتوزیع موجودی",
+   "category": "Economy",
+   "definition": {
+    "en": "The regional terminal where Stock Bills from Valley IV or Wuling are redeemed for local goods and development.",
+    "fa": "پایانهٔ منطقه‌ای که Stock Billهای Valley IV یا Wuling در آن برای کالاهای محلی و توسعه مصرف می‌شوند."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "striker",
+   "term": "Striker",
+   "termFa": "مهاجم (Striker)",
+   "category": "Progression",
+   "definition": {
+    "en": "A melee-oriented operator class focused on damage and follow-up attacks.",
+    "fa": "کلاس اپراتور نزدیک‌زن با تمرکز بر آسیب و حملات پیرو."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "sub_pac",
+   "term": "Sub-PAC",
+   "termFa": "Sub-PAC",
+   "category": "Factory",
+   "definition": {
+    "en": "Secondary outposts outside the main PAC area that extend mining and logistics; they are limited by Protocol Capacity.",
+    "fa": "پاسگاه‌های فرعی بیرون از محدودهٔ PAC اصلی برای گسترش معدن‌کاوی و لجستیک که با ظرفیت پروتکل محدود می‌شوند."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "t_creds",
+   "term": "T-Creds",
+   "termFa": "T-Creds",
+   "category": "Economy",
+   "definition": {
+    "en": "The basic upgrade currency used for operator and weapon upgrades. It comes from stages, missions and AIC trading.",
+    "fa": "ارز پایهٔ ارتقا برای اپراتور و سلاح که از مراحل، مأموریت‌ها و تجارت AIC به دست می‌آید."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "talent",
+   "term": "Talent",
+   "termFa": "تلنت",
+   "category": "Progression",
+   "definition": {
+    "en": "A passive operator ability. Talents are inherent to the operator and improve at certain promotion levels.",
+    "fa": "توانایی غیرفعال اپراتور که ذاتی اوست و در برخی رده‌های ارتقا بهبود می‌یابد."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "talos_ii",
+   "term": "Talos-II",
+   "termFa": "تالوس-II",
+   "category": "World",
+   "definition": {
+    "en": "The second moon of the gas giant Talos and the setting of Arknights: Endfield, settled after the Cosmic Gate opened.",
+    "fa": "قمر دوم سیارهٔ غول‌پیکر تالوس و محل وقوع Arknights: Endfield که پس از گشوده‌شدن دروازهٔ کیهانی سکونت یافت."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "talosite",
+   "term": "Talosite",
+   "termFa": "Talosite",
+   "category": "Economy",
+   "definition": {
+    "en": "A collectible currency found in exploration and exchanged at the Talosite Exchange for useful items.",
+    "fa": "ارز جمع‌کردنی کاوش که در تبادل Talosite برای اقلام کاربردی مصرف می‌شود."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "tp_point",
+   "term": "TP Point",
+   "termFa": "نقطهٔ TP",
+   "category": "World",
+   "definition": {
+    "en": "A Tele-Protocol point used for fast travel, placing AIC links and turning in Aurylene for regional development.",
+    "fa": "نقطهٔ Tele-Protocol برای سفر سریع، اتصال AIC و تحویل Aurylene به توسعهٔ منطقه‌ای."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "umbral_monument",
+   "term": "Umbral Monument",
+   "termFa": "Umbral Monument",
+   "category": "Modes",
+   "definition": {
+    "en": "A timed endgame challenge mode. Stages have time limits and an Agony option that raises difficulty and rewards.",
+    "fa": "حالت چالشی پایان‌بازی زمان‌دار. مراحل محدودیت زمان دارند و گزینهٔ Agony سختی و پاداش را بالا می‌برد."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "urgent_recruitment",
+   "term": "Urgent Recruitment",
+   "termFa": "جذب فوری (Urgent Recruitment)",
+   "category": "Gacha",
+   "definition": {
+    "en": "Free 10-pull opportunities that can trigger during RE-Factor banner series.",
+    "fa": "فرصت‌های 10پولی رایگان که می‌تواند در جریان مجموعه بنرهای RE-Factor فعال شود."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "valley_iv",
+   "term": "Valley IV",
+   "termFa": "والی IV",
+   "category": "World",
+   "definition": {
+    "en": "The first frontier region of the main story, leased by Endfield Industries and developed by the UWST around mining and research.",
+    "fa": "نخستین منطقهٔ مرزی داستان اصلی که Endfield Industries اجاره کرده و UWST آن را حول معدن و پژوهش توسعه می‌دهد."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "vanguard",
+   "term": "Vanguard",
+   "termFa": "پیشرو (Vanguard)",
+   "category": "Progression",
+   "definition": {
+    "en": "An operator class focused on initiating fights, generating SP and enabling combos for the team.",
+    "fa": "کلاس اپراتور با تمرکز بر آغاز نبرد، تولید SP و فعال‌سازی کمبو برای تیم."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "verification_date",
+   "term": "Verification Date",
+   "termFa": "تاریخ تأیید",
+   "category": "Basics",
+   "definition": {
+    "en": "The date a lesson or codex entry was last checked against the live game and sources.",
+    "fa": "تاریخی که درس یا مدخل کدکس برای آخرین بار با بازی زنده و منابع بررسی شده است."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "weapon_tuning",
+   "term": "Weapon Tuning",
+   "termFa": "تیون سلاح",
+   "category": "Gear",
+   "definition": {
+    "en": "Weapon upgrades that unlock or improve weapon skills using Cast Die and Heavy Cast Die materials.",
+    "fa": "ارتقاهای سلاح که مهارت‌های سلاح را با قلم‌های Cast Die و Heavy Cast Die باز یا تقویت می‌کنند."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "wuling",
+   "term": "Wuling",
+   "termFa": "وولینگ",
+   "category": "World",
+   "definition": {
+    "en": "The second playable region: bamboo forests, clean rivers and the Hongshan Academy of Sciences' Blight-control operations.",
+    "fa": "دومین منطقهٔ قابل بازی با جنگل‌های بامبو، رودهای پاک و عملیات کنترل بلایت آکادمی علوم هونگشان."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "xiranite",
+   "term": "Xiranite",
+   "termFa": "زیرانیت",
+   "category": "World",
+   "definition": {
+    "en": "A distinctive material and technology associated with Wuling and the Forge of Luminance production chain.",
+    "fa": "متریال و فناوری شاخص وولینگ که با زنجیرهٔ تولید Forge of Luminance پیوند دارد."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "weapon",
+   "term": "Weapon",
+   "termFa": "سلاح",
+   "category": "Gear",
+   "definition": {
+    "en": "A weapon equipped by one operator. Weapons have three skills (two for 3★), a level cap raised by tuning, Potential and an optional Essence.",
+    "fa": "سلاحی که یک اپراتور تجهیز می‌کند. سلاح‌ها سه مهارت دارند (دو مهارت برای 3ستاره‌ها)، سقف سطحشان با تیون بالا می‌رود و پتانسیل و اسنس اختیاری دارند."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "gear",
+   "term": "Gear",
+   "termFa": "تجهیزات",
+   "category": "Gear",
+   "definition": {
+    "en": "Four equipment pieces per operator: one Armor, one Gloves and two Kits. Three pieces of the same set unlock a set effect.",
+    "fa": "چهار تکه تجهیزات برای هر اپراتور: یک زره، یک دستکش و دو کیت. سه تکه از یک ست، اثر ست را فعال می‌کند."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "essence",
+   "term": "Essence",
+   "termFa": "اسنس",
+   "category": "Gear",
+   "definition": {
+    "en": "An item dropped by enemies that is infused into a weapon to raise the levels of matching weapon skills. It can be moved freely between weapons.",
+    "fa": "قلمی که دشمنان می‌ریزند و در سلاح تزریق می‌شود تا سطح مهارت‌های هم‌خوان سلاح را بالا ببرد. میان سلاح‌ها آزادانه جابه‌جا می‌شود."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "component",
+   "term": "Gear Component",
+   "termFa": "جزء تجهیزات",
+   "category": "Gear",
+   "definition": {
+    "en": "An intermediate item crafted in the Gear Assembly from AIC materials and Stock Bills. Components are the main input for crafting gear pieces.",
+    "fa": "قلم میانی که در مونتاژ تجهیزات از متریال‌های AIC و Stock Bill ساخته می‌شود. اجزا ورودی اصلی ساخت تکه‌های تجهیزات‌اند."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "outpost",
+   "term": "Outpost",
+   "termFa": "پاسگاه",
+   "category": "World",
+   "definition": {
+    "en": "A regional settlement such as the Refugee Camp, Infra-Station or Reconstruction HQ. Outposts host Sub-PACs, Stock Redistribution terminals and local services.",
+    "fa": "سکونتگاه منطقه‌ای مانند اردوگاه پناهندگان، ایستگاه زیرساخت یا ستاد بازسازی. پاسگاه‌ها میزبان Sub-PAC، پایانه‌های بازتوزیع موجودی و خدمات محلی‌اند."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "boss",
+   "term": "Boss Enemy",
+   "termFa": "دشمن باس",
+   "category": "Combat",
+   "definition": {
+    "en": "A named, high-health enemy with distinct phases and mechanics, such as Nefarith, Triaggelos or Ruan Yi. Bosses usually guard story milestones or endgame stages.",
+    "fa": "دشمن نام‌دار با جان بالا و مکانیک‌های ویژه که مراحلی مشخص دارد؛ مانند نفریت، تری‌آگلوس یا روآن یی. باس‌ها معمولاً نگهبان نقاط عطف داستان یا مراحل پایان‌بازی‌اند."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "elite",
+   "term": "Elite Enemy",
+   "termFa": "دشمن نخبه",
+   "category": "Combat",
+   "definition": {
+    "en": "A tougher enemy variant with extra health, shields or abilities. Elites often anchor enemy waves and are worth controlling or bursting first.",
+    "fa": "گونهٔ سخت‌تر دشمن با جان، سپر یا توانایی بیشتر. نخبه‌ها اغلب ستون موج‌های دشمن‌اند و ارزش کنترل یا از بین بردن سریع دارند."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "reception_room",
+   "term": "Reception Room",
+   "termFa": "اتاق پذیرش",
+   "category": "World",
+   "definition": {
+    "en": "A cabin on the OMV Dijiang where you receive clues from operators and visitors. Daily clue turn-ins add extra Credits beyond the 300 daily claim.",
+    "fa": "کابینی روی OMV Dijiang که سرنخ‌ها را از اپراتورها و مهمانان دریافت می‌کند. تحویل روزانهٔ سرنخ‌ها کردیت اضافه‌ای بیش از 300 کردیت روزانه می‌دهد."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "energy_alluvium",
+   "term": "Energy Alluvium",
+   "termFa": "رگهٔ انرژی",
+   "category": "Combat",
+   "definition": {
+    "en": "A combat encounter that spawns enemies in the open world when you spend Sanity. Flawless Essences come from Severe Energy Alluvium after Exploration Level 4.",
+    "fa": "برخورد رزمی که هنگام خرج Sanity دشمنان را در جهان باز ظاهر می‌کند. اسنس‌های Flawless از Severe Energy Alluvium پس از سطح کاوش 4 به دست می‌آیند."
+   },
+   "gameVersion": "1.7",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  }
+ ],
+ "enemies": [
+  {
+   "id": "acid_originium_slug",
+   "name": "Acid Originium Slug",
+   "nameFa": "Acid Originium Slug",
+   "type": "Wildlife",
+   "typeFa": "حیات وحش",
+   "class": "Common",
+   "classFa": "معمولی",
+   "wikiId": "eny_0073_slimerg",
+   "sprite": "guides/enemies/acid_originium_slug.webp",
+   "assetStatus": "not_bundled",
+   "description": {
+    "en": "Common enemy of the Wildlife faction. This entry records its verified wiki classification; tips below are general combat guidance.",
+    "fa": "دشمنی از ردهٔ معمولی و گروه حیات وحش. این مدخل طبقه‌بندی تأییدشدهٔ ویکی را ثبت می‌کند و نکات زیر راهنمای عمومی نبرد است."
+   },
+   "tip": {
+    "en": "A common wildlife slug whose acid attacks punish careless melee grouping; dodge the spit and burst it quickly.",
+    "fa": "حلزون وحشی رایجی که حمله‌های اسیدی‌اش گروه‌بندی بی‌احتیاط نزدیک‌زن را مجازات می‌کند؛ تف را جاخالی دهید و سریع از پا بیندازیدش."
+   },
+   "relatedLessons": [
+    "enemy_families",
+    "boss_mechanics",
+    "elemental_reactions"
+   ],
+   "sourcePage": "Acid Originium Slug",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Acid_Originium_Slug",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified",
+   "verificationNote": {
+    "en": "Name, type and class verified against the wiki Cargo Enemies table on 2026-12-28; strategy tips are general guidance.",
+    "fa": "نام، نوع و کلاس در 2026-12-28 با جدول Cargo Enemies ویکی بررسی شده‌اند؛ نکات راهبردی راهنمای عمومی است."
+   }
+  },
+  {
+   "id": "armored_manglerbeast",
+   "name": "Armored Manglerbeast",
+   "nameFa": "Armored Manglerbeast",
+   "type": "Wildlife",
+   "typeFa": "حیات وحش",
+   "class": "Elite",
+   "classFa": "نخبه",
+   "wikiId": "eny_0113_jzogre",
+   "sprite": "guides/enemies/armored_manglerbeast.webp",
+   "assetStatus": "not_bundled",
+   "description": {
+    "en": "Elite enemy of the Wildlife faction. This entry records its verified wiki classification; tips below are general combat guidance.",
+    "fa": "دشمنی از ردهٔ نخبه و گروه حیات وحش. این مدخل طبقه‌بندی تأییدشدهٔ ویکی را ثبت می‌کند و نکات زیر راهنمای عمومی نبرد است."
+   },
+   "tip": {
+    "en": "An elite wildlife beast with heavy armor. Strip its stagger bar with reactions and heavy hits before committing to a long combo.",
+    "fa": "جانور وحشی نخبه با زرهٔ سنگین. پیش از شروع کمبوی طولانی، نوار گیج‌شدنش را با واکنش‌ها و ضربه‌های سنگین پر کنید."
+   },
+   "relatedLessons": [
+    "enemy_families",
+    "boss_mechanics",
+    "elemental_reactions"
+   ],
+   "sourcePage": "Armored Manglerbeast",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Armored_Manglerbeast",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified",
+   "verificationNote": {
+    "en": "Name, type and class verified against the wiki Cargo Enemies table on 2026-12-28; strategy tips are general guidance.",
+    "fa": "نام، نوع و کلاس در 2026-12-28 با جدول Cargo Enemies ویکی بررسی شده‌اند؛ نکات راهبردی راهنمای عمومی است."
+   }
+  },
+  {
+   "id": "bonekrusher_raider",
+   "name": "Bonekrusher Raider",
+   "nameFa": "Bonekrusher Raider",
+   "type": "Landbreakers",
+   "typeFa": "زمین‌شکن‌ها",
+   "class": "Common",
+   "classFa": "معمولی",
+   "wikiId": "eny_0029_lbmob",
+   "sprite": "guides/enemies/bonekrusher_raider.webp",
+   "assetStatus": "not_bundled",
+   "description": {
+    "en": "Common enemy of the Landbreakers faction. This entry records its verified wiki classification; tips below are general combat guidance.",
+    "fa": "دشمنی از ردهٔ معمولی و گروه زمین‌شکن‌ها. این مدخل طبقه‌بندی تأییدشدهٔ ویکی را ثبت می‌کند و نکات زیر راهنمای عمومی نبرد است."
+   },
+   "tip": {
+    "en": "A common Landbreaker frontline raider; good practice for reading melee wind-ups and parrying/dodging on time.",
+    "fa": "مهاجم خط مقدم معمولی Landbreaker؛ تمرین خوبی برای خواندن آماده‌سازی حمله‌های نزدیک و جاخالی به‌موقع."
+   },
+   "relatedLessons": [
+    "enemy_families",
+    "boss_mechanics",
+    "elemental_reactions"
+   ],
+   "sourcePage": "Bonekrusher Raider",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Bonekrusher_Raider",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified",
+   "verificationNote": {
+    "en": "Name, type and class verified against the wiki Cargo Enemies table on 2026-12-28; strategy tips are general guidance.",
+    "fa": "نام، نوع و کلاس در 2026-12-28 با جدول Cargo Enemies ویکی بررسی شده‌اند؛ نکات راهبردی راهنمای عمومی است."
+   }
+  },
+  {
+   "id": "bonekrusher_arsonist",
+   "name": "Bonekrusher Arsonist",
+   "nameFa": "Bonekrusher Arsonist",
+   "type": "Landbreakers",
+   "typeFa": "زمین‌شکن‌ها",
+   "class": "Advanced",
+   "classFa": "پیشرفته",
+   "wikiId": "eny_0047_firebat",
+   "sprite": "guides/enemies/bonekrusher_arsonist.webp",
+   "assetStatus": "not_bundled",
+   "description": {
+    "en": "Advanced enemy of the Landbreakers faction. This entry records its verified wiki classification; tips below are general combat guidance.",
+    "fa": "دشمنی از ردهٔ پیشرفته و گروه زمین‌شکن‌ها. این مدخل طبقه‌بندی تأییدشدهٔ ویکی را ثبت می‌کند و نکات زیر راهنمای عمومی نبرد است."
+   },
+   "tip": {
+    "en": "An advanced Landbreaker ranged attacker using fire. Close the gap or interrupt its channel before it pressures your squad.",
+    "fa": "مهاجم دوربرد پیشرفتهٔ Landbreaker با آتش. پیش از تحت‌فشار گذاشتن تیم، فاصله را ببندید یا کانال حمله‌اش را قطع کنید."
+   },
+   "relatedLessons": [
+    "enemy_families",
+    "boss_mechanics",
+    "elemental_reactions"
+   ],
+   "sourcePage": "Bonekrusher Arsonist",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Bonekrusher_Arsonist",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified",
+   "verificationNote": {
+    "en": "Name, type and class verified against the wiki Cargo Enemies table on 2026-12-28; strategy tips are general guidance.",
+    "fa": "نام، نوع و کلاس در 2026-12-28 با جدول Cargo Enemies ویکی بررسی شده‌اند؛ نکات راهبردی راهنمای عمومی است."
+   }
+  },
+  {
+   "id": "bonekrusher_ballista",
+   "name": "Bonekrusher Ballista",
+   "nameFa": "Bonekrusher Ballista",
+   "type": "Landbreakers",
+   "typeFa": "زمین‌شکن‌ها",
+   "class": "Elite",
+   "classFa": "نخبه",
+   "wikiId": "eny_0048_hvybow",
+   "sprite": "guides/enemies/bonekrusher_ballista.webp",
+   "assetStatus": "not_bundled",
+   "description": {
+    "en": "Elite enemy of the Landbreakers faction. This entry records its verified wiki classification; tips below are general combat guidance.",
+    "fa": "دشمنی از ردهٔ نخبه و گروه زمین‌شکن‌ها. این مدخل طبقه‌بندی تأییدشدهٔ ویکی را ثبت می‌کند و نکات زیر راهنمای عمومی نبرد است."
+   },
+   "tip": {
+    "en": "An elite Landbreaker siege unit firing bolts from range. Use cover or a fast Striker to shut it down early.",
+    "fa": "یگان محاصرهٔ نخبهٔ Landbreaker که از دور تیر شلیک می‌کند. با پوشش یا مهاجم سریع زودتر از کار بیندازیدش."
+   },
+   "relatedLessons": [
+    "enemy_families",
+    "boss_mechanics",
+    "elemental_reactions"
+   ],
+   "sourcePage": "Bonekrusher Ballista",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Bonekrusher_Ballista",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified",
+   "verificationNote": {
+    "en": "Name, type and class verified against the wiki Cargo Enemies table on 2026-12-28; strategy tips are general guidance.",
+    "fa": "نام، نوع و کلاس در 2026-12-28 با جدول Cargo Enemies ویکی بررسی شده‌اند؛ نکات راهبردی راهنمای عمومی است."
+   }
+  },
+  {
+   "id": "bonekrusher_executioner",
+   "name": "Bonekrusher Executioner",
+   "nameFa": "Bonekrusher Executioner",
+   "type": "Landbreakers",
+   "typeFa": "زمین‌شکن‌ها",
+   "class": "Elite",
+   "classFa": "نخبه",
+   "wikiId": "eny_0018_lbtough",
+   "sprite": "guides/enemies/bonekrusher_executioner.webp",
+   "assetStatus": "not_bundled",
+   "description": {
+    "en": "Elite enemy of the Landbreakers faction. This entry records its verified wiki classification; tips below are general combat guidance.",
+    "fa": "دشمنی از ردهٔ نخبه و گروه زمین‌شکن‌ها. این مدخل طبقه‌بندی تأییدشدهٔ ویکی را ثبت می‌کند و نکات زیر راهنمای عمومی نبرد است."
+   },
+   "tip": {
+    "en": "An elite Landbreaker melee heavy. Save Perfect Dodge for its committed swings and counter during recovery.",
+    "fa": "نزدیک‌زن سنگین نخبهٔ Landbreaker. جاخالی کامل را برای ضربه‌های سنگینش نگه دارید و در زمان بازیابی پاسخ دهید."
+   },
+   "relatedLessons": [
+    "enemy_families",
+    "boss_mechanics",
+    "elemental_reactions"
+   ],
+   "sourcePage": "Bonekrusher Executioner",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Bonekrusher_Executioner",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified",
+   "verificationNote": {
+    "en": "Name, type and class verified against the wiki Cargo Enemies table on 2026-12-28; strategy tips are general guidance.",
+    "fa": "نام، نوع و کلاس در 2026-12-28 با جدول Cargo Enemies ویکی بررسی شده‌اند؛ نکات راهبردی راهنمای عمومی است."
+   }
+  },
+  {
+   "id": "nefarith_bonekrusher",
+   "name": "Nefarith, \"Bonekrusher\"",
+   "nameFa": "Nefarith, \"Bonekrusher\"",
+   "type": "Landbreakers",
+   "typeFa": "زمین‌شکن‌ها",
+   "class": "Boss",
+   "classFa": "باس",
+   "wikiId": "eny_0078_nefarp1",
+   "sprite": "guides/enemies/nefarith_bonekrusher.webp",
+   "assetStatus": "not_bundled",
+   "description": {
+    "en": "Boss enemy of the Landbreakers faction. This entry records its verified wiki classification; tips below are general combat guidance.",
+    "fa": "دشمنی از ردهٔ باس و گروه زمین‌شکن‌ها. این مدخل طبقه‌بندی تأییدشدهٔ ویکی را ثبت می‌کند و نکات زیر راهنمای عمومی نبرد است."
+   },
+   "tip": {
+    "en": "A Landbreaker boss encounter. Learn its phase patterns, keep a sustain plan and use reactions to create burst windows.",
+    "fa": "نبرد باس Landbreaker. الگوهای فازهایش را یاد بگیرید، برنامهٔ بقا داشته باشید و با واکنش‌ها پنجرهٔ آسیب بسازید."
+   },
+   "relatedLessons": [
+    "enemy_families",
+    "boss_mechanics",
+    "elemental_reactions"
+   ],
+   "sourcePage": "Nefarith, \"Bonekrusher\"",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Nefarith%2C_%22Bonekrusher%22",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified",
+   "verificationNote": {
+    "en": "Name, type and class verified against the wiki Cargo Enemies table on 2026-12-28; strategy tips are general guidance.",
+    "fa": "نام، نوع و کلاس در 2026-12-28 با جدول Cargo Enemies ویکی بررسی شده‌اند؛ نکات راهبردی راهنمای عمومی است."
+   }
+  },
+  {
+   "id": "nefarith_conqueror",
+   "name": "Nefarith, \"Conqueror\"",
+   "nameFa": "Nefarith, \"Conqueror\"",
+   "type": "Landbreakers",
+   "typeFa": "زمین‌شکن‌ها",
+   "class": "Boss",
+   "classFa": "باس",
+   "wikiId": "eny_0079_nefarp2",
+   "sprite": "guides/enemies/nefarith_conqueror.webp",
+   "assetStatus": "not_bundled",
+   "description": {
+    "en": "Boss enemy of the Landbreakers faction. This entry records its verified wiki classification; tips below are general combat guidance.",
+    "fa": "دشمنی از ردهٔ باس و گروه زمین‌شکن‌ها. این مدخل طبقه‌بندی تأییدشدهٔ ویکی را ثبت می‌کند و نکات زیر راهنمای عمومی نبرد است."
+   },
+   "tip": {
+    "en": "A stronger Nefarith boss variant. Expect wider area denial and higher damage; bring a balanced team with shields/healing.",
+    "fa": "نسخهٔ قوی‌تر باس Nefarith. کنترل منطقهٔ گسترده‌تر و آسیب بیشتر انتظار می‌رود؛ تیمی متوازن با سپر/درمان بیاورید."
+   },
+   "relatedLessons": [
+    "enemy_families",
+    "boss_mechanics",
+    "elemental_reactions"
+   ],
+   "sourcePage": "Nefarith, \"Conqueror\"",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Nefarith%2C_%22Conqueror%22",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified",
+   "verificationNote": {
+    "en": "Name, type and class verified against the wiki Cargo Enemies table on 2026-12-28; strategy tips are general guidance.",
+    "fa": "نام، نوع و کلاس در 2026-12-28 با جدول Cargo Enemies ویکی بررسی شده‌اند؛ نکات راهبردی راهنمای عمومی است."
+   }
+  },
+  {
+   "id": "rhodagn_the_bonekrushing_fist",
+   "name": "Rhodagn the Bonekrushing Fist",
+   "nameFa": "Rhodagn the Bonekrushing Fist",
+   "type": "Landbreakers",
+   "typeFa": "زمین‌شکن‌ها",
+   "class": "Boss",
+   "classFa": "باس",
+   "wikiId": "eny_0051_rodin",
+   "sprite": "guides/enemies/rhodagn_the_bonekrushing_fist.webp",
+   "assetStatus": "not_bundled",
+   "description": {
+    "en": "Boss enemy of the Landbreakers faction. This entry records its verified wiki classification; tips below are general combat guidance.",
+    "fa": "دشمنی از ردهٔ باس و گروه زمین‌شکن‌ها. این مدخل طبقه‌بندی تأییدشدهٔ ویکی را ثبت می‌کند و نکات زیر راهنمای عمومی نبرد است."
+   },
+   "tip": {
+    "en": "A Landbreaker boss built around heavy physical blows. Dodge rather than trade hits, and punish only after its finisher.",
+    "fa": "باس Landbreaker مبتنی بر ضربه‌های سنگین فیزیکی. به‌جای تبادل ضربه، جاخالی دهید و فقط پس از ضربهٔ پایانی تنبیهش کنید."
+   },
+   "relatedLessons": [
+    "enemy_families",
+    "boss_mechanics",
+    "elemental_reactions"
+   ],
+   "sourcePage": "Rhodagn the Bonekrushing Fist",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Rhodagn_the_Bonekrushing_Fist",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified",
+   "verificationNote": {
+    "en": "Name, type and class verified against the wiki Cargo Enemies table on 2026-12-28; strategy tips are general guidance.",
+    "fa": "نام، نوع و کلاس در 2026-12-28 با جدول Cargo Enemies ویکی بررسی شده‌اند؛ نکات راهبردی راهنمای عمومی است."
+   }
+  },
+  {
+   "id": "falsewings",
+   "name": "Falsewings",
+   "nameFa": "Falsewings",
+   "type": "Aggeloi",
+   "typeFa": "اگلوئی",
+   "class": "Common",
+   "classFa": "معمولی",
+   "wikiId": "eny_0076_agfly",
+   "sprite": "guides/enemies/falsewings.webp",
+   "assetStatus": "not_bundled",
+   "description": {
+    "en": "Common enemy of the Aggeloi faction. This entry records its verified wiki classification; tips below are general combat guidance.",
+    "fa": "دشمنی از ردهٔ معمولی و گروه اگلوئی. این مدخل طبقه‌بندی تأییدشدهٔ ویکی را ثبت می‌کند و نکات زیر راهنمای عمومی نبرد است."
+   },
+   "tip": {
+    "en": "A common flying Aggeloi. Use ranged or anti-air capable operators and watch for dive attacks.",
+    "fa": "Aggeloi پرندهٔ معمولی. از اپراتورهای دوربرد یا ضد هوایی استفاده کنید و مراقب حمله‌های شیرجه‌ای باشید."
+   },
+   "relatedLessons": [
+    "enemy_families",
+    "boss_mechanics",
+    "elemental_reactions"
+   ],
+   "sourcePage": "Falsewings",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Falsewings",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified",
+   "verificationNote": {
+    "en": "Name, type and class verified against the wiki Cargo Enemies table on 2026-12-28; strategy tips are general guidance.",
+    "fa": "نام، نوع و کلاس در 2026-12-28 با جدول Cargo Enemies ویکی بررسی شده‌اند؛ نکات راهبردی راهنمای عمومی است."
+   }
+  },
+  {
+   "id": "heavy_ram",
+   "name": "Heavy Ram",
+   "nameFa": "Heavy Ram",
+   "type": "Aggeloi",
+   "typeFa": "اگلوئی",
+   "class": "Advanced",
+   "classFa": "پیشرفته",
+   "wikiId": "eny_0023_aghornb",
+   "sprite": "guides/enemies/heavy_ram.webp",
+   "assetStatus": "not_bundled",
+   "description": {
+    "en": "Advanced enemy of the Aggeloi faction. This entry records its verified wiki classification; tips below are general combat guidance.",
+    "fa": "دشمنی از ردهٔ پیشرفته و گروه اگلوئی. این مدخل طبقه‌بندی تأییدشدهٔ ویکی را ثبت می‌کند و نکات زیر راهنمای عمومی نبرد است."
+   },
+   "tip": {
+    "en": "An advanced armored Aggeloi that charges. Sidestep the charge and attack its flank while it recovers.",
+    "fa": "Aggeloi زره‌پوش پیشرفته که شارژ می‌کند. از مسیر شارژ کنار بروید و در زمان بازیابی به پهلو حمله کنید."
+   },
+   "relatedLessons": [
+    "enemy_families",
+    "boss_mechanics",
+    "elemental_reactions"
+   ],
+   "sourcePage": "Heavy Ram",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Heavy_Ram",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified",
+   "verificationNote": {
+    "en": "Name, type and class verified against the wiki Cargo Enemies table on 2026-12-28; strategy tips are general guidance.",
+    "fa": "نام، نوع و کلاس در 2026-12-28 با جدول Cargo Enemies ویکی بررسی شده‌اند؛ نکات راهبردی راهنمای عمومی است."
+   }
+  },
+  {
+   "id": "sentinel",
+   "name": "Sentinel",
+   "nameFa": "Sentinel",
+   "type": "Aggeloi",
+   "typeFa": "اگلوئی",
+   "class": "Elite",
+   "classFa": "نخبه",
+   "wikiId": "eny_0039_agcanno",
+   "sprite": "guides/enemies/sentinel.webp",
+   "assetStatus": "not_bundled",
+   "description": {
+    "en": "Elite enemy of the Aggeloi faction. This entry records its verified wiki classification; tips below are general combat guidance.",
+    "fa": "دشمنی از ردهٔ نخبه و گروه اگلوئی. این مدخل طبقه‌بندی تأییدشدهٔ ویکی را ثبت می‌کند و نکات زیر راهنمای عمومی نبرد است."
+   },
+   "tip": {
+    "en": "An elite Aggeloi watcher with strong area control. Break line of sight and focus it with coordinated bursts.",
+    "fa": "نگهبان نخبهٔ Aggeloi با کنترل منطقه‌ای قوی. خط دید را بشکنید و با حمله‌های هماهنگ رویش تمرکز کنید."
+   },
+   "relatedLessons": [
+    "enemy_families",
+    "boss_mechanics",
+    "elemental_reactions"
+   ],
+   "sourcePage": "Sentinel",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Sentinel",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified",
+   "verificationNote": {
+    "en": "Name, type and class verified against the wiki Cargo Enemies table on 2026-12-28; strategy tips are general guidance.",
+    "fa": "نام، نوع و کلاس در 2026-12-28 با جدول Cargo Enemies ویکی بررسی شده‌اند؛ نکات راهبردی راهنمای عمومی است."
+   }
+  },
+  {
+   "id": "effigy",
+   "name": "Effigy",
+   "nameFa": "Effigy",
+   "type": "Aggeloi",
+   "typeFa": "اگلوئی",
+   "class": "Elite",
+   "classFa": "نخبه",
+   "wikiId": "eny_0058_agdisk",
+   "sprite": "guides/enemies/effigy.webp",
+   "assetStatus": "not_bundled",
+   "description": {
+    "en": "Elite enemy of the Aggeloi faction. This entry records its verified wiki classification; tips below are general combat guidance.",
+    "fa": "دشمنی از ردهٔ نخبه و گروه اگلوئی. این مدخل طبقه‌بندی تأییدشدهٔ ویکی را ثبت می‌کند و نکات زیر راهنمای عمومی نبرد است."
+   },
+   "tip": {
+    "en": "An elite Aggeloi construct. Its presence anchors other enemies; destroy it early to reduce encounter pressure.",
+    "fa": "سازهٔ نخبهٔ Aggeloi. حضورش سایر دشمنان را تقویت می‌کند؛ زودتر نابودش کنید تا فشار نبرد کم شود."
+   },
+   "relatedLessons": [
+    "enemy_families",
+    "boss_mechanics",
+    "elemental_reactions"
+   ],
+   "sourcePage": "Effigy",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Effigy",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified",
+   "verificationNote": {
+    "en": "Name, type and class verified against the wiki Cargo Enemies table on 2026-12-28; strategy tips are general guidance.",
+    "fa": "نام، نوع و کلاس در 2026-12-28 با جدول Cargo Enemies ویکی بررسی شده‌اند؛ نکات راهبردی راهنمای عمومی است."
+   }
+  },
+  {
+   "id": "triaggelos",
+   "name": "Triaggelos",
+   "nameFa": "Triaggelos",
+   "type": "Aggeloi",
+   "typeFa": "اگلوئی",
+   "class": "Boss",
+   "classFa": "باس",
+   "wikiId": "eny_0045_agtrinit",
+   "sprite": "guides/enemies/triaggelos.webp",
+   "assetStatus": "not_bundled",
+   "description": {
+    "en": "Boss enemy of the Aggeloi faction. This entry records its verified wiki classification; tips below are general combat guidance.",
+    "fa": "دشمنی از ردهٔ باس و گروه اگلوئی. این مدخل طبقه‌بندی تأییدشدهٔ ویکی را ثبت می‌کند و نکات زیر راهنمای عمومی نبرد است."
+   },
+   "tip": {
+    "en": "A major Aggeloi boss. Expect multiple phases and elemental pressure; bring reactions that match its exposed weaknesses.",
+    "fa": "باس مهم Aggeloi. چند فاز و فشار عنصری انتظار می‌رود؛ واکنش‌های متناسب با ضعف‌های آشکارش را همراه بیاورید."
+   },
+   "relatedLessons": [
+    "enemy_families",
+    "boss_mechanics",
+    "elemental_reactions"
+   ],
+   "sourcePage": "Triaggelos",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Triaggelos",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified",
+   "verificationNote": {
+    "en": "Name, type and class verified against the wiki Cargo Enemies table on 2026-12-28; strategy tips are general guidance.",
+    "fa": "نام، نوع و کلاس در 2026-12-28 با جدول Cargo Enemies ویکی بررسی شده‌اند؛ نکات راهبردی راهنمای عمومی است."
+   }
+  },
+  {
+   "id": "marble_aggelomoirai_palecore",
+   "name": "Marble Aggelomoirai (palecore)",
+   "nameFa": "Marble Aggelomoirai (palecore)",
+   "type": "Aggeloi",
+   "typeFa": "اگلوئی",
+   "class": "Boss",
+   "classFa": "باس",
+   "wikiId": "eny_0061_palecore",
+   "sprite": "guides/enemies/marble_aggelomoirai_palecore.webp",
+   "assetStatus": "not_bundled",
+   "description": {
+    "en": "Boss enemy of the Aggeloi faction. This entry records its verified wiki classification; tips below are general combat guidance.",
+    "fa": "دشمنی از ردهٔ باس و گروه اگلوئی. این مدخل طبقه‌بندی تأییدشدهٔ ویکی را ثبت می‌کند و نکات زیر راهنمای عمومی نبرد است."
+   },
+   "tip": {
+    "en": "A boss-form Aggeloi with a protected core. Manage adds, break the core's guard and burst during stagger windows.",
+    "fa": "Aggeloi باس با هستهٔ محافظت‌شده. اضافه‌ها را مدیریت کنید، نگهبان هسته را بشکنید و در پنجرهٔ گیج‌شدن آسیب بزنید."
+   },
+   "relatedLessons": [
+    "enemy_families",
+    "boss_mechanics",
+    "elemental_reactions"
+   ],
+   "sourcePage": "Marble Aggelomoirai (palecore)",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Marble_Aggelomoirai_%28palecore%29",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified",
+   "verificationNote": {
+    "en": "Name, type and class verified against the wiki Cargo Enemies table on 2026-12-28; strategy tips are general guidance.",
+    "fa": "نام، نوع و کلاس در 2026-12-28 با جدول Cargo Enemies ویکی بررسی شده‌اند؛ نکات راهبردی راهنمای عمومی است."
+   }
+  },
+  {
+   "id": "walking_chrysopolis",
+   "name": "Walking Chrysopolis",
+   "nameFa": "Walking Chrysopolis",
+   "type": "Aggeloi",
+   "typeFa": "اگلوئی",
+   "class": "Alpha",
+   "classFa": "آلفا",
+   "wikiId": "eny_0077_agshield",
+   "sprite": "guides/enemies/walking_chrysopolis.webp",
+   "assetStatus": "not_bundled",
+   "description": {
+    "en": "Alpha enemy of the Aggeloi faction. This entry records its verified wiki classification; tips below are general combat guidance.",
+    "fa": "دشمنی از ردهٔ آلفا و گروه اگلوئی. این مدخل طبقه‌بندی تأییدشدهٔ ویکی را ثبت می‌کند و نکات زیر راهنمای عمومی نبرد است."
+   },
+   "tip": {
+    "en": "An Alpha Aggeloi mobile fortress. Long fight: prioritize survival, clear adds and punish only safe openings.",
+    "fa": "قلعهٔ متحرک آلفای Aggeloi. نبردی طولانی: اولویت را به بقا بدهید، اضافه‌ها را پاک کنید و فقط در فرصت‌های امن آسیب بزنید."
+   },
+   "relatedLessons": [
+    "enemy_families",
+    "boss_mechanics",
+    "elemental_reactions"
+   ],
+   "sourcePage": "Walking Chrysopolis",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Walking_Chrysopolis",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified",
+   "verificationNote": {
+    "en": "Name, type and class verified against the wiki Cargo Enemies table on 2026-12-28; strategy tips are general guidance.",
+    "fa": "نام، نوع و کلاس در 2026-12-28 با جدول Cargo Enemies ویکی بررسی شده‌اند؛ نکات راهبردی راهنمای عمومی است."
+   }
+  },
+  {
+   "id": "ruan_yi",
+   "name": "Ruan Yi",
+   "nameFa": "Ruan Yi",
+   "type": "Cangzei Pirates",
+   "typeFa": "دزدان کانگ‌زی",
+   "class": "Boss",
+   "classFa": "باس",
+   "wikiId": "eny_0081_ruanyi",
+   "sprite": "guides/enemies/ruan_yi.webp",
+   "assetStatus": "not_bundled",
+   "description": {
+    "en": "Boss enemy of the Cangzei Pirates faction. This entry records its verified wiki classification; tips below are general combat guidance.",
+    "fa": "دشمنی از ردهٔ باس و گروه دزدان کانگ‌زی. این مدخل طبقه‌بندی تأییدشدهٔ ویکی را ثبت می‌کند و نکات زیر راهنمای عمومی نبرد است."
+   },
+   "tip": {
+    "en": "A Cangzei Pirates boss. Fast, aggressive patterns reward clean dodges and immediate counterattacks.",
+    "fa": "باس دزدان Cangzei. الگوهای سریع و تهاجمی، جاخالی تمیز و ضدحملهٔ فوری را پاداش می‌دهند."
+   },
+   "relatedLessons": [
+    "enemy_families",
+    "boss_mechanics",
+    "elemental_reactions"
+   ],
+   "sourcePage": "Ruan Yi",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Ruan_Yi",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified",
+   "verificationNote": {
+    "en": "Name, type and class verified against the wiki Cargo Enemies table on 2026-12-28; strategy tips are general guidance.",
+    "fa": "نام، نوع و کلاس در 2026-12-28 با جدول Cargo Enemies ویکی بررسی شده‌اند؛ نکات راهبردی راهنمای عمومی است."
+   }
+  },
+  {
+   "id": "cloud_obliterator",
+   "name": "Cloud Obliterator",
+   "nameFa": "Cloud Obliterator",
+   "type": "Cangzei Pirates",
+   "typeFa": "دزدان کانگ‌زی",
+   "class": "Elite",
+   "classFa": "نخبه",
+   "wikiId": "eny_0097_hsmino2",
+   "sprite": "guides/enemies/cloud_obliterator.webp",
+   "assetStatus": "not_bundled",
+   "description": {
+    "en": "Elite enemy of the Cangzei Pirates faction. This entry records its verified wiki classification; tips below are general combat guidance.",
+    "fa": "دشمنی از ردهٔ نخبه و گروه دزدان کانگ‌زی. این مدخل طبقه‌بندی تأییدشدهٔ ویکی را ثبت می‌کند و نکات زیر راهنمای عمومی نبرد است."
+   },
+   "tip": {
+    "en": "An elite Cangzei Pirates heavy attacker. Keep distance during its wind-up and collapse on it after the follow-through.",
+    "fa": "مهاجم سنگین نخبهٔ دزدان Cangzei. هنگام آماده‌سازی فاصله بگیرید و پس از پایان ضربه رویش فرود بیایید."
+   },
+   "relatedLessons": [
+    "enemy_families",
+    "boss_mechanics",
+    "elemental_reactions"
+   ],
+   "sourcePage": "Cloud Obliterator",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Cloud_Obliterator",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified",
+   "verificationNote": {
+    "en": "Name, type and class verified against the wiki Cargo Enemies table on 2026-12-28; strategy tips are general guidance.",
+    "fa": "نام، نوع و کلاس در 2026-12-28 با جدول Cargo Enemies ویکی بررسی شده‌اند؛ نکات راهبردی راهنمای عمومی است."
+   }
+  },
+  {
+   "id": "hill_smasher",
+   "name": "Hill Smasher",
+   "nameFa": "Hill Smasher",
+   "type": "Cangzei Pirates",
+   "typeFa": "دزدان کانگ‌زی",
+   "class": "Elite",
+   "classFa": "نخبه",
+   "wikiId": "eny_0054_hsmino",
+   "sprite": "guides/enemies/hill_smasher.webp",
+   "assetStatus": "not_bundled",
+   "description": {
+    "en": "Elite enemy of the Cangzei Pirates faction. This entry records its verified wiki classification; tips below are general combat guidance.",
+    "fa": "دشمنی از ردهٔ نخبه و گروه دزدان کانگ‌زی. این مدخل طبقه‌بندی تأییدشدهٔ ویکی را ثبت می‌کند و نکات زیر راهنمای عمومی نبرد است."
+   },
+   "tip": {
+    "en": "An elite Cangzei Pirates brute. Its slow, wide swings are ideal Perfect Dodge practice; punish the recovery.",
+    "fa": "غول نخبهٔ دزدان Cangzei. ضربه‌های آهسته و پهنش تمرین ایده‌آل جاخالی کامل‌اند؛ زمان بازیابی را تنبیه کنید."
+   },
+   "relatedLessons": [
+    "enemy_families",
+    "boss_mechanics",
+    "elemental_reactions"
+   ],
+   "sourcePage": "Hill Smasher",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Hill_Smasher",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified",
+   "verificationNote": {
+    "en": "Name, type and class verified against the wiki Cargo Enemies table on 2026-12-28; strategy tips are general guidance.",
+    "fa": "نام، نوع و کلاس در 2026-12-28 با جدول Cargo Enemies ویکی بررسی شده‌اند؛ نکات راهبردی راهنمای عمومی است."
+   }
+  },
+  {
+   "id": "blitzcrash_blightshade",
+   "name": "Blitzcrash Blightshade",
+   "nameFa": "Blitzcrash Blightshade",
+   "type": "Blightshades",
+   "typeFa": "سایه‌های بلایت",
+   "class": "Alpha",
+   "classFa": "آلفا",
+   "wikiId": "eny_0120_klbear",
+   "sprite": "guides/enemies/blitzcrash_blightshade.webp",
+   "assetStatus": "not_bundled",
+   "description": {
+    "en": "Alpha enemy of the Blightshades faction. This entry records its verified wiki classification; tips below are general combat guidance.",
+    "fa": "دشمنی از ردهٔ آلفا و گروه سایه‌های بلایت. این مدخل طبقه‌بندی تأییدشدهٔ ویکی را ثبت می‌کند و نکات زیر راهنمای عمومی نبرد است."
+   },
+   "tip": {
+    "en": "An Alpha Blightshade. Corruption effects wear down prolonged fights; end them quickly with focused burst and cleansing/sustain.",
+    "fa": "Blightshade آلفا. اثرهای آلودگی نبردهای طولانی را فرسایشی می‌کنند؛ با آسیب متمرکز و پاک‌سازی/بقا سریع تمامش کنید."
+   },
+   "relatedLessons": [
+    "enemy_families",
+    "boss_mechanics",
+    "elemental_reactions"
+   ],
+   "sourcePage": "Blitzcrash Blightshade",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Blitzcrash_Blightshade",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified",
+   "verificationNote": {
+    "en": "Name, type and class verified against the wiki Cargo Enemies table on 2026-12-28; strategy tips are general guidance.",
+    "fa": "نام، نوع و کلاس در 2026-12-28 با جدول Cargo Enemies ویکی بررسی شده‌اند؛ نکات راهبردی راهنمای عمومی است."
+   }
+  },
+  {
+   "id": "ystf_captain_blightshade",
+   "name": "YSTF Captain Blightshade",
+   "nameFa": "YSTF Captain Blightshade",
+   "type": "Blightshades",
+   "typeFa": "سایه‌های بلایت",
+   "class": "Elite",
+   "classFa": "نخبه",
+   "wikiId": "eny_0124_kltdcap",
+   "sprite": "guides/enemies/ystf_captain_blightshade.webp",
+   "assetStatus": "not_bundled",
+   "description": {
+    "en": "Elite enemy of the Blightshades faction. This entry records its verified wiki classification; tips below are general combat guidance.",
+    "fa": "دشمنی از ردهٔ نخبه و گروه سایه‌های بلایت. این مدخل طبقه‌بندی تأییدشدهٔ ویکی را ثبت می‌کند و نکات زیر راهنمای عمومی نبرد است."
+   },
+   "tip": {
+    "en": "An elite humanoid Blightshade commander. Disrupt its command aura and control the adds it brings.",
+    "fa": "فرماندهٔ انسان‌نما و نخبهٔ Blightshade. هالهٔ فرماندهی‌اش را مختل و اضافه‌هایش را کنترل کنید."
+   },
+   "relatedLessons": [
+    "enemy_families",
+    "boss_mechanics",
+    "elemental_reactions"
+   ],
+   "sourcePage": "YSTF Captain Blightshade",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/YSTF_Captain_Blightshade",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified",
+   "verificationNote": {
+    "en": "Name, type and class verified against the wiki Cargo Enemies table on 2026-12-28; strategy tips are general guidance.",
+    "fa": "نام، نوع و کلاس در 2026-12-28 با جدول Cargo Enemies ویکی بررسی شده‌اند؛ نکات راهبردی راهنمای عمومی است."
+   }
+  },
+  {
+   "id": "gloomwald_s_rage",
+   "name": "Gloomwald's Rage",
+   "nameFa": "Gloomwald's Rage",
+   "type": "Witchcraft Creation",
+   "typeFa": "آفریدهٔ جادوگری",
+   "class": "Alpha",
+   "classFa": "آلفا",
+   "wikiId": "eny_0127_bigents",
+   "sprite": "guides/enemies/gloomwald_s_rage.webp",
+   "assetStatus": "not_bundled",
+   "description": {
+    "en": "Alpha enemy of the Witchcraft Creation faction. This entry records its verified wiki classification; tips below are general combat guidance.",
+    "fa": "دشمنی از ردهٔ آلفا و گروه آفریدهٔ جادوگری. این مدخل طبقه‌بندی تأییدشدهٔ ویکی را ثبت می‌کند و نکات زیر راهنمای عمومی نبرد است."
+   },
+   "tip": {
+    "en": "An Alpha Witchcraft Creation. Treat it as a high-priority threat: dodge telegraphed bursts and avoid spreading out of support range.",
+    "fa": "آفریدهٔ جادوگری آلفا. آن را تهدید با اولویت بالا بدانید: انفجارهای علامت‌دار را جاخالی دهید و از محدودهٔ پشتیبانی خارج نشوید."
+   },
+   "relatedLessons": [
+    "enemy_families",
+    "boss_mechanics",
+    "elemental_reactions"
+   ],
+   "sourcePage": "Gloomwald's Rage",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Gloomwald%27s_Rage",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified",
+   "verificationNote": {
+    "en": "Name, type and class verified against the wiki Cargo Enemies table on 2026-12-28; strategy tips are general guidance.",
+    "fa": "نام، نوع و کلاس در 2026-12-28 با جدول Cargo Enemies ویکی بررسی شده‌اند؛ نکات راهبردی راهنمای عمومی است."
+   }
+  },
+  {
+   "id": "quillbeast",
+   "name": "Quillbeast",
+   "nameFa": "Quillbeast",
+   "type": "Wildlife",
+   "typeFa": "حیات وحش",
+   "class": "Advanced",
+   "classFa": "پیشرفته",
+   "wikiId": "eny_0093_hshog",
+   "sprite": "guides/enemies/quillbeast.webp",
+   "assetStatus": "not_bundled",
+   "description": {
+    "en": "Advanced enemy of the Wildlife faction. This entry records its verified wiki classification; tips below are general combat guidance.",
+    "fa": "دشمنی از ردهٔ پیشرفته و گروه حیات وحش. این مدخل طبقه‌بندی تأییدشدهٔ ویکی را ثبت می‌کند و نکات زیر راهنمای عمومی نبرد است."
+   },
+   "tip": {
+    "en": "An advanced wildlife pack hunter. Its ranged quills punish stationary play; keep moving and clear packs together.",
+    "fa": "شکارچی گله‌ای پیشرفتهٔ وحشی. پرهای دوربردش بازی ساکن را مجازات می‌کنند؛ در حرکت بمانید و گله را یک‌جا پاک کنید."
+   },
+   "relatedLessons": [
+    "enemy_families",
+    "boss_mechanics",
+    "elemental_reactions"
+   ],
+   "sourcePage": "Quillbeast",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Quillbeast",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified",
+   "verificationNote": {
+    "en": "Name, type and class verified against the wiki Cargo Enemies table on 2026-12-28; strategy tips are general guidance.",
+    "fa": "نام، نوع و کلاس در 2026-12-28 با جدول Cargo Enemies ویکی بررسی شده‌اند؛ نکات راهبردی راهنمای عمومی است."
+   }
+  },
+  {
+   "id": "bolete_prince",
+   "name": "Bolete Prince",
+   "nameFa": "Bolete Prince",
+   "type": "Wildlife",
+   "typeFa": "حیات وحش",
+   "class": "Elite",
+   "classFa": "نخبه",
+   "wikiId": "eny_0159_mushman",
+   "sprite": "guides/enemies/bolete_prince.webp",
+   "assetStatus": "not_bundled",
+   "description": {
+    "en": "Elite enemy of the Wildlife faction. This entry records its verified wiki classification; tips below are general combat guidance.",
+    "fa": "دشمنی از ردهٔ نخبه و گروه حیات وحش. این مدخل طبقه‌بندی تأییدشدهٔ ویکی را ثبت می‌کند و نکات زیر راهنمای عمومی نبرد است."
+   },
+   "tip": {
+    "en": "An elite fungal wildlife creature. Area attacks and reactions help clear it and nearby spores before they pile up.",
+    "fa": "موجود قارچی نخبه. حمله‌های منطقه‌ای و واکنش‌ها کمک می‌کنند آن و هاگ‌های اطراف را پیش از انباشتگی پاک کنید."
+   },
+   "relatedLessons": [
+    "enemy_families",
+    "boss_mechanics",
+    "elemental_reactions"
+   ],
+   "sourcePage": "Bolete Prince",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Bolete_Prince",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified",
+   "verificationNote": {
+    "en": "Name, type and class verified against the wiki Cargo Enemies table on 2026-12-28; strategy tips are general guidance.",
+    "fa": "نام، نوع و کلاس در 2026-12-28 با جدول Cargo Enemies ویکی بررسی شده‌اند؛ نکات راهبردی راهنمای عمومی است."
+   }
+  },
+  {
+   "id": "tidewalker",
+   "name": "Tidewalker",
+   "nameFa": "Tidewalker",
+   "type": "Aggeloi",
+   "typeFa": "اگلوئی",
+   "class": "Elite",
+   "classFa": "نخبه",
+   "wikiId": "eny_0091_wgshoal",
+   "sprite": "guides/enemies/tidewalker.webp",
+   "assetStatus": "not_bundled",
+   "description": {
+    "en": "Elite enemy of the Aggeloi faction. This entry records its verified wiki classification; tips below are general combat guidance.",
+    "fa": "دشمنی از ردهٔ نخبه و گروه اگلوئی. این مدخل طبقه‌بندی تأییدشدهٔ ویکی را ثبت می‌کند و نکات زیر راهنمای عمومی نبرد است."
+   },
+   "tip": {
+    "en": "An elite Aggeloi tide unit. It pressures groups with water/elemental attacks; spread slightly and focus it during openings.",
+    "fa": "یگان جزر و مد نخبهٔ Aggeloi. با حمله‌های آبی/عنصری گروه را تحت فشار می‌گذارد؛ کمی پراکنده شوید و در فرصت‌ها رویش تمرکز کنید."
+   },
+   "relatedLessons": [
+    "enemy_families",
+    "boss_mechanics",
+    "elemental_reactions"
+   ],
+   "sourcePage": "Tidewalker",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Tidewalker",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified",
+   "verificationNote": {
+    "en": "Name, type and class verified against the wiki Cargo Enemies table on 2026-12-28; strategy tips are general guidance.",
+    "fa": "نام، نوع و کلاس در 2026-12-28 با جدول Cargo Enemies ویکی بررسی شده‌اند؛ نکات راهبردی راهنمای عمومی است."
+   }
+  },
+  {
+   "id": "ereignis",
+   "name": "Ereignis",
+   "nameFa": "Ereignis",
+   "type": "",
+   "typeFa": "نامشخص",
+   "class": "Boss",
+   "classFa": "باس",
+   "wikiId": "eny_0080_reaper",
+   "sprite": "guides/enemies/ereignis.webp",
+   "assetStatus": "not_bundled",
+   "description": {
+    "en": "Boss enemy of the  faction. This entry records its verified wiki classification; tips below are general combat guidance.",
+    "fa": "دشمنی از ردهٔ باس و گروه نامشخص. این مدخل طبقه‌بندی تأییدشدهٔ ویکی را ثبت می‌کند و نکات زیر راهنمای عمومی نبرد است."
+   },
+   "tip": {
+    "en": "A major boss encounter. Expect scripted phases and punishing area attacks; learn the telegraphs and keep a defensive cooldown ready.",
+    "fa": "نبرد باس مهم. فازهای فیلم‌نامه‌ای و حمله‌های منطقه‌ای سنگین انتظار می‌رود؛ علامت‌ها را یاد بگیرید و مهارت دفاعی آماده نگه دارید."
+   },
+   "relatedLessons": [
+    "enemy_families",
+    "boss_mechanics",
+    "elemental_reactions"
+   ],
+   "sourcePage": "Ereignis",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Ereignis",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified",
+   "verificationNote": {
+    "en": "Name, type and class verified against the wiki Cargo Enemies table on 2026-12-28; strategy tips are general guidance.",
+    "fa": "نام، نوع و کلاس در 2026-12-28 با جدول Cargo Enemies ویکی بررسی شده‌اند؛ نکات راهبردی راهنمای عمومی است."
+   }
+  }
+ ],
+ "world": [
+  {
+   "id": "talos_ii",
+   "name": {
+    "en": "Talos-II",
+    "fa": "تالوس-II"
+   },
+   "kicker": {
+    "en": "THE SETTING",
+    "fa": "محل وقوع"
+   },
+   "summary": {
+    "en": "The second moon of the gas giant Talos, settled by Terrans who crossed the Cosmic Gate about 152 years before the story.",
+    "fa": "قمر دوم سیارهٔ غول‌پیکر تالوس که حدود 152 سال پیش از داستان، توسط تران‌هایی که از دروازهٔ کیهانی گذشتند سکونت یافت."
+   },
+   "body": [
+    {
+     "en": "Talos-II has a nitrogen-rich atmosphere, breathable oxygen and enough greenhouse gases to stay warm. After the Cosmic Gate collapsed, the stranded settlers built outposts and towns across the moon.",
+     "fa": "تالوس-II جوّی غنی از نیتروژن، اکسیژن قابل تنفس و گازهای گلخانه‌ای کافی برای گرم ماندن دارد. پس از فروپاشی دروازهٔ کیهانی، ساکنان گرفتار، پاسگاه‌ها و شهرهایی در سراسر قمر ساختند."
+    },
+    {
+     "en": "Endfield Industries, the UWST, the Hongshan Academy of Sciences and other factions now compete and cooperate over resources, territory and Blight control.",
+     "fa": "Endfield Industries، اتحادیهٔ کارگری UWST، آکادمی علوم هونگشان و گروه‌های دیگر اکنون بر سر منابع، قلمرو و کنترل بلایت رقابت و همکاری می‌کنند."
+    }
+   ],
+   "facts": [
+    {
+     "en": "Second moon of the gas giant Talos",
+     "fa": "قمر دوم سیارهٔ غول‌پیکر تالوس"
+    },
+    {
+     "en": "Playable regions so far: Valley IV and Wuling",
+     "fa": "مناطق قابل بازی تاکنون: Valley IV و وولینگ"
+    },
+    {
+     "en": "Home base: OMV Dijiang in geostationary orbit",
+     "fa": "پایگاه اصلی: OMV Dijiang در مدار زمین‌آهنگ"
+    }
+   ],
+   "image": "guides/world/talos_ii.webp",
+   "assetStatus": "not_bundled",
+   "relatedLessons": [
+    "welcome_to_talos",
+    "world_story",
+    "wuling_blight_guide"
+   ],
+   "sourcePage": "Talos-II",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Talos-II",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "valley_iv",
+   "name": {
+    "en": "Valley IV",
+    "fa": "والی IV"
+   },
+   "kicker": {
+    "en": "REGION · CHAPTER I",
+    "fa": "منطقه · فصل یک"
+   },
+   "summary": {
+    "en": "A frontier mining region chosen by the UWST for its mineral wealth, and the setting of the main story's Chapter I.",
+    "fa": "منطقهٔ معدنی مرزی که UWST به دلیل ثروت معدنی‌اش برگزید و محل وقوع فصل یک داستان اصلی است."
+   },
+   "body": [
+    {
+     "en": "With support from Endfield Industries, the UWST built quarries, mines, production bases and research facilities in Valley IV to pursue applied Originium technology.",
+     "fa": "UWST با پشتیبانی Endfield Industries در Valley IV معدن‌ها، پایگاه‌های تولید و تأسیسات پژوهشی برای فناوری کاربردی اوریجینیوم ساخت."
+    },
+    {
+     "en": "A disastrous accident deprived the region of its Great Originium Oak and made investors more cautious. Endfield's arrival begins the playable story and the local AIC build-out.",
+     "fa": "یک حادثهٔ فاجعه‌بار منطقه را از بلوط بزرگ اوریجینیوم محروم کرد و سرمایه‌گذاران را محتاط‌تر ساخت. ورود Endfield آغاز داستان قابل بازی و ساخت AIC محلی است."
+    }
+   ],
+   "facts": [
+    {
+     "en": "Main region at launch",
+     "fa": "منطقهٔ اصلی در زمان عرضه"
+    },
+    {
+     "en": "Regional currency: Valley Stock Bills",
+     "fa": "ارز منطقه‌ای: Stock Bill والی"
+    },
+    {
+     "en": "Key hub: the Endfield-leased Hub Base",
+     "fa": "مرکز کلیدی: پایگاه Hub اجاره‌شده توسط Endfield"
+    }
+   ],
+   "image": "guides/world/valley_iv.webp",
+   "assetStatus": "not_bundled",
+   "relatedLessons": [
+    "valley_iv_guide",
+    "exploration_regions",
+    "regional_stock_bills"
+   ],
+   "sourcePage": "Valley IV",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Valley_IV",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "wuling",
+   "name": {
+    "en": "Wuling",
+    "fa": "وولینگ"
+   },
+   "kicker": {
+    "en": "REGION · BLIGHT CONTROL",
+    "fa": "منطقه · کنترل بلایت"
+   },
+   "summary": {
+    "en": "A lush region of bamboo forests and clean rivers, home to the Hongshan Academy of Sciences' Blight control operations.",
+    "fa": "منطقه‌ای سرسبز با جنگل‌های بامبو و رودهای پاک، میزبان عملیات کنترل بلایت آکادمی علوم هونگشان."
+   },
+   "body": [
+    {
+     "en": "Wuling is the second playable region. Its people plan transport carefully to avoid disrupting the environment, leaving areas such as Jingyu Valley largely untouched.",
+     "fa": "وولینگ دومین منطقهٔ قابل بازی است. مردم آن در برنامه‌ریزی حمل‌ونقل دقت می‌کنند تا به محیط آسیب نزنند و مناطقی مانند درهٔ جینگوی را تقریباً دست‌نخورده نگه داشته‌اند."
+    },
+    {
+     "en": "Beneath the rivers lies the Wuling Very Large Rift, the largest documented Blight rift. Blight surges to the surface as Blight Tides and threatens the region's water and wildlife.",
+     "fa": "زیر رودها شکاف بسیار بزرگ وولینگ، بزرگ‌ترین شکاف ثبت‌شدهٔ بلایت، قرار دارد. بلایت به‌صورت «مدهای بلایت» به سطح می‌آید و آب و حیات وحش منطقه را تهدید می‌کند."
+    }
+   ],
+   "facts": [
+    {
+     "en": "Second playable region",
+     "fa": "دومین منطقهٔ قابل بازی"
+    },
+    {
+     "en": "Scientific lead: Hongshan Academy of Sciences",
+     "fa": "مرجع علمی: آکادمی علوم هونگشان"
+    },
+    {
+     "en": "Regional currency: Wuling Stock Bills",
+     "fa": "ارز منطقه‌ای: Stock Bill وولینگ"
+    }
+   ],
+   "image": "guides/world/wuling.webp",
+   "assetStatus": "not_bundled",
+   "relatedLessons": [
+    "wuling_blight_guide",
+    "world_story",
+    "regional_stock_bills"
+   ],
+   "sourcePage": "Wuling",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Wuling",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "dijiang",
+   "name": {
+    "en": "OMV Dijiang",
+    "fa": "OMV Dijiang"
+   },
+   "kicker": {
+    "en": "ORBITAL HEADQUARTERS",
+    "fa": "مقر مداری"
+   },
+   "summary": {
+    "en": "Endfield Industries' Originium-powered orbital vessel and the Endministrator's home base above Talos-II.",
+    "fa": "کشتی مداری اوریجینیوم‌سوز Endfield Industries و پایگاه خانگی Endministrator در بالای تالوس-II."
+   },
+   "body": [
+    {
+     "en": "The Dijiang serves as headquarters while the Endministrator operates on the surface. Its cabins host operator training, manufacturing, reception and the Growth Chamber.",
+     "fa": "Dijiang هنگام فعالیت Endministrator روی سطح، نقش مقر فرماندهی را دارد. کابین‌های آن میزبان آموزش اپراتورها، تولید، پذیرایی و اتاق رشد هستند."
+    },
+    {
+     "en": "Between missions you return to the Dijiang to collect production, manage operators, raise trust and run Growth Chamber cultivation.",
+     "fa": "بین مأموریت‌ها به Dijiang بازمی‌گردید تا تولید را جمع کنید، اپراتورها را مدیریت کنید، اعتماد را بالا ببرید و پرورش اتاق رشد را اجرا کنید."
+    }
+   ],
+   "facts": [
+    {
+     "en": "Originium-powered Multi-surface Vessel",
+     "fa": "کشتی چندسطحی اوریجینیوم‌سوز"
+    },
+    {
+     "en": "Geostationary orbit above Talos-II",
+     "fa": "مدار زمین‌آهنگ بالای تالوس-II"
+    },
+    {
+     "en": "Cabins include Manufacturing and Growth Chamber",
+     "fa": "کابین‌ها شامل تولید و اتاق رشد است"
+    }
+   ],
+   "image": "guides/world/dijiang.webp",
+   "assetStatus": "not_bundled",
+   "relatedLessons": [
+    "aic_factory",
+    "factory_layout_logistics",
+    "daily_routine"
+   ],
+   "sourcePage": "OMV Dijiang",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/OMV_Dijiang",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "aic",
+   "name": {
+    "en": "Automated Industry Complex",
+    "fa": "مجموعهٔ صنعت خودکار (AIC)"
+   },
+   "kicker": {
+    "en": "INDUSTRIAL SYSTEM",
+    "fa": "سامانهٔ صنعتی"
+   },
+   "summary": {
+    "en": "Endfield's modular factory technology: a small team can deploy automated extraction, refining and logistics across a region.",
+    "fa": "فناوری کارخانهٔ ماژولار اندفیلد: تیمی کوچک می‌تواند استخراج، تصفیه و لجستیک خودکار را در یک منطقه مستقر کند."
+   },
+   "body": [
+    {
+     "en": "The AIC miniaturizes and modularizes industrial machinery. Facilities are placed inside a PAC and connected by belts, pipes and power relays.",
+     "fa": "AIC ماشین‌آلات صنعتی را کوچک و ماژولار می‌کند. تأسیسات درون یک PAC قرار می‌گیرند و با نوار نقاله، لوله و رلهٔ نیرو به هم وصل می‌شوند."
+    },
+    {
+     "en": "AIC production supplies construction, consumables and trade goods. Trading AIC products at outposts feeds regional development and raises capacity.",
+     "fa": "تولید AIC ساخت‌وساز، اقلام مصرفی و کالاهای تجاری را تأمین می‌کند. تجارت محصولات AIC در پاسگاه‌ها توسعهٔ منطقه‌ای را تغذیه و ظرفیت را بالا می‌برد."
+    }
+   ],
+   "facts": [
+    {
+     "en": "Core building: PAC",
+     "fa": "واحد اصلی ساخت: PAC"
+    },
+    {
+     "en": "Connected by belts, pipes and power",
+     "fa": "متصل با نوار نقاله، لوله و نیرو"
+    },
+    {
+     "en": "Upgraded through the AIC Factory Plan",
+     "fa": "ارتقا از طریق طرح کارخانهٔ AIC"
+    }
+   ],
+   "image": "guides/world/aic.webp",
+   "assetStatus": "not_bundled",
+   "relatedLessons": [
+    "aic_factory",
+    "factory_layout_logistics",
+    "production_chains_blueprints"
+   ],
+   "sourcePage": "Automated Industry Complex",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Automated_Industry_Complex",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "blight",
+   "name": {
+    "en": "Blight",
+    "fa": "بلایت"
+   },
+   "kicker": {
+    "en": "WORLD HAZARD",
+    "fa": "خطر جهانی"
+   },
+   "summary": {
+    "en": "Hazardous Æther-related phenomena across Talos-II, divided into Active and Static Blight.",
+    "fa": "پدیده‌های خطرناک مرتبط با اتر در سراسر تالوس-II که به بلایت فعال و ایستا تقسیم می‌شوند."
+   },
+   "body": [
+    {
+     "en": "Blight is a general term for hazardous subterranean, surface, atmospheric and orbital phenomena. Active Blight can spread and corrupt living things; Static Blight persists in places.",
+     "fa": "بلایت اصطلاحی کلی برای پدیده‌های خطرناک زیرزمینی، سطحی، جوی و مداری است. بلایت فعال می‌تواند گسترش یابد و موجودات زنده را آلوده کند؛ بلایت ایستا در مکان‌ها باقی می‌ماند."
+    },
+    {
+     "en": "Wuling's Blight rifts, Blight Tides and Blightshade enemies make Blight a core gameplay and story threat in the region.",
+     "fa": "شکاف‌های بلایت، مدهای بلایت و دشمنان Blightshade در وولینگ، بلایت را به تهدیدی اصلی در گیم‌پلی و داستان منطقه تبدیل می‌کنند."
+    }
+   ],
+   "facts": [
+    {
+     "en": "Two categories: Active and Static Blight",
+     "fa": "دو دسته: بلایت فعال و ایستا"
+    },
+    {
+     "en": "Wuling hosts the largest documented Blight rift",
+     "fa": "وولینگ میزبان بزرگ‌ترین شکاف ثبت‌شدهٔ بلایت است"
+    },
+    {
+     "en": "Related enemies: Blightshades and corrupted wildlife",
+     "fa": "دشمنان مرتبط: Blightshadeها و حیات وحش آلوده"
+    }
+   ],
+   "image": "guides/world/blight.webp",
+   "assetStatus": "not_bundled",
+   "relatedLessons": [
+    "wuling_blight_guide",
+    "world_story",
+    "enemy_families"
+   ],
+   "sourcePage": "Blight",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Blight",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "endfield_industries",
+   "name": {
+    "en": "Endfield Industries",
+    "fa": "Endfield Industries"
+   },
+   "kicker": {
+    "en": "FACTION",
+    "fa": "گروه"
+   },
+   "summary": {
+    "en": "The protagonist company founded by Rhodes Island and partners to explore and develop Talos-II.",
+    "fa": "شرکت اصلی داستان که با همکاری Rhodes Island و شرکا برای کاوش و توسعهٔ تالوس-II تأسیس شد."
+   },
+   "body": [
+    {
+     "en": "Endfield Industries is an independent company focused on frontier construction, geological survey and industrial technology. The Endministrator leads it from the OMV Dijiang.",
+     "fa": "Endfield Industries شرکتی مستقل با تمرکز بر ساخت‌وساز مرزی، نقشه‌برداری زمین‌شناسی و فناوری صنعتی است. Endministrator آن را از OMV Dijiang رهبری می‌کند."
+    },
+    {
+     "en": "Its breakthroughs include the Automated Industry Complex (AIC) and Protocol-Originium technology, used to push back frontiers and respond to Aggeloi and Blight threats.",
+     "fa": "دستاوردهای آن شامل مجموعهٔ صنعت خودکار (AIC) و فناوری Protocol-Originium است که برای گسترش مرزها و پاسخ به تهدیدهای Aggeloi و بلایت به کار می‌روند."
+    }
+   ],
+   "facts": [
+    {
+     "en": "Type: independent company",
+     "fa": "نوع: شرکت مستقل"
+    },
+    {
+     "en": "Leaders: Endministrator and Perlica",
+     "fa": "رهبران: Endministrator و Perlica"
+    },
+    {
+     "en": "Headquarters: OMV Dijiang",
+     "fa": "مقر: OMV Dijiang"
+    }
+   ],
+   "image": "guides/world/endfield_industries.webp",
+   "assetStatus": "not_bundled",
+   "relatedLessons": [
+    "welcome_to_talos",
+    "world_story",
+    "aic_factory"
+   ],
+   "sourcePage": "Endfield Industries",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Endfield_Industries",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  }
+ ],
+ "factory": [
+  {
+   "id": "electric_pylon",
+   "name": "Electric Pylon",
+   "nameFa": "Electric Pylon",
+   "category": "power",
+   "categoryLabel": {
+    "en": "Power",
+    "fa": "نیرو"
+   },
+   "wikiType": "Power",
+   "rarity": 1,
+   "power": 0,
+   "icon": "guides/factory/electric_pylon.webp",
+   "assetStatus": "not_bundled",
+   "description": {
+    "en": "The basic power relay that extends the AIC grid to nearby machines.",
+    "fa": "رلهٔ پایهٔ نیرو که شبکهٔ AIC را به ماشین‌های اطراف گسترش می‌دهد."
+   },
+   "relatedLessons": [
+    "aic_factory",
+    "factory_layout_logistics",
+    "power_and_mining"
+   ],
+   "sourcePage": "Electric Pylon",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Electric_Pylon",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "relay_tower",
+   "name": "Relay Tower",
+   "nameFa": "Relay Tower",
+   "category": "power",
+   "categoryLabel": {
+    "en": "Power",
+    "fa": "نیرو"
+   },
+   "wikiType": "Power",
+   "rarity": 1,
+   "power": 0,
+   "icon": "guides/factory/relay_tower.webp",
+   "assetStatus": "not_bundled",
+   "description": {
+    "en": "A power relay tower used to bridge longer gaps in the grid.",
+    "fa": "برج رلهٔ نیرو برای پوشش فاصله‌های بیشتر در شبکه."
+   },
+   "relatedLessons": [
+    "aic_factory",
+    "factory_layout_logistics",
+    "power_and_mining"
+   ],
+   "sourcePage": "Relay Tower",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Relay_Tower",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "thermal_bank",
+   "name": "Thermal Bank",
+   "nameFa": "Thermal Bank",
+   "category": "power",
+   "categoryLabel": {
+    "en": "Power",
+    "fa": "نیرو"
+   },
+   "wikiType": "Power",
+   "rarity": 2,
+   "power": 0,
+   "icon": "guides/factory/thermal_bank.webp",
+   "assetStatus": "not_bundled",
+   "description": {
+    "en": "Stores thermal energy and helps stabilize power supply for the factory.",
+    "fa": "انرژی گرمایی را ذخیره و به تثبیت تأمین نیروی کارخانه کمک می‌کند."
+   },
+   "relatedLessons": [
+    "aic_factory",
+    "factory_layout_logistics",
+    "power_and_mining"
+   ],
+   "sourcePage": "Thermal Bank",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Thermal_Bank",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "xiranite_pylon",
+   "name": "Xiranite Pylon",
+   "nameFa": "Xiranite Pylon",
+   "category": "power",
+   "categoryLabel": {
+    "en": "Power",
+    "fa": "نیرو"
+   },
+   "wikiType": "Power",
+   "rarity": 1,
+   "power": 0,
+   "icon": "guides/factory/xiranite_pylon.webp",
+   "assetStatus": "not_bundled",
+   "description": {
+    "en": "A Wuling power pylon that integrates Xiranite energy into the local grid.",
+    "fa": "دکل نیروی وولینگ که انرژی زیرانیت را در شبکهٔ محلی ادغام می‌کند."
+   },
+   "relatedLessons": [
+    "aic_factory",
+    "factory_layout_logistics",
+    "power_and_mining"
+   ],
+   "sourcePage": "Xiranite Pylon",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Xiranite_Pylon",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "xiranite_relay",
+   "name": "Xiranite Relay",
+   "nameFa": "Xiranite Relay",
+   "category": "power",
+   "categoryLabel": {
+    "en": "Power",
+    "fa": "نیرو"
+   },
+   "wikiType": "Power",
+   "rarity": 1,
+   "power": 0,
+   "icon": "guides/factory/xiranite_relay.webp",
+   "assetStatus": "not_bundled",
+   "description": {
+    "en": "A Wuling relay that extends Xiranite power coverage.",
+    "fa": "رلهٔ وولینگ برای گسترش پوشش نیروی زیرانیت."
+   },
+   "relatedLessons": [
+    "aic_factory",
+    "factory_layout_logistics",
+    "power_and_mining"
+   ],
+   "sourcePage": "Xiranite Relay",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Xiranite_Relay",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "electric_mining_rig",
+   "name": "Electric Mining Rig",
+   "nameFa": "Electric Mining Rig",
+   "category": "extraction",
+   "categoryLabel": {
+    "en": "Extraction",
+    "fa": "استخراج"
+   },
+   "wikiType": "Resourcing",
+   "rarity": 2,
+   "power": 5,
+   "icon": "guides/factory/electric_mining_rig.webp",
+   "assetStatus": "not_bundled",
+   "description": {
+    "en": "Automatically extracts solid ore from a mineral node inside its footprint.",
+    "fa": "به‌صورت خودکار سنگ را از گرهٔ معدنی در محدودهٔ خود استخراج می‌کند."
+   },
+   "relatedLessons": [
+    "aic_factory",
+    "factory_layout_logistics",
+    "power_and_mining"
+   ],
+   "sourcePage": "Electric Mining Rig",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Electric_Mining_Rig",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "electric_mining_rig_mk2",
+   "name": "Electric Mining Rig Mk II",
+   "nameFa": "Electric Mining Rig Mk II",
+   "category": "extraction",
+   "categoryLabel": {
+    "en": "Extraction",
+    "fa": "استخراج"
+   },
+   "wikiType": "Resourcing",
+   "rarity": 3,
+   "power": 10,
+   "icon": "guides/factory/electric_mining_rig_mk2.webp",
+   "assetStatus": "not_bundled",
+   "description": {
+    "en": "A faster, higher-output mining rig for developed production lines.",
+    "fa": "دستگاه معدن‌کاوی سریع‌تر و پربازده‌تر برای خطوط تولید توسعه‌یافته."
+   },
+   "relatedLessons": [
+    "aic_factory",
+    "factory_layout_logistics",
+    "power_and_mining"
+   ],
+   "sourcePage": "Electric Mining Rig Mk II",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Electric_Mining_Rig_Mk_II",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "fluid_pump",
+   "name": "Fluid Pump",
+   "nameFa": "Fluid Pump",
+   "category": "extraction",
+   "categoryLabel": {
+    "en": "Extraction",
+    "fa": "استخراج"
+   },
+   "wikiType": "Resourcing",
+   "rarity": 2,
+   "power": 10,
+   "icon": "guides/factory/fluid_pump.webp",
+   "assetStatus": "not_bundled",
+   "description": {
+    "en": "Extracts fluids such as Clean Water from surface or underground fluid nodes.",
+    "fa": "سیالاتی مانند آب پاک را از گره‌های سیال سطحی یا زیرزمینی استخراج می‌کند."
+   },
+   "relatedLessons": [
+    "aic_factory",
+    "factory_layout_logistics",
+    "power_and_mining"
+   ],
+   "sourcePage": "Fluid Pump",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Fluid_Pump",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "gas_extractor",
+   "name": "Gas Extractor",
+   "nameFa": "Gas Extractor",
+   "category": "extraction",
+   "categoryLabel": {
+    "en": "Extraction",
+    "fa": "استخراج"
+   },
+   "wikiType": "Resourcing",
+   "rarity": 2,
+   "power": 0,
+   "icon": "guides/factory/gas_extractor.webp",
+   "assetStatus": "not_bundled",
+   "description": {
+    "en": "Extracts gases such as Inergen from gas vents.",
+    "fa": "گازهایی مانند اینرژن را از دریچه‌های گاز استخراج می‌کند."
+   },
+   "relatedLessons": [
+    "aic_factory",
+    "factory_layout_logistics",
+    "power_and_mining"
+   ],
+   "sourcePage": "Gas Extractor",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Gas_Extractor",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "hydro_mining_rig",
+   "name": "Hydro Mining Rig",
+   "nameFa": "Hydro Mining Rig",
+   "category": "extraction",
+   "categoryLabel": {
+    "en": "Extraction",
+    "fa": "استخراج"
+   },
+   "wikiType": "Resourcing",
+   "rarity": 3,
+   "power": 0,
+   "icon": "guides/factory/hydro_mining_rig.webp",
+   "assetStatus": "not_bundled",
+   "description": {
+    "en": "A Wuling mining rig that uses water/hydraulic extraction on local deposits.",
+    "fa": "دستگاه معدن‌کاوی وولینگ که با آب/استخراج هیدرولیک از ذخایر محلی بهره می‌برد."
+   },
+   "relatedLessons": [
+    "aic_factory",
+    "factory_layout_logistics",
+    "power_and_mining"
+   ],
+   "sourcePage": "Hydro Mining Rig",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Hydro_Mining_Rig",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "portable_originium_rig",
+   "name": "Portable Originium Rig",
+   "nameFa": "Portable Originium Rig",
+   "category": "extraction",
+   "categoryLabel": {
+    "en": "Extraction",
+    "fa": "استخراج"
+   },
+   "wikiType": "Resourcing",
+   "rarity": 1,
+   "power": 0,
+   "icon": "guides/factory/portable_originium_rig.webp",
+   "assetStatus": "not_bundled",
+   "description": {
+    "en": "A compact rig for extracting Originium in the field.",
+    "fa": "دستگاه فشرده‌ای برای استخراج اوریجینیوم در میدان."
+   },
+   "relatedLessons": [
+    "aic_factory",
+    "factory_layout_logistics",
+    "power_and_mining"
+   ],
+   "sourcePage": "Portable Originium Rig",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Portable_Originium_Rig",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "refining_unit",
+   "name": "Refining Unit",
+   "nameFa": "Refining Unit",
+   "category": "production",
+   "categoryLabel": {
+    "en": "Production",
+    "fa": "تولید"
+   },
+   "wikiType": "Production I",
+   "rarity": 1,
+   "power": 5,
+   "icon": "guides/factory/refining_unit.webp",
+   "assetStatus": "not_bundled",
+   "description": {
+    "en": "Refines raw ore and plant input into basic materials; the first production step for many chains.",
+    "fa": "سنگ خام و گیاه را به مواد پایه تصفیه می‌کند؛ نخستین گام تولید در بسیاری از زنجیره‌ها."
+   },
+   "relatedLessons": [
+    "aic_factory",
+    "factory_layout_logistics",
+    "power_and_mining"
+   ],
+   "sourcePage": "Refining Unit",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Refining_Unit",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "shredding_unit",
+   "name": "Shredding Unit",
+   "nameFa": "Shredding Unit",
+   "category": "production",
+   "categoryLabel": {
+    "en": "Production",
+    "fa": "تولید"
+   },
+   "wikiType": "Production I",
+   "rarity": 1,
+   "power": 5,
+   "icon": "guides/factory/shredding_unit.webp",
+   "assetStatus": "not_bundled",
+   "description": {
+    "en": "Shreds raw plants and ingredients into powder or intermediate inputs.",
+    "fa": "گیاهان و مواد خام را به پودر یا ورودی‌های میانی خرد می‌کند."
+   },
+   "relatedLessons": [
+    "aic_factory",
+    "factory_layout_logistics",
+    "power_and_mining"
+   ],
+   "sourcePage": "Shredding Unit",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Shredding_Unit",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "moulding_unit",
+   "name": "Moulding Unit",
+   "nameFa": "Moulding Unit",
+   "category": "production",
+   "categoryLabel": {
+    "en": "Production",
+    "fa": "تولید"
+   },
+   "wikiType": "Production I",
+   "rarity": 2,
+   "power": 10,
+   "icon": "guides/factory/moulding_unit.webp",
+   "assetStatus": "not_bundled",
+   "description": {
+    "en": "Shapes refined materials into parts and components using moulds.",
+    "fa": "متریال‌های تصفیه‌شده را با قالب به قطعات و اجزا شکل می‌دهد."
+   },
+   "relatedLessons": [
+    "aic_factory",
+    "factory_layout_logistics",
+    "power_and_mining"
+   ],
+   "sourcePage": "Moulding Unit",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Moulding_Unit",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "fitting_unit",
+   "name": "Fitting Unit",
+   "nameFa": "Fitting Unit",
+   "category": "production",
+   "categoryLabel": {
+    "en": "Production",
+    "fa": "تولید"
+   },
+   "wikiType": "Production I",
+   "rarity": 2,
+   "power": 20,
+   "icon": "guides/factory/fitting_unit.webp",
+   "assetStatus": "not_bundled",
+   "description": {
+    "en": "Assembles components into more complex fitments for production chains.",
+    "fa": "اجزا را برای زنجیره‌های تولید به مجموعه‌های پیچیده‌تر مونتاژ می‌کند."
+   },
+   "relatedLessons": [
+    "aic_factory",
+    "factory_layout_logistics",
+    "power_and_mining"
+   ],
+   "sourcePage": "Fitting Unit",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Fitting_Unit",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "gearing_unit",
+   "name": "Gearing Unit",
+   "nameFa": "Gearing Unit",
+   "category": "production",
+   "categoryLabel": {
+    "en": "Production",
+    "fa": "تولید"
+   },
+   "wikiType": "Production II",
+   "rarity": 1,
+   "power": 10,
+   "icon": "guides/factory/gearing_unit.webp",
+   "assetStatus": "not_bundled",
+   "description": {
+    "en": "Produces gears and mechanical parts from refined inputs.",
+    "fa": "از ورودی‌های تصفیه‌شده چرخ‌دنده و قطعات مکانیکی تولید می‌کند."
+   },
+   "relatedLessons": [
+    "aic_factory",
+    "factory_layout_logistics",
+    "power_and_mining"
+   ],
+   "sourcePage": "Gearing Unit",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Gearing_Unit",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "grinding_unit",
+   "name": "Grinding Unit",
+   "nameFa": "Grinding Unit",
+   "category": "production",
+   "categoryLabel": {
+    "en": "Production",
+    "fa": "تولید"
+   },
+   "wikiType": "Production II",
+   "rarity": 4,
+   "power": 50,
+   "icon": "guides/factory/grinding_unit.webp",
+   "assetStatus": "not_bundled",
+   "description": {
+    "en": "Grinds materials into fine powders at higher throughput.",
+    "fa": "متریال‌ها را با توان عبوری بالاتر به پودر ریز آسیاب می‌کند."
+   },
+   "relatedLessons": [
+    "aic_factory",
+    "factory_layout_logistics",
+    "power_and_mining"
+   ],
+   "sourcePage": "Grinding Unit",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Grinding_Unit",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "reactor_crucible",
+   "name": "Reactor Crucible",
+   "nameFa": "Reactor Crucible",
+   "category": "production",
+   "categoryLabel": {
+    "en": "Production",
+    "fa": "تولید"
+   },
+   "wikiType": "Production II",
+   "rarity": 3,
+   "power": 50,
+   "icon": "guides/factory/reactor_crucible.webp",
+   "assetStatus": "not_bundled",
+   "description": {
+    "en": "A high-power production facility for advanced smelting and synthesis.",
+    "fa": "تأسیسات تولید پرقدرت برای ذوب و سنتز پیشرفته."
+   },
+   "relatedLessons": [
+    "aic_factory",
+    "factory_layout_logistics",
+    "power_and_mining"
+   ],
+   "sourcePage": "Reactor Crucible",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Reactor_Crucible",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "forge_of_luminance",
+   "name": "Forge of Luminance",
+   "nameFa": "Forge of Luminance",
+   "category": "production",
+   "categoryLabel": {
+    "en": "Production",
+    "fa": "تولید"
+   },
+   "wikiType": "Production I",
+   "rarity": 4,
+   "power": 0,
+   "icon": "guides/factory/forge_of_luminance.webp",
+   "assetStatus": "not_bundled",
+   "description": {
+    "en": "A Wuling production forge linked to advanced Xiranite-era recipes.",
+    "fa": "کارخانهٔ تولید وولینگ مرتبط با دستورهای پیشرفتهٔ دورهٔ زیرانیت."
+   },
+   "relatedLessons": [
+    "aic_factory",
+    "factory_layout_logistics",
+    "power_and_mining"
+   ],
+   "sourcePage": "Forge of Luminance",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Forge_of_Luminance",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "filling_unit",
+   "name": "Filling Unit",
+   "nameFa": "Filling Unit",
+   "category": "production",
+   "categoryLabel": {
+    "en": "Production",
+    "fa": "تولید"
+   },
+   "wikiType": "Production II",
+   "rarity": 3,
+   "power": 20,
+   "icon": "guides/factory/filling_unit.webp",
+   "assetStatus": "not_bundled",
+   "description": {
+    "en": "Fills bottles and containers with processed liquids.",
+    "fa": "بطری‌ها و ظرف‌ها را با مایعات فرآوری‌شده پر می‌کند."
+   },
+   "relatedLessons": [
+    "aic_factory",
+    "factory_layout_logistics",
+    "power_and_mining"
+   ],
+   "sourcePage": "Filling Unit",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Filling_Unit",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "packaging_unit",
+   "name": "Packaging Unit",
+   "nameFa": "Packaging Unit",
+   "category": "production",
+   "categoryLabel": {
+    "en": "Production",
+    "fa": "تولید"
+   },
+   "wikiType": "Production II",
+   "rarity": 3,
+   "power": 20,
+   "icon": "guides/factory/packaging_unit.webp",
+   "assetStatus": "not_bundled",
+   "description": {
+    "en": "Packages finished goods into shipping crates for trade and storage.",
+    "fa": "کالاهای نهایی را برای تجارت و ذخیره‌سازی در جعبه‌های حمل بسته‌بندی می‌کند."
+   },
+   "relatedLessons": [
+    "aic_factory",
+    "factory_layout_logistics",
+    "power_and_mining"
+   ],
+   "sourcePage": "Packaging Unit",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Packaging_Unit",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "planting_unit",
+   "name": "Planting Unit",
+   "nameFa": "Planting Unit",
+   "category": "production",
+   "categoryLabel": {
+    "en": "Production",
+    "fa": "تولید"
+   },
+   "wikiType": "Production I",
+   "rarity": 3,
+   "power": 20,
+   "icon": "guides/factory/planting_unit.webp",
+   "assetStatus": "not_bundled",
+   "description": {
+    "en": "Automates planting and cultivation of selected crops and herbs in the AIC.",
+    "fa": "کاشت و پرورش خودکار محصولات و گیاهان منتخب را در AIC انجام می‌دهد."
+   },
+   "relatedLessons": [
+    "aic_factory",
+    "factory_layout_logistics",
+    "power_and_mining"
+   ],
+   "sourcePage": "Planting Unit",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Planting_Unit",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "seed_picking_unit",
+   "name": "Seed-Picking Unit",
+   "nameFa": "Seed-Picking Unit",
+   "category": "production",
+   "categoryLabel": {
+    "en": "Production",
+    "fa": "تولید"
+   },
+   "wikiType": "Production I",
+   "rarity": 3,
+   "power": 10,
+   "icon": "guides/factory/seed_picking_unit.webp",
+   "assetStatus": "not_bundled",
+   "description": {
+    "en": "Collects seeds and plant by-products from planting lines.",
+    "fa": "بذرها و محصولات جانبی گیاهی را از خطوط کاشت جمع‌آوری می‌کند."
+   },
+   "relatedLessons": [
+    "aic_factory",
+    "factory_layout_logistics",
+    "power_and_mining"
+   ],
+   "sourcePage": "Seed-Picking Unit",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Seed-Picking_Unit",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "converger",
+   "name": "Converger",
+   "nameFa": "Converger",
+   "category": "logistics",
+   "categoryLabel": {
+    "en": "Logistics",
+    "fa": "لجستیک"
+   },
+   "wikiType": "Logistics Units",
+   "rarity": 2,
+   "power": 0,
+   "icon": "guides/factory/converger.webp",
+   "assetStatus": "not_bundled",
+   "description": {
+    "en": "Merges multiple belt lanes into one output lane.",
+    "fa": "چند مسیر نوار نقاله را به یک مسیر خروجی ادغام می‌کند."
+   },
+   "relatedLessons": [
+    "aic_factory",
+    "factory_layout_logistics",
+    "power_and_mining"
+   ],
+   "sourcePage": "Converger",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Converger",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "splitter",
+   "name": "Splitter",
+   "nameFa": "Splitter",
+   "category": "logistics",
+   "categoryLabel": {
+    "en": "Logistics",
+    "fa": "لجستیک"
+   },
+   "wikiType": "Logistics Units",
+   "rarity": 2,
+   "power": 0,
+   "icon": "guides/factory/splitter.webp",
+   "assetStatus": "not_bundled",
+   "description": {
+    "en": "Splits one belt lane into several outputs for parallel machines.",
+    "fa": "یک مسیر نوار نقاله را برای ماشین‌های موازی به چند خروجی تقسیم می‌کند."
+   },
+   "relatedLessons": [
+    "aic_factory",
+    "factory_layout_logistics",
+    "power_and_mining"
+   ],
+   "sourcePage": "Splitter",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Splitter",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "belt_bridge",
+   "name": "Belt Bridge",
+   "nameFa": "Belt Bridge",
+   "category": "logistics",
+   "categoryLabel": {
+    "en": "Logistics",
+    "fa": "لجستیک"
+   },
+   "wikiType": "Logistics Units",
+   "rarity": 2,
+   "power": 0,
+   "icon": "guides/factory/belt_bridge.webp",
+   "assetStatus": "not_bundled",
+   "description": {
+    "en": "Carries items over belts, pipes or terrain without mixing them.",
+    "fa": "اقلام را بدون ترکیب‌شدن از روی نوارها، لوله‌ها یا زمین عبور می‌دهد."
+   },
+   "relatedLessons": [
+    "aic_factory",
+    "factory_layout_logistics",
+    "power_and_mining"
+   ],
+   "sourcePage": "Belt Bridge",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Belt_Bridge",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "pipe_bridge",
+   "name": "Pipe Bridge",
+   "nameFa": "Pipe Bridge",
+   "category": "logistics",
+   "categoryLabel": {
+    "en": "Logistics",
+    "fa": "لجستیک"
+   },
+   "wikiType": "Logistics Units",
+   "rarity": 2,
+   "power": 0,
+   "icon": "guides/factory/pipe_bridge.webp",
+   "assetStatus": "not_bundled",
+   "description": {
+    "en": "Crosses fluids over other pipes or belts without connecting them.",
+    "fa": "سیالات را بدون اتصال از روی لوله‌ها یا نوارهای دیگر عبور می‌دهد."
+   },
+   "relatedLessons": [
+    "aic_factory",
+    "factory_layout_logistics",
+    "power_and_mining"
+   ],
+   "sourcePage": "Pipe Bridge",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Pipe_Bridge",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "item_control_port",
+   "name": "Item Control Port",
+   "nameFa": "Item Control Port",
+   "category": "logistics",
+   "categoryLabel": {
+    "en": "Logistics",
+    "fa": "لجستیک"
+   },
+   "wikiType": "Logistics Units",
+   "rarity": 2,
+   "power": 0,
+   "icon": "guides/factory/item_control_port.webp",
+   "assetStatus": "not_bundled",
+   "description": {
+    "en": "Allows controlled insertion/extraction of items at a logistics junction.",
+    "fa": "درج و برداشت کنترل‌شدهٔ اقلام را در اتصال لجستیکی ممکن می‌کند."
+   },
+   "relatedLessons": [
+    "aic_factory",
+    "factory_layout_logistics",
+    "power_and_mining"
+   ],
+   "sourcePage": "Item Control Port",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Item_Control_Port",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "conduit_inlet",
+   "name": "Conduit Inlet",
+   "nameFa": "Conduit Inlet",
+   "category": "logistics",
+   "categoryLabel": {
+    "en": "Logistics",
+    "fa": "لجستیک"
+   },
+   "wikiType": "Depot Access",
+   "rarity": 3,
+   "power": 0,
+   "icon": "guides/factory/conduit_inlet.webp",
+   "assetStatus": "not_bundled",
+   "description": {
+    "en": "Feeds items or fluids from a depot connection into the production network.",
+    "fa": "اقلام یا سیالات را از اتصال انبار به شبکهٔ تولید وارد می‌کند."
+   },
+   "relatedLessons": [
+    "aic_factory",
+    "factory_layout_logistics",
+    "power_and_mining"
+   ],
+   "sourcePage": "Conduit Inlet",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Conduit_Inlet",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "depot_loader",
+   "name": "Depot Loader",
+   "nameFa": "Depot Loader",
+   "category": "logistics",
+   "categoryLabel": {
+    "en": "Logistics",
+    "fa": "لجستیک"
+   },
+   "wikiType": "Depot Access",
+   "rarity": 3,
+   "power": 0,
+   "icon": "guides/factory/depot_loader.webp",
+   "assetStatus": "not_bundled",
+   "description": {
+    "en": "Loads finished items from the factory into depot storage.",
+    "fa": "اقلام نهایی را از کارخانه به انبار بارگیری می‌کند."
+   },
+   "relatedLessons": [
+    "aic_factory",
+    "factory_layout_logistics",
+    "power_and_mining"
+   ],
+   "sourcePage": "Depot Loader",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Depot_Loader",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "depot_unloader",
+   "name": "Depot Unloader",
+   "nameFa": "Depot Unloader",
+   "category": "logistics",
+   "categoryLabel": {
+    "en": "Logistics",
+    "fa": "لجستیک"
+   },
+   "wikiType": "Depot Access",
+   "rarity": 3,
+   "power": 0,
+   "icon": "guides/factory/depot_unloader.webp",
+   "assetStatus": "not_bundled",
+   "description": {
+    "en": "Unloads stored items onto belts for use in production.",
+    "fa": "اقلام ذخیره‌شده را روی نوار برای مصرف در تولید تخلیه می‌کند."
+   },
+   "relatedLessons": [
+    "aic_factory",
+    "factory_layout_logistics",
+    "power_and_mining"
+   ],
+   "sourcePage": "Depot Unloader",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Depot_Unloader",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "gun_tower",
+   "name": "Gun Tower",
+   "nameFa": "Gun Tower",
+   "category": "defense",
+   "categoryLabel": {
+    "en": "Defense",
+    "fa": "دفاع"
+   },
+   "wikiType": "Combat & Support",
+   "rarity": 1,
+   "power": 5,
+   "icon": "guides/factory/gun_tower.webp",
+   "assetStatus": "not_bundled",
+   "description": {
+    "en": "A basic automated defense tower that shoots nearby hostile targets.",
+    "fa": "برج دفاعی خودکار پایه که به اهداف خصم نزدیک شلیک می‌کند."
+   },
+   "relatedLessons": [
+    "aic_factory",
+    "factory_layout_logistics",
+    "power_and_mining"
+   ],
+   "sourcePage": "Gun Tower",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Gun_Tower",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "medical_tower",
+   "name": "Medical Tower",
+   "nameFa": "Medical Tower",
+   "category": "defense",
+   "categoryLabel": {
+    "en": "Defense",
+    "fa": "دفاع"
+   },
+   "wikiType": "Combat & Support",
+   "rarity": 1,
+   "power": 5,
+   "icon": "guides/factory/medical_tower.webp",
+   "assetStatus": "not_bundled",
+   "description": {
+    "en": "A support tower that provides healing/sustain in its area.",
+    "fa": "برج پشتیبانی که در محدودهٔ خود درمان/بقا فراهم می‌کند."
+   },
+   "relatedLessons": [
+    "aic_factory",
+    "factory_layout_logistics",
+    "power_and_mining"
+   ],
+   "sourcePage": "Medical Tower",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Medical_Tower",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "beam_tower",
+   "name": "Beam Tower",
+   "nameFa": "Beam Tower",
+   "category": "defense",
+   "categoryLabel": {
+    "en": "Defense",
+    "fa": "دفاع"
+   },
+   "wikiType": "Combat & Support",
+   "rarity": 4,
+   "power": 10,
+   "icon": "guides/factory/beam_tower.webp",
+   "assetStatus": "not_bundled",
+   "description": {
+    "en": "An energy defense tower with continuous beam fire.",
+    "fa": "برج دفاعی انرژی با آتش پیوستهٔ پرتو."
+   },
+   "relatedLessons": [
+    "aic_factory",
+    "factory_layout_logistics",
+    "power_and_mining"
+   ],
+   "sourcePage": "Beam Tower",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Beam_Tower",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "grenade_tower",
+   "name": "Grenade Tower",
+   "nameFa": "Grenade Tower",
+   "category": "defense",
+   "categoryLabel": {
+    "en": "Defense",
+    "fa": "دفاع"
+   },
+   "wikiType": "Combat & Support",
+   "rarity": 2,
+   "power": 10,
+   "icon": "guides/factory/grenade_tower.webp",
+   "assetStatus": "not_bundled",
+   "description": {
+    "en": "An area-denial tower that lobs explosive grenades at groups.",
+    "fa": "برج کنترل منطقه‌ای که نارنجک‌های انفجاری به گروه‌ها پرتاب می‌کند."
+   },
+   "relatedLessons": [
+    "aic_factory",
+    "factory_layout_logistics",
+    "power_and_mining"
+   ],
+   "sourcePage": "Grenade Tower",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Grenade_Tower",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "sentry_tower",
+   "name": "Sentry Tower",
+   "nameFa": "Sentry Tower",
+   "category": "defense",
+   "categoryLabel": {
+    "en": "Defense",
+    "fa": "دفاع"
+   },
+   "wikiType": "Combat & Support",
+   "rarity": 4,
+   "power": 20,
+   "icon": "guides/factory/sentry_tower.webp",
+   "assetStatus": "not_bundled",
+   "description": {
+    "en": "An automated sentry tower with stronger detection and firepower.",
+    "fa": "برج دیده‌بان خودکار با شناسایی و آتش قوی‌تر."
+   },
+   "relatedLessons": [
+    "aic_factory",
+    "factory_layout_logistics",
+    "power_and_mining"
+   ],
+   "sourcePage": "Sentry Tower",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Sentry_Tower",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  },
+  {
+   "id": "surge_tower",
+   "name": "Surge Tower",
+   "nameFa": "Surge Tower",
+   "category": "defense",
+   "categoryLabel": {
+    "en": "Defense",
+    "fa": "دفاع"
+   },
+   "wikiType": "Combat & Support",
+   "rarity": 4,
+   "power": 20,
+   "icon": "guides/factory/surge_tower.webp",
+   "assetStatus": "not_bundled",
+   "description": {
+    "en": "An electrical defense tower that shocks enemies in range.",
+    "fa": "برج دفاعی الکتریکی که دشمنان در محدوده را برق می‌گیرد."
+   },
+   "relatedLessons": [
+    "aic_factory",
+    "factory_layout_logistics",
+    "power_and_mining"
+   ],
+   "sourcePage": "Surge Tower",
+   "sourceUrl": "https://endfield.wiki.gg/wiki/Surge_Tower",
+   "gameVersion": "1.7",
+   "contentVersion": "academy-2026-12-28",
+   "lastUpdated": "2026-12-28",
+   "verificationStatus": "verified"
+  }
+ ]
+}

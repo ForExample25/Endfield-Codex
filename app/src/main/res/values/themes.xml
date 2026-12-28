@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base app theme applied after the splash screen hands off. -->
+    <style name="Theme.EndfieldCodex" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/splash_background</item>
+    </style>
+
+    <!-- Android 12+ system splash screen with the Endfield Codex logo (backported to older versions by core-splashscreen). -->
+    <style name="Theme.EndfieldCodex.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/splash_background</item>
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+        <item name="postSplashScreenTheme">@style/Theme.EndfieldCodex</item>
+    </style>
+</resources>

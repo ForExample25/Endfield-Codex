@@ -1,0 +1,32 @@
+# Example local configuration.
+#
+# Copy to local.properties (gitignored) and fill in real values for a fully
+# working local build, or omit the file entirely for the safe placeholder build:
+# the public repository ships placeholder source configuration only, the app
+# still compiles/runs, and unconfigured online sources report NEEDS_CONFIG.
+
+sdk.dir=/path/to/Android/Sdk
+
+# Optional secure content proxy URL (API keys are never bundled in the app).
+endfield.contentProxyUrl=
+
+# Optional override for the in-app GitHub Releases update feed.
+# Leave blank to use https://api.github.com/repos/ForExample25/Endfield-Codex/releases
+endfield.updateFeedUrl=
+
+# Official website / news / video endpoints (injected into BuildConfig at build time).
+endfield.cmsBase=
+endfield.cmsAppCode=
+endfield.siteBase=
+endfield.siteLang=en-us
+
+# YouTube channel ids and display labels.
+endfield.ytChannelEn=
+endfield.ytChannelHypergryph=
+endfield.ytChannelJp=
+endfield.label.ytEn=YouTube · Official Channel (EN)
+endfield.label.ytHypergryph=YouTube · Publisher Channel
+endfield.label.ytJp=YouTube · Official Channel (JP)
+
+# X (Twitter) handle without the leading @.
+endfield.xHandle=
