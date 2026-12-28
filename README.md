@@ -19,36 +19,51 @@ configured locally for permitted sources.
 > artwork, characters and data belong to their respective rights holders. See
 > [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) and [`LICENSE`](LICENSE).
 
-## Media policy of this public repository
+## Public repository vs. full release APK
 
-This repository is **source-and-text only**. To respect the rights of Gryphline
-/ Hypergryph and third-party media hosts, the public repository does **not**
-bundle official game images, icons, textures, videos, animations or
-third-party-downloaded media:
+This public GitHub repository contains **source code, text/data JSON, fonts, project
+vectors and documentation only**. To respect the rights of Gryphline / Hypergryph and
+third-party media hosts, the repository does **not** track or redistribute official game
+artwork, icons, textures, guide images, videos or animations, and it does **not** track a
+prebuilt APK. A clean clone builds a source-only debug APK with neutral placeholders.
 
-- **Not bundled:** official operator portraits and splash art, weapon icons and
-  illustrations, gear icons, game class/element/weapon/rarity icons,
-  Academy/Codex guide images (120 target records), showcase videos, and
-  Endfield emblems.
-- **Bundled:** app source code, text/data JSON, original project icons, generic
-  Lucide-derived vector icons, OFL fonts, license texts and the YouTube player
-  HTML.
-- **Placeholders instead of faked media:** whenever an image path has no local
-  file, the UI renders a neutral placeholder (category vector, initials tile or
-  image-off icon) and labels the asset status as *Not bundled in public build*.
-  No other item's image is substituted. Text-only features continue to work
-  fully offline.
-- **Online and optional paths preserved:** News / Videos / Gallery feeds and
-  optional HD splash/video downloads still exist in code. Their endpoints and
-  media URLs are **empty placeholders** in the public repository and are only
-  injected from local-only configuration for sources you are permitted to use.
-  Without configuration, unconfigured feeds report *Needs config* and optional
-  downloads fail cleanly with a "not configured" message.
+A **complete, self-contained signed full APK** is built locally from a private external
+asset store outside the repository and published as a **GitHub Release asset** with its
+SHA-256 checksum:
+
+- Release page: <https://github.com/ForExample25/Endfield-Codex/releases/tag/v0.1.0-beta>
+  (`Endfield-Codex-Beta-0.1.0.apk` + `Endfield-Codex-Beta-0.1.0.apk.sha256`)
+- **Bundled in the full APK:** 36 operator portraits, 87 weapon icons, 82 weapon full
+  illustrations, 30 gear set icons, 291 gear piece icons, 120 Academy/Codex guide images
+  (50 item icons, 26 enemy sprites, 37 factory icons, 7 world images), the legacy
+  Swordmancer image, 88 original game UI icon resources (63 XML + 25 PNG), all text/data
+  JSON, 13 OFL fonts, the license registry and YouTube player HTML. Everything works
+  offline and the APK runs standalone without Termux, the asset store or external files.
+- **Optional on-demand media:** 36 HD operator splash images and 25 showcase videos stay
+  optional downloads described by `content/data/media_manifest.json` with verified URLs and
+  SHA-256 in the full APK; they are not baked into the APK.
+- **Incomplete releases are blocked:** release Gradle tasks fail when no complete external
+  asset store is configured, and the release script validates every required image, icon
+  resource and URL before building and verifies the APK contents before staging. Missing
+  assets can never be silently dropped into a "complete" release APK.
+- **Source-only placeholders:** without external assets only debug builds are allowed;
+  whenever an image path has no local file, the UI shows a neutral placeholder (category
+  vector, initials tile or image-off icon) and labels the status accordingly. No other
+  item's image is substituted. Text-only features work fully offline.
+- **No GitHub Actions publishing:** there are no workflows that could publish an incomplete
+  APK; publication is an explicit local step with authenticated `gh`.
+- **Online and optional paths preserved:** News / Videos / Gallery feeds and optional HD
+  splash/video downloads exist in code. In the tracked source JSON endpoints and media URLs
+  are empty placeholders; real endpoints come from gitignored `local.properties`, and a
+  full build merges `content/data-overlay.json` from the external asset store. A clean
+  clone without local configuration reports *Needs config* and optional downloads fail
+  cleanly with a "not configured" message.
 - **Provenance records:** `content/data/academy_assets.json` and
-  `content/data/media_manifest.json` keep attribution, source URLs (for
-  text/wiki references), dimensions and SHA-256 hashes for traceability. Every
-  Academy/Codex asset record is marked `not_bundled`; all 61 optional media URLs
-  are empty.
+  `content/data/media_manifest.json` keep attribution, source URLs (for text/wiki
+  references), dimensions and SHA-256 hashes. In the public tree the 120 asset records are
+  sanitized as `not_bundled` and all 61 optional media URLs are empty; at full-build time
+  `generateContentAssets` switches asset statuses to `bundled_local` and restores full
+  license/policy wording in the generated APK data without changing tracked files.
 
 ## Features
 
@@ -64,15 +79,15 @@ third-party-downloaded media:
   per-stage and overall progress bars, Continue Learning, quiz pass threshold
   with retry, Mark as Completed and prev/next navigation. Progress persists in
   DataStore across restarts. Lesson image blocks keep their captions, credits
-  and an amber *Placeholder — not bundled* indicator when no local image is
-  present.
+  and bundled-image / placeholder badges: the full APK shows the bundled artwork
+  offline, while source-only builds show neutral placeholders.
 - **Codex (Guides → Codex)** — offline text reference with **50 items**
   (search, category and rarity filters, detail pages with uses, sources and
   rarity), **97 glossary terms**, **26 enemies**, **7 world entries** and **37
   factory facilities**, all cross-linked with the relevant lessons. Metadata
-  panels show each entry's asset path, source URL/page, verification date and
-  the *Not bundled in public build* status; missing images show neutral
-  placeholders.
+  panels show each entry's asset path, source URL/page, verification date and asset
+  status (bundled in the full APK; placeholder in source-only builds); missing
+  images show neutral placeholders.
 - **News, Videos & Gallery** — optional online feeds (official website news /
   video library, official YouTube channel Atom feeds, X and YouTube Data API via
   a user-configured secure proxy) cached in Room for offline reading. Live
@@ -80,9 +95,9 @@ third-party-downloaded media:
   bundled.
 - **Optional media downloads** — 36 HD operator splash art entries and 25
   optional showcase videos are described in `content/data/media_manifest.json`
-  with sizes and SHA-256 hashes. In the public repo every URL is empty; when
-  configured locally, files download on demand into the app's private cache
-  after size and hash verification.
+  with sizes and SHA-256 hashes. In the public repo every URL is empty; the full
+  release APK carries verified URLs from the external overlay, and files download
+  on demand into the app's private cache after size and hash verification.
 - **Settings** — light/dark theme, English/Persian, content source and secure
   proxy controls, storage management, **App updates** (GitHub Releases APK
   checker + downloader/installer), **About & Community** (owner + Telegram
@@ -115,32 +130,76 @@ export `ANDROID_HOME` / `ANDROID_SDK_ROOT`. Copy
 sdk.dir=/path/to/Android/Sdk
 ```
 
-Then build/test from the project root:
+### Source-only public build (no game media)
 
 ```bash
-# JVM unit tests + Android lint + debug APK
+# JVM unit tests + Android lint + source-only debug APK (no game images)
 gradle :app:testDebugUnitTest :app:lintDebug :app:assembleDebug
 
-# Release build (R8 code + resource shrinking enabled, signed when configured)
-gradle :app:assembleRelease
-gradle :app:bundleRelease
+# Verify the tracked public tree is source/text-only and sanitized
+python3 tools/check_public_repo.py
+```
 
-# Build both release artifacts and copy them to release/ with stable names
-gradle :app:stageRelease
+A clean clone builds and runs with **no local configuration at all** (other than the SDK
+path): placeholder source configuration is used, unconfigured online feeds report
+`NEEDS_CONFIG`, optional downloads fail cleanly, and `assembleDebug` produces a source-only
+debug APK with neutral placeholders. Release tasks (`assembleRelease`, `bundleRelease`) are
+intentionally blocked when the complete external asset store is absent: they fail with a
+clear error instead of producing an incomplete release APK.
+
+### Complete full APK (offline images + signed release)
+
+The full build requires a private external asset store **outside** the repository:
+
+```text
+$ENDFIELD_ASSETS_DIR/            # default: ~/endfield-codex-assets
+├── assets/                      # 647 required WebP images (operators/weapons/gear/guides)
+├── res/drawable/                # 63 original game UI drawable XML icons
+├── res/drawable-nodpi/          # 25 original game UI PNG icons (20 override placeholders)
+└── content/data-overlay.json    # real source URLs + 61 optional media URLs + config wording
+```
+
+Set `ENDFIELD_ASSETS_DIR` (or pass `--assets-dir`, or Gradle `-Pendfield.assetsDir=...`),
+configure release signing (below), then run:
+
+```bash
+# Validate store -> build debug + signed release -> verify both APKs -> stage dist/ + SHA-256
+tools/build-full-release.sh --assets-dir "$ENDFIELD_ASSETS_DIR"
+
+# Include JVM unit tests and lint in the same run
+tools/build-full-release.sh --assets-dir "$ENDFIELD_ASSETS_DIR" --with-checks
+```
+
+For advanced/manual runs:
+
+```bash
+gradle :app:generateContentAssets :app:stageExternalAssets :app:assembleDebug :app:assembleRelease \
+  -Pendfield.assetsDir="$ENDFIELD_ASSETS_DIR"
+python3 tools/verify_apk.py --repo . --assets-dir "$ENDFIELD_ASSETS_DIR" \
+  --apk app/build/outputs/apk/debug/app-debug.apk --mode debug
+python3 tools/verify_apk.py --repo . --assets-dir "$ENDFIELD_ASSETS_DIR" \
+  --apk app/build/outputs/apk/release/app-release.apk --mode release
 ```
 
 Outputs:
 
-- Debug APK: `app/build/outputs/apk/debug/app-debug.apk`
-- Release outputs: `app/build/outputs/apk/release/app-release.apk`,
-  `app/build/outputs/bundle/release/app-release.aab`
-- Staged release copies (gitignored, generated by `stageRelease`):
-  `release/Endfield-Codex-Beta-0.1.0.apk` and
-  `release/Endfield-Codex-Beta-0.1.0.aab`
-
-A clean clone builds and runs with **no local configuration at all** (other
-than the SDK path): placeholder source configuration is used, unconfigured
-online feeds report `NEEDS_CONFIG`, and optional media downloads fail cleanly.
+- **Full signed release APK staged locally (gitignored):**
+  `dist/Endfield-Codex-Beta-0.1.0.apk`
+- **SHA-256 file:** `dist/Endfield-Codex-Beta-0.1.0.apk.sha256`
+- Debug full output: `app/build/outputs/apk/debug/app-debug.apk` (verified to contain all
+  647 images, 88 game icons and full-build data)
+- Release output: `app/build/outputs/apk/release/app-release.apk`
+- Published full APK: **GitHub Release asset** on
+  <https://github.com/ForExample25/Endfield-Codex/releases/tag/v0.1.0-beta>
+  (`Endfield-Codex-Beta-0.1.0.apk`, published together with its `.sha256`).
+- The public repository keeps `app/src/main/assets`, `app/src/main/res/drawable` and
+  `content/data/` source-only. `gradle :app:stageExternalAssets` copies external media and
+  icon resources into `app/build/generated/endfieldExternal` at build time (generated build
+  dir, never committed), and a generated `keep.xml` prevents R8/resource shrinking from
+  stripping unreferenced game icons.
+- `tools/verify_external_assets.py`, `tools/verify_apk.py`,
+  `tools/check_public_repo.py`, `tools/build-full-release.sh` and
+  `tools/asset-contract.json` are the tracked validation/build contract.
 
 ### Release signing
 
@@ -159,9 +218,11 @@ keyAlias=...
 keyPassword=...
 ```
 
-If signing is not configured, `assembleRelease` produces an unsigned build and
-`stageRelease` refuses to stage it. `*.jks`, `*.keystore`, `*.aab`, `*.apk`,
-`keystore.properties` and `local.properties` are gitignored.
+If signing is not configured, release tasks refuse to build
+(`verifyReleaseSigning`) instead of producing an unsigned APK. `*.jks`,
+`*.keystore`, `*.aab`, `*.apk`, `keystore.properties`, `local.properties`,
+`local-config/`, `release/` and `dist/` are gitignored. The only tracked media are
+the 15 launcher PNGs and 13 OFL TTF fonts.
 
 ### R8 / ProGuard
 
@@ -190,7 +251,7 @@ The public repository ships **placeholder** source configuration only:
     `endfield.contentProxyUrl`, `endfield.updateFeedUrl`.
   - `local-config/data-overlay.json` (gitignored) — optional overlay merged by
     `generateContentAssets` into `app/build/generated/endfieldAssets/data`
-    before assets are packaged:
+    before assets are packaged for local source-only builds:
 
 ```json
 {
@@ -213,9 +274,16 @@ The public repository ships **placeholder** source configuration only:
 }
 ```
 
-Only configure URLs for sources and media you are legally permitted to use.
-`generateContentAssets` merges the overlay at build time; it never adds media
-files to the repository.
+For a complete build, the overlay is read from
+`$ENDFIELD_ASSETS_DIR/content/data-overlay.json` (validated to cover all 484 source URLs
+and 61 optional media entries) and takes precedence over `local-config/`.
+`generateContentAssets` marks the copied `academy.json` / `academy_codex.json` asset
+statuses as `bundled_local`, restores full license/policy wording in
+`academy_assets.json`, and `generateLicenses` switches the proprietary/wiki notices to
+full-APK wording; none of this changes the tracked `content/data/` files.
+
+Only configure URLs for sources and media you are legally permitted to use. The overlay
+never adds media files to the repository.
 
 See [`docs/CONTENT_PROXY.md`](docs/CONTENT_PROXY.md) for the optional secure
 proxy contract used by API-key sources and
@@ -254,12 +322,13 @@ Android 13+ the panel shows an **Enable notifications** prompt that requests
 HD media downloads (splash art / videos), when configured, post live progress
 on the same silent `downloads` channel, plus complete/failed notifications.
 
-To publish an update, create a GitHub Release on `ForExample25/Endfield-Codex`
-whose tag/name contains the new numeric version (e.g. `v0.2.0-beta`) and attach
-the release APK (e.g. `Endfield-Codex-Beta-0.2.0.apk`). Draft releases and
-releases without an `.apk` asset are ignored. The system installer enforces the
-usual Android rules: the new APK must be signed with the same signing key as the
-installed build.
+To publish an update, build a complete full APK with `tools/build-full-release.sh`,
+then create a GitHub Release on `ForExample25/Endfield-Codex` whose tag/name contains
+the new numeric version (e.g. `v0.2.0-beta`) and attach `dist/`'s APK (e.g.
+`Endfield-Codex-Beta-0.2.0.apk`) together with its `.sha256` file. The release asset
+is never committed to Git. Draft releases and releases without an `.apk` asset are
+ignored. The system installer enforces the usual Android rules: the new APK must be
+signed with the same signing key as the installed build.
 
 For local testing or forks, `endfield.updateFeedUrl` in `local.properties`
 (or `ENDFIELD_UPDATE_FEED_URL`) overrides the feed URL at build time; leave it
@@ -278,7 +347,10 @@ texts and third-party asset notices are read from `licenses/texts/` and
 The registry is bundled into the APK and rendered fully offline by
 `Settings → Open Source Licenses` with search, expandable full license texts,
 clickable source links, copyright/attribution and asset notices (fonts, Lucide
-icons, wiki CC BY-SA 4.0 text, and the proprietary game-name/data notice).
+icons, wiki CC BY-SA 4.0 text, and the proprietary game-name/data notice). When
+built with the external asset store, the generated proprietary and wiki notices
+describe the bundled official game artwork/icons under unofficial non-commercial fan
+use; in source-only builds they state that the repository bundles no game artwork.
 
 ## Permissions & network security
 
@@ -304,9 +376,9 @@ proxies (`10.0.2.2`, `127.0.0.1`, `localhost`). App backup is disabled
 | Path | Purpose |
 | --- | --- |
 | `app/src/main/java/com/fem/endfield_codex/` | Kotlin sources (Compose UI, Academy/Codex, Room, online content providers, media downloads, updater, licenses UI) |
-| `app/src/main/res/` | Original project and Lucide-derived vector drawables, 13 OFL font TTFs, project launcher icons, themes and network security config |
-| `app/src/main/assets/` | Only `youtube_player.html` (and an empty `news/.gitkeep`); **no game media is bundled** |
-| `content/data/` | Public text/data JSON: catalog, operators, weapons, gear, `academy.json` (10 stages, 50 lessons, 174 questions), `academy_codex.json` (50 items, 97 glossary terms, 26 enemies, 7 world entries, 37 facilities), `academy_assets.json` (120 provenance records, `not_bundled`), `media_manifest.json` (61 optional-media records, blank URLs). Merged into `assets/data/` at build time by `generateContentAssets` |
+| `app/src/main/res/` | Source-only project and Lucide-derived vector placeholder drawables; a complete build overlays 88 original game icon resources (63 XML + 25 PNG, staged in `build/generated/endfieldExternal/res`); 13 OFL font TTFs, project launcher icons, themes and network security config |
+| `app/src/main/assets/` | Only `youtube_player.html` (and an empty `news/.gitkeep`); the complete build stages 647 game/guide images plus generated data/licenses from `build/` at build time; **no game media is tracked** |
+| `content/data/` | Public text/data JSON: catalog, operators, weapons, gear, `academy.json` (10 stages, 50 lessons, 174 questions), `academy_codex.json` (50 items, 97 glossary terms, 26 enemies, 7 world entries, 37 facilities), `academy_assets.json` (120 provenance records, sanitized `not_bundled`), `media_manifest.json` (61 optional-media records, blank URLs). Merged into `assets/data/` at build time by `generateContentAssets` (full builds transform statuses/licenses/policy in the generated copy) |
 | `licenses/texts/` | Canonical license texts (MIT app, Apache-2.0, CC BY-SA 4.0, ISC/MIT Lucide, four OFL fonts) bundled into the offline registry |
 | `docs/FONTS.md` | Bundled font families and OFL attribution |
 | `docs/CONTENT_PROXY.md` | Optional secure content proxy contract and reference Worker |
@@ -314,9 +386,11 @@ proxies (`10.0.2.2`, `127.0.0.1`, `localhost`). App backup is disabled
 | `docs/licenses/` | OFL font license texts |
 
 Local-only paths ignored by Git (not part of the public repository):
-`local.properties`, `keystore.properties`, `local-config/`, `release/`, `dist/`,
+`local.properties`, `keystore.properties`, `local-config/`, `dist/`, `release/`,
 `app/build/`, `.gradle/`, `.kotlin/`, `source_assets/`, `optimized_media/`,
-`scripts/`, `ASSETS.md` and internal audit files under `docs/`.
+`scripts/`, `ASSETS.md`, internal audit files under `docs/`. The external asset
+store (`$ENDFIELD_ASSETS_DIR`, default `~/endfield-codex-assets`) lives outside the
+repository. No APK/AAB or game image/icon is tracked in Git.
 
 ## Licenses & credits
 
@@ -326,7 +400,7 @@ Local-only paths ignored by Git (not part of the public repository):
 | Generic/category vector icons derived from Lucide (including Feather-derived icons) | Lucide Contributors; Feather portions © Cole Bemis | ISC + MIT — [`licenses/texts/ISC-Lucide.txt`](licenses/texts/ISC-Lucide.txt) |
 | Barlow, Chakra Petch, Mikhak, Vazirmatn fonts (unmodified TTFs) | Respective font authors | SIL OFL 1.1 — `licenses/texts/OFL-*.txt` |
 | Operator/weapon/gear guides, Learning Academy and Codex text adapted from Endfield Talos Wiki | © Endfield Talos Wiki contributors | CC BY-SA 4.0 — [`licenses/texts/CC-BY-SA-4.0.txt`](licenses/texts/CC-BY-SA-4.0.txt) |
-| Arknights: Endfield names, trademarks, referenced factual data and any artwork/media fetched online | © Gryphline / Hypergryph and respective rights holders | Proprietary — not open-licensed; no game artwork is bundled in this repository |
+| Arknights: Endfield names, trademarks, game artwork/icons/guide images, referenced factual data and optional online media | © Gryphline / Hypergryph and respective rights holders | Proprietary — not open-licensed; game artwork/icons are bundled only in the complete full APK built from the external store for unofficial non-commercial fan use, and are not present in the public Git repository |
 | Runtime libraries (106 resolved artifacts: AndroidX/Compose, Room, Media3, OkHttp, Coil, Kotlin, etc.) | Respective authors | Apache License 2.0 — generated per-library registry in app + [`licenses/texts/Apache-2.0.txt`](licenses/texts/Apache-2.0.txt) |
 
 Full details: [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md),
@@ -346,3 +420,7 @@ material remains under its own terms.
 - [ ] Provide store listing assets (screenshots, feature graphic, descriptions).
 - [ ] Configure real content sources locally (see above) for production builds
       using permitted endpoints only.
+- [ ] Before distributing full APKs beyond the current fan beta, confirm
+      permissions/rights for each external game image/icon source and honor
+      rights-holder removal requests. Keep the external asset store private and
+      outside Git.

@@ -5,9 +5,12 @@ Arknights: Endfield. The MIT license in [`LICENSE`](LICENSE) covers only the
 original source code and original assets created by `@for_example_me`. The
 materials listed below remain under their own licenses and copyrights.
 
-This public repository is **source-and-text only** and bundles no official game
-artwork, icons, textures, videos, animations or third-party-downloaded media.
-See [`README.md`](README.md#media-policy-of-this-public-repository).
+This public repository contains **source code, text data, fonts and project
+vectors** and tracks no prebuilt APK and no official game artwork, icons,
+textures, videos, animations or third-party-downloaded media. A complete signed
+full APK is built locally from a private external asset store outside Git and
+published as a **GitHub Release asset** together with its SHA-256 checksum. See
+[`README.md`](README.md#public-repository-vs-full-release-apk).
 
 A complete, offline machine-generated list of every runtime dependency (name,
 version, license, copyright/attribution, source link and full license text) and
@@ -53,6 +56,13 @@ See [`docs/FONTS.md`](docs/FONTS.md) for weights, usage and sources.
   generic UI, category, element, class and weapon placeholders are simple
   Android VectorDrawables derived from Lucide icon geometry; they are not
   official game icons.
+- **Original game UI icon resources (full APK only):** a complete build
+  overlays 88 original game icon resources (63 VectorDrawable XMLs and 25 PNGs,
+  including rarity, class, element, weapon and brand icons) from the private
+  external asset store into the generated build resources. They are game
+  artwork © Gryphline / Hypergryph and are included only in the complete full
+  APK for unofficial non-commercial fan reference; the public Git repository
+  keeps neutral placeholder vectors instead.
 - **Endfield Codex logo** (`ic_codex_logo`, adaptive launcher icons, splash
   logo): original artwork created for this fan project, MIT licensed
   ([`licenses/texts/MIT-Endfield-Codex.txt`](licenses/texts/MIT-Endfield-Codex.txt)).
@@ -75,11 +85,20 @@ under the **Creative Commons Attribution-ShareAlike 4.0 International
   [`licenses/texts/CC-BY-SA-4.0.txt`](licenses/texts/CC-BY-SA-4.0.txt)
 - Adapted text remains available under CC BY-SA 4.0; attribution is shown in
   the app under Settings → Open Source Licenses → Assets.
-- **No wiki or game images are bundled.** `content/data/academy_assets.json`
-  records the 120 image paths referenced by Academy/Codex lessons and entries
-  (50 item icons, 26 enemy sprites, 37 facility icons, 7 world images) for
-  provenance only, with their source URLs, attribution and
-  `status: "not_bundled"`. The app displays neutral placeholders instead.
+- **Public repository:** no wiki or game images are tracked.
+  `content/data/academy_assets.json` records the 120 image paths referenced by
+  Academy/Codex lessons and entries (50 item icons, 26 enemy sprites, 37
+  facility icons, 7 world images) in sanitized form (`status: "not_bundled"`)
+  with source URLs and attribution for provenance. Source-only builds display
+  neutral placeholders instead.
+- **Complete full APK:** 120 guide images mirrored from the Endfield Talos Wiki
+  (plus operator portraits, weapon and gear illustrations and game icons from
+  the external asset store) are bundled for offline use. In that build
+  `academy_assets.json` is generated with `status: "bundled_local"` and full
+  attribution: game artwork © Gryphline / Hypergryph — unofficial
+  non-commercial fan use; mirrored via Endfield Talos Wiki (wiki text CC BY-SA
+  4.0). Missing assets use a neutral category placeholder and are recorded
+  under `missing`; no other item's icon is substituted.
 
 ## Game names, data, videos & trademarks (proprietary)
 
@@ -88,17 +107,22 @@ character designs, portraits, weapon illustrations, gear icons, class/element/
 weapon icons, textures, videos, animations and game data are the property of
 **Gryphline / Hypergryph** and their respective rights holders.
 
-These materials are **not** open-licensed. This public repository bundles **no**
-game artwork, icons, textures, videos, animations or third-party-downloaded
-media, and does not redistribute them. Game names, item/enemy/facility names and
-factual data are referenced only for informational, non-commercial fan use and
-are excluded from the MIT license. Any optional media downloads are disabled in
-the public build and only become available if a local build is configured with
-URLs for sources the builder is permitted to use; live News / Video / Gallery
-content is fetched at runtime from endpoints configured locally by the user.
-Endfield Codex is not affiliated with, endorsed by, sponsored by, or approved by
-Gryphline / Hypergryph. Rights holders may contact `@for_example_me` to request
-removal of any material.
+These materials are **not** open-licensed. The public Git repository tracks
+**no** game artwork, icons, textures, videos, animations or third-party-downloaded
+media. Game names, item/enemy/facility names and factual data are referenced
+only for informational, non-commercial fan use and are excluded from the MIT
+license. The complete full APK (built locally from the private external asset
+store and published as a GitHub Release asset) includes official game artwork,
+icons, textures, facility/enemy/item images, guide images and operator
+portraits for offline unofficial non-commercial fan use; the generated in-app
+license registry describes this. 36 HD operator splash images and 25 showcase
+videos remain optional on-demand downloads described by
+`content/data/media_manifest.json` (verified URLs and SHA-256 are present only
+in the full build; the public tree keeps them empty). Live News / Video /
+Gallery content is fetched at runtime from endpoints configured locally by the
+user. Endfield Codex is not affiliated with, endorsed by, sponsored by, or
+approved by Gryphline / Hypergryph. Rights holders may contact
+`@for_example_me` to request removal of any material.
 
 ## Trademarks & external services
 

@@ -246,7 +246,7 @@ internal fun searchKey(s: String): String =
             drawCircle(Amber.copy(alpha = 0.12f), radius = 62.dp.toPx(), center = c, style = Stroke(width = 1.5.dp.toPx()))
             drawCircle(Amber.copy(alpha = 0.11f), radius = 80.dp.toPx(), center = c, style = Stroke(width = 1.dp.toPx()))
         }
-        // Endfield Codex lockup and project logo watermark (no official game emblem).
+        // Endfield Codex lockup and project logo watermark.
         Icon(
             painterResource(R.drawable.ic_codex_logo),
             null,

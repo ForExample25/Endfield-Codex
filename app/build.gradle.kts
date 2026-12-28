@@ -39,6 +39,29 @@ val localProps = loadUtf8Properties(rootProject.file("local.properties"))
 fun localOrEnv(prop: String, env: String, default: String = ""): String =
     (localProps.getProperty(prop) ?: System.getenv(env) ?: default).trim()
 
+// Optional private external asset store for a complete offline release build.
+// The public repository tracks text/source only; media files live outside Git.
+// Precedence: -Pendfield.assetsDir=... > ENDFIELD_ASSETS_DIR > local.properties.
+val externalAssetsPath = listOfNotNull(
+    rootProject.findProperty("endfield.assetsDir") as? String,
+    System.getenv("ENDFIELD_ASSETS_DIR"),
+    localProps.getProperty("endfield.assetsDir")
+).map { it.trim() }.firstOrNull { it.isNotBlank() } ?: ""
+val externalAssetsDir: File? = if (externalAssetsPath.isNotBlank()) {
+    val f = File(externalAssetsPath).let { if (it.isAbsolute) it else rootProject.file(externalAssetsPath) }
+    f.canonicalFile
+} else null
+val hasFullAssets = externalAssetsDir != null
+if (externalAssetsDir != null) {
+    if (!externalAssetsDir.isDirectory) {
+        throw GradleException("External asset store does not exist or is not a directory: ${externalAssetsDir.path}")
+    }
+    val repoPath = rootProject.projectDir.canonicalFile.toPath()
+    if (externalAssetsDir.toPath().startsWith(repoPath)) {
+        throw GradleException("External asset store must be outside the repository: ${externalAssetsDir.path}")
+    }
+}
+
 // Optional build-time secure proxy URL (never an API key). Prefer configuring it in
 // the app (Settings → Content Sources → Content proxy).
 val contentProxyUrl = localOrEnv("endfield.contentProxyUrl", "ENDFIELD_CONTENT_PROXY_URL")
@@ -100,6 +123,7 @@ android {
         buildConfigField("String", "SRC_LABEL_YT_EN", "\"${escJava(srcLabelYtEn)}\"")
         buildConfigField("String", "SRC_LABEL_YT_HYPERGRYPH", "\"${escJava(srcLabelYtHypergryph)}\"")
         buildConfigField("String", "SRC_LABEL_YT_JP", "\"${escJava(srcLabelYtJp)}\"")
+        buildConfigField("boolean", "BUNDLED_ASSETS", hasFullAssets.toString())
     }
     buildFeatures { compose = true; buildConfig = true }
     compileOptions { sourceCompatibility = JavaVersion.VERSION_17; targetCompatibility = JavaVersion.VERSION_17 }
@@ -132,8 +156,14 @@ android {
             signingConfig = signingConfigs.findByName("release")
         }
     }
-    // Generated assets (merged content data + offline license registry).
+    // Generated assets (merged content data + offline license registry), plus
+    // staged external media/resources when a private asset store is configured.
     sourceSets.getByName("main").assets.srcDir(layout.buildDirectory.dir("generated/endfieldAssets"))
+    if (hasFullAssets) {
+        sourceSets.getByName("main").assets.srcDir(layout.buildDirectory.dir("generated/endfieldExternal/assets"))
+        sourceSets.getByName("debug").res.srcDir(layout.buildDirectory.dir("generated/endfieldExternal/res"))
+        sourceSets.getByName("release").res.srcDir(layout.buildDirectory.dir("generated/endfieldExternal/res"))
+    }
     lint {
         abortOnError = true
         checkReleaseBuilds = true
@@ -162,35 +192,162 @@ dependencies {
 }
 
 // ===========================================================================
-// Generated content assets
+// Generated content assets + external private asset store
 //
-// Public tracked data lives in /content/data with placeholder source links.
-// For local builds, real source URLs / media URLs from the gitignored
-// local-config/data-overlay.json are merged in at build time. Without the
-// overlay the placeholders are used and the app still compiles and runs.
+// Public tracked data lives in /content/data with placeholder source links and
+// sanitized "not_bundled" statuses. For local source-only debug builds, real
+// source URLs from gitignored local-config/data-overlay.json are merged in when
+// present. A complete offline build (required for release) additionally reads
+// ENDFIELD_ASSETS_DIR / -Pendfield.assetsDir, an asset store outside the repo:
+//   <store>/assets/...            required game/guide images (647 files)
+//   <store>/res/drawable/...      original drawable XML icons (63 files)
+//   <store>/res/drawable-nodpi/.. original PNG icons (25 files)
+//   <store>/content/data-overlay.json  real source + optional media URLs
+// The store is validated before staging; missing files fail the build loudly
+// and are never silently omitted from the APK.
 // ===========================================================================
+
+val verifyExternalAssets = tasks.register("verifyExternalAssets") {
+    group = "endfield"
+    description = "Validates the private external asset store required for a complete build."
+    onlyIf { hasFullAssets }
+    doLast {
+        val ext = externalAssetsDir ?: return@doLast
+        val script = rootProject.file("tools/verify_external_assets.py")
+        if (!script.isFile) throw GradleException("Missing external asset validator: ${script.path}")
+        val cmd = listOf(
+            "python3", script.absolutePath,
+            "--repo", rootProject.projectDir.absolutePath,
+            "--assets-dir", ext.absolutePath
+        )
+        val exit = ProcessBuilder(cmd).directory(rootProject.projectDir).inheritIO().start().waitFor()
+        if (exit != 0) {
+            throw GradleException(
+                "External asset store validation failed (exit $exit). A complete build requires every " +
+                "required image, icon resource and content URL. Fix ${ext.path} or unset " +
+                "ENDFIELD_ASSETS_DIR for a source-only debug build."
+            )
+        }
+    }
+}
+
+val stageExternalAssets = tasks.register("stageExternalAssets") {
+    group = "endfield"
+    description = "Stages private external media and original game icon resources into build/generated/endfieldExternal."
+    onlyIf { hasFullAssets }
+    dependsOn(verifyExternalAssets)
+    if (hasFullAssets) {
+        val ext = externalAssetsDir!!
+        inputs.dir(File(ext, "assets"))
+        inputs.dir(File(ext, "res"))
+        inputs.file(File(ext, "content/data-overlay.json"))
+    }
+    outputs.dir(layout.buildDirectory.dir("generated/endfieldExternal"))
+    doLast {
+        val ext = externalAssetsDir ?: return@doLast
+        val dest = layout.buildDirectory.dir("generated/endfieldExternal").get().asFile
+        dest.deleteRecursively()
+        dest.mkdirs()
+        val assetsSrc = File(ext, "assets")
+        if (!assetsSrc.isDirectory) throw GradleException("Missing external assets directory: ${assetsSrc.path}")
+        assetsSrc.copyRecursively(File(dest, "assets"), overwrite = true)
+        val drawableOut = File(dest, "res/drawable").apply { mkdirs() }
+        val seen = HashMap<String, String>()
+        for (rel in listOf("res/drawable", "res/drawable-nodpi")) {
+            val src = File(ext, rel)
+            if (!src.isDirectory) throw GradleException("Missing external resource directory: ${src.path}")
+            for (f in src.listFiles().orEmpty().filter { it.isFile }) {
+                val previous = seen.put(f.name, rel)
+                if (previous != null) {
+                    throw GradleException("Duplicate staged resource name ${f.name} in $previous and $rel")
+                }
+                f.copyTo(File(drawableOut, f.name), overwrite = true)
+            }
+        }
+        val iconNames = drawableOut.listFiles().orEmpty().filter { it.isFile }.map { it.nameWithoutExtension }.distinct().sorted()
+        if (iconNames.isEmpty()) throw GradleException("No external icon resources were staged from ${ext.path}/res")
+        // Keep every staged game icon through release resource shrinking.
+        val rawDir = File(dest, "res/raw").apply { mkdirs() }
+        File(rawDir, "keep.xml").writeText(
+            "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n" +
+                "<resources xmlns:tools=\"http://schemas.android.com/tools\"\n" +
+                "    tools:keep=\"" + iconNames.joinToString(",") { "@drawable/$it" } + "\" />\n",
+            Charsets.UTF_8
+        )
+        logger.lifecycle("Endfield external assets staged: ${iconNames.size} icon resources and media from ${ext.name}")
+    }
+}
 
 val generateContentAssets = tasks.register("generateContentAssets") {
     group = "endfield"
-    description = "Merges public content data with local-only source configuration."
+    description = "Merges public content data with local-only source configuration and full-build asset statuses."
+    if (hasFullAssets) dependsOn(verifyExternalAssets)
     val sourceDir = rootProject.file("content/data")
-    val overlay = rootProject.file("local-config/data-overlay.json")
+    val overlayFile = externalAssetsDir?.let { File(it, "content/data-overlay.json") } ?: rootProject.file("local-config/data-overlay.json")
     val outDir = layout.buildDirectory.dir("generated/endfieldAssets/data")
     inputs.dir(sourceDir)
-    if (overlay.exists()) inputs.file(overlay)
+    inputs.property("hasFullAssets", hasFullAssets)
+    if (hasFullAssets || overlayFile.exists()) inputs.file(overlayFile)
     outputs.dir(outDir)
     doLast {
         val slurper = JsonSlurper()
         val out = outDir.get().asFile
+        out.deleteRecursively()
         out.mkdirs()
+        if (hasFullAssets && !overlayFile.isFile) {
+            throw GradleException("Full build requires external content overlay: ${overlayFile.path}")
+        }
         @Suppress("UNCHECKED_CAST")
-        val overlayRoot = if (overlay.exists()) slurper.parse(overlay, "UTF-8") as? Map<String, Any?> else null
+        val overlayRoot = if (overlayFile.exists()) slurper.parse(overlayFile, "UTF-8") as? Map<String, Any?> else null
         @Suppress("UNCHECKED_CAST")
         val sourceUrls = (overlayRoot?.get("sourceUrls") as? Map<String, Any?>) ?: emptyMap()
         @Suppress("UNCHECKED_CAST")
         val mediaAssets = (overlayRoot?.get("mediaAssets") as? Map<String, Any?>) ?: emptyMap()
         @Suppress("UNCHECKED_CAST")
         val mediaConfig = (overlayRoot?.get("mediaConfig") as? Map<String, Any?>) ?: emptyMap()
+
+        fun transformFullStatuses(node: Any?) {
+            when (node) {
+                is MutableMap<*, *> -> {
+                    @Suppress("UNCHECKED_CAST")
+                    val map = node as MutableMap<Any?, Any?>
+                    for ((k, v) in map.entries.toList()) {
+                        if (k is String && (k == "assetStatus" || k == "status") && v == "not_bundled") {
+                            map[k] = "bundled_local"
+                        } else {
+                            transformFullStatuses(v)
+                        }
+                    }
+                }
+                is List<*> -> node.forEach { transformFullStatuses(it) }
+            }
+        }
+
+        fun applyFullAssetsTransform(name: String, data: Any?) {
+            if (!hasFullAssets || data == null) return
+            when (name) {
+                "academy_assets.json" -> {
+                    @Suppress("UNCHECKED_CAST")
+                    val root = data as? MutableMap<String, Any?> ?: return
+                    root["policy"] = "Only real game art mirrored from the official game/Endfield Talos Wiki is bundled under assets/guides/. Missing assets use a neutral category placeholder and are recorded under 'missing'; no other item's icon is substituted."
+                    (root["sources"] as? List<*>)?.forEach { item ->
+                        @Suppress("UNCHECKED_CAST")
+                        val src = item as? MutableMap<String, Any?> ?: return@forEach
+                        when (src["name"]) {
+                            "Endfield Talos Wiki" -> src["license"] = "CC BY-SA 4.0 (wiki text); game artwork © Gryphline / Hypergryph"
+                            "Arknights: Endfield official game" -> src["license"] = "Proprietary — unofficial fan use"
+                        }
+                    }
+                    (root["assets"] as? List<*>)?.forEach { item ->
+                        @Suppress("UNCHECKED_CAST")
+                        val rec = item as? MutableMap<String, Any?> ?: return@forEach
+                        if (rec["status"] == null || rec["status"] == "not_bundled") rec["status"] = "bundled_local"
+                        rec["license"] = "Game artwork/icon © Gryphline / Hypergryph — unofficial non-commercial fan use; mirrored via Endfield Talos Wiki (wiki text CC BY-SA 4.0)"
+                    }
+                }
+                "academy.json", "academy_codex.json" -> transformFullStatuses(data)
+            }
+        }
 
         val files = sourceDir.listFiles { f -> f.isFile && f.extension == "json" } ?: emptyArray()
         for (f in files.sortedBy { it.name }) {
@@ -241,7 +398,11 @@ val generateContentAssets = tasks.register("generateContentAssets") {
                     }
                 }
             }
+            applyFullAssetsTransform(f.name, data)
             File(out, f.name).writeText(JsonOutput.toJson(data) + "\n", Charsets.UTF_8)
+        }
+        if (hasFullAssets) {
+            logger.lifecycle("Endfield content assets: full-build data generated with bundled_local statuses and external URLs")
         }
     }
 }
@@ -368,6 +529,7 @@ val generateLicenses = tasks.register("generateLicenses") {
     val textsRoot = rootProject.file("licenses/texts")
     val outRoot = layout.buildDirectory.dir("generated/endfieldAssets/licenses")
     inputs.dir(textsRoot)
+    inputs.property("hasFullAssets", hasFullAssets)
     outputs.dir(outRoot)
     outputs.upToDateWhen { false }
     doLast {
@@ -437,7 +599,15 @@ val generateLicenses = tasks.register("generateLicenses") {
         fun fontCopyright(file: String, fallback: String): String =
             text(file).lineSequence().firstOrNull { it.trim().startsWith("Copyright") }?.trim() ?: fallback
 
-        val proprietaryNotice = """
+        val proprietaryNotice = if (hasFullAssets) """
+            Arknights: Endfield and all related game names, logos, icons, artwork, character designs, text, data and videos are the property of Gryphline / Hypergryph and their respective rights holders.
+
+            Endfield Codex is an unofficial, non-commercial fan-made companion app. It is not affiliated with, endorsed by, sponsored by, or approved by Gryphline / Hypergryph.
+
+            This full APK bundles official game artwork, icons, textures, facility/enemy/item images, guide images and operator portraits for offline informational fan use, together with text/data JSON and bundled OFL fonts. Game names, item/enemy/facility names and factual data are referenced for informational fan use and are NOT covered by the MIT license that applies to this app's original source code and original assets. Optional showcase videos and HD operator splash art are downloaded on demand from sources the builder is permitted to use. If you are a rights holder and want an item removed, please contact the project owner listed in Settings → Community.
+
+            Third-party guide text adapted from community wiki content is used under CC BY-SA 4.0 (see the Endfield Talos Wiki notice). Fonts are used under the SIL Open Font License 1.1. UI and category icons include original game icon resources for unofficial fan use plus project/Lucide vectors used under the ISC / MIT licenses. Third-party libraries are used under the Apache License 2.0 (see the dependency list).
+        """.trimIndent() else """
             Arknights: Endfield and all related game names, logos, icons, artwork, character designs, text, data and videos are the property of Gryphline / Hypergryph and their respective rights holders.
 
             Endfield Codex is an unofficial, non-commercial fan-made companion app. It is not affiliated with, endorsed by, sponsored by, or approved by Gryphline / Hypergryph.
@@ -446,6 +616,12 @@ val generateLicenses = tasks.register("generateLicenses") {
 
             Third-party guide text adapted from community wiki content is used under CC BY-SA 4.0 (see the Endfield Talos Wiki notice). Fonts are used under the SIL Open Font License 1.1. UI and category icons are project/Lucide vectors used under the ISC / MIT licenses. Third-party libraries are used under the Apache License 2.0 (see the dependency list).
         """.trimIndent()
+
+        val wikiAttribution = if (hasFullAssets) {
+            "Guide images mirrored from the Endfield Talos Wiki (items, enemies, facilities and world illustrations) are bundled in this full APK under attribution to the wiki contributors; game artwork remains © Gryphline / Hypergryph and is used for unofficial non-commercial fan reference. Records in content/data/academy_assets.json keep source URLs, dimensions and attribution."
+        } else {
+            "No game artwork or images from the wiki are bundled in this public repository; records in content/data/academy_assets.json keep source URLs and attribution for provenance only."
+        }
 
         val assetNotices = listOf(
             AssetNotice(
@@ -487,11 +663,12 @@ val generateLicenses = tasks.register("generateLicenses") {
                 id = "endfield-wiki", title = "Community wiki guide data (Endfield Talos Wiki contributors)", category = "Content & data",
                 license = "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
                 copyright = "© Endfield Talos Wiki contributors", homepage = "https://creativecommons.org/licenses/by-sa/4.0/",
-                text = text("CC-BY-SA-4.0.txt") + "\n\nAttribution: operator, weapon and gear guide text, plus the Learning Academy lessons, quizzes and glossary (10 stages, 50 lessons, 174 questions, 97 terms) and Codex entries (50 items, 26 enemies, 7 world entries, 37 facilities) adapted from Endfield Talos Wiki community content (Cargo tables Items, Enemies and Facilities plus wiki pages, reviewed 2026-12-28 for game version 1.7), are available under CC BY-SA 4.0. Adapted text remains under CC BY-SA 4.0; attribution belongs to the Endfield Talos Wiki contributors. No game artwork or images from the wiki are bundled in this public repository; records in content/data/academy_assets.json keep source URLs and attribution for provenance only."
+                text = text("CC-BY-SA-4.0.txt") + "\n\nAttribution: operator, weapon and gear guide text, plus the Learning Academy lessons, quizzes and glossary (10 stages, 50 lessons, 174 questions, 97 terms) and Codex entries (50 items, 26 enemies, 7 world entries, 37 facilities) adapted from Endfield Talos Wiki community content (Cargo tables Items, Enemies and Facilities plus wiki pages, reviewed 2026-12-28 for game version 1.7), are available under CC BY-SA 4.0. Adapted text remains under CC BY-SA 4.0; attribution belongs to the Endfield Talos Wiki contributors. $wikiAttribution"
             ),
             AssetNotice(
                 id = "game-assets", title = "Arknights: Endfield game names, data & trademarks", category = "Content & data",
-                license = "Proprietary — not open-licensed (unofficial fan use; no game artwork bundled)", copyright = "© Gryphline / Hypergryph and their respective rights holders",
+                license = if (hasFullAssets) "Proprietary — not open-licensed (unofficial fan use; official game artwork and icons bundled in this full APK)" else "Proprietary — not open-licensed (unofficial fan use; no game artwork bundled)",
+                copyright = "© Gryphline / Hypergryph and their respective rights holders",
                 homepage = "", text = proprietaryNotice
             )
         )
@@ -536,23 +713,52 @@ val generateLicenses = tasks.register("generateLicenses") {
     }
 }
 
-tasks.matching { it.name.startsWith("merge") && it.name.endsWith("Assets") }.configureEach {
+tasks.matching {
+    it.name.startsWith("merge") && (it.name.endsWith("Assets") || it.name.endsWith("Resources"))
+}.configureEach {
     dependsOn(generateContentAssets, generateLicenses)
+    if (hasFullAssets) dependsOn(stageExternalAssets)
 }
 tasks.matching { it.name == "preBuild" }.configureEach {
     dependsOn(generateContentAssets, generateLicenses)
+    if (hasFullAssets) dependsOn(stageExternalAssets)
 }
 
-// Copies the signed release APK + AAB to release/ with stable names.
-val stageRelease = tasks.register<Copy>("stageRelease") {
-    group = "endfield"
-    description = "Stages the signed release APK and AAB into release/."
-    dependsOn("assembleRelease", "bundleRelease")
-    from(layout.buildDirectory.file("outputs/apk/release/app-release.apk")) { rename { "Endfield-Codex-Beta-0.1.0.apk" } }
-    from(layout.buildDirectory.file("outputs/bundle/release/app-release.aab")) { rename { "Endfield-Codex-Beta-0.1.0.aab" } }
-    into(rootProject.layout.projectDirectory.dir("release"))
-    doFirst {
-        if (!hasReleaseSigning) throw GradleException("Release signing is not configured: set ENDFIELD_KEYSTORE_* env vars or provide keystore.properties. Refusing to stage an unsigned release.")
-        rootProject.file("release").mkdirs()
+// A release APK must never be produced from the public source-only tree.
+// Require the private external asset store (validated above) for all release outputs.
+if (!hasFullAssets) {
+    val blockIncompleteRelease = tasks.register("blockIncompleteRelease") {
+        group = "endfield"
+        description = "Fails release builds when no complete external asset store is configured."
+        doLast {
+            throw GradleException(
+                "Refusing to build a release without the complete external asset store. " +
+                    "A release APK must include all required images and icons; set ENDFIELD_ASSETS_DIR " +
+                    "(or -Pendfield.assetsDir) to the private asset store outside the repository. " +
+                    "Source-only debug builds remain available with assembleDebug."
+            )
+        }
     }
+    tasks.matching {
+        it.name == "preReleaseBuild" || it.name == "assembleRelease" || it.name == "bundleRelease"
+    }.configureEach {
+        dependsOn(blockIncompleteRelease)
+    }
+}
+
+// Fail release tasks early when signing is not configured (avoid unsigned release artifacts).
+val verifyReleaseSigning = tasks.register("verifyReleaseSigning") {
+    group = "endfield"
+    description = "Fails release builds when release signing is not configured."
+    doLast {
+        if (!hasReleaseSigning) {
+            throw GradleException(
+                "Release signing is not configured: set ENDFIELD_KEYSTORE_* environment variables " +
+                    "or provide keystore.properties. Refusing to build an unsigned release."
+            )
+        }
+    }
+}
+tasks.matching { it.name == "preReleaseBuild" || it.name == "assembleRelease" || it.name == "bundleRelease" }.configureEach {
+    dependsOn(verifyReleaseSigning)
 }

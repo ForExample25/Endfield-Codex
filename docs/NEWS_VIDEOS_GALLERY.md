@@ -244,9 +244,11 @@ Not verifiable during this session: the test phone was locked by its owner
 before the final signed build could be installed, so the last rebuild (YouTube
 feed fix, JS-bridge `onState` typing, release build) could not be re-run on the
 device. The earlier debug build on the device predates those two small fixes;
-final APK/AAB artifacts are generated locally by Gradle under `app/build/`
-(`stageRelease` copies them to the gitignored `release/` directory) and are not
-tracked in this repository.
+final release builds are generated locally by Gradle under `app/build/`.
+The complete signed full release APK for `0.1.0-beta` is built locally from the
+private external asset store (outside Git) into `dist/` by
+`tools/build-full-release.sh` and published as a GitHub Release asset with its
+SHA-256 checksum; no APK/AAB is tracked in the public repository.
 
 > Verification note for this public repository: live counts above were
 > recorded during development against configured official endpoints. The public

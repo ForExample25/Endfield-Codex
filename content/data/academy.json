@@ -25343,8 +25343,8 @@
                 "fa": "آکادمی"
               },
               "text": {
-                "en": "Ten stages with fifty lessons, quizzes, progress, achievements, and a next-recommended lesson. All lesson text and progress work offline; game artwork is not bundled in this public build, so placeholders are shown where an image is unavailable.",
-                "fa": "ده مرحله با پنجاه درس، آزمون‌ها، پیشرفت، دستاوردها و درس پیشنهادی بعدی. همهٔ متن درس‌ها و پیشرفت آفلاین کار می‌کنند؛ تصاویر بازی در این نسخهٔ عمومی بسته‌بندی نشده‌اند، بنابراین هرجا تصویری موجود نباشد جانگهدار نمایش داده می‌شود."
+                "en": "Ten stages with fifty lessons, quizzes, progress, achievements, and a next-recommended lesson. All lesson text and progress work offline; any image that is unavailable is shown with a neutral placeholder.",
+                "fa": "ده مرحله با پنجاه درس، آزمون‌ها، پیشرفت، دستاوردها و درس پیشنهادی بعدی. همهٔ متن درس‌ها و پیشرفت آفلاین کار می‌کنند؛ هر تصویری که در دسترس نباشد با یک جانگهدار خنثی نمایش داده می‌شود."
               }
             },
             {
@@ -25478,8 +25478,8 @@
         {
           "type": "p",
           "text": {
-            "en": "Academy lessons, quizzes, progress and the entire Codex — items, glossary, enemies, world and factory data — are stored with the app as text and work without a connection. Game artwork is not bundled in this public build; missing images show neutral placeholders. News, videos, and gallery refresh from online sources when the device has internet and a source is enabled; those screens show loading, error, and empty states if a refresh fails. Your learning progress is stored on the device through the same preferences store the app uses for settings, ready for future account sync.",
-            "fa": "درس‌های آکادمی، آزمون‌ها، پیشرفت و کل کدکس — اقلام، واژه‌نامه، دشمنان، جهان و داده‌های کارخانه — به‌صورت متن همراه برنامه ذخیره شده‌اند و بدون اتصال کار می‌کنند. تصاویر بازی در این نسخهٔ عمومی بسته‌بندی نشده‌اند؛ تصاویر ناموجود جانگهدار خنثی نمایش می‌دهند. اخبار، ویدیوها و گالری هنگام اتصال دستگاه و فعال بودن منبع از منابع آنلاین به‌روز می‌شوند؛ در صورت خطای به‌روزرسانی، آن صفحه‌ها حالت بارگذاری، خطا و خالی را نشان می‌دهند. پیشرفت یادگیری شما با همان انبار تنظیمات برنامه روی دستگاه ذخیره می‌شود و برای همگام‌سازی آیندهٔ حساب آماده است."
+            "en": "Academy lessons, quizzes, progress and the entire Codex — items, glossary, enemies, world and factory data — are stored with the app as text and work without a connection. Missing images show neutral placeholders. News, videos, and gallery refresh from online sources when the device has internet and a source is enabled; those screens show loading, error, and empty states if a refresh fails. Your learning progress is stored on the device through the same preferences store the app uses for settings, ready for future account sync.",
+            "fa": "درس‌های آکادمی، آزمون‌ها، پیشرفت و کل کدکس — اقلام، واژه‌نامه، دشمنان، جهان و داده‌های کارخانه — به‌صورت متن همراه برنامه ذخیره شده‌اند و بدون اتصال کار می‌کنند. تصاویر ناموجود جانگهدار خنثی نمایش می‌دهند. اخبار، ویدیوها و گالری هنگام اتصال دستگاه و فعال بودن منبع از منابع آنلاین به‌روز می‌شوند؛ در صورت خطای به‌روزرسانی، آن صفحه‌ها حالت بارگذاری، خطا و خالی را نشان می‌دهند. پیشرفت یادگیری شما با همان انبار تنظیمات برنامه روی دستگاه ذخیره می‌شود و برای همگام‌سازی آیندهٔ حساب آماده است."
           }
         },
         {
@@ -25650,8 +25650,8 @@
           ],
           "answer": 0,
           "explain": {
-            "en": "All Academy text content, including lessons, quizzes, and references, is stored with the app and works offline. Game artwork is not bundled in this public build.",
-            "fa": "همهٔ محتوای متنی آکادمی، شامل درس‌ها، آزمون‌ها و مراجع، همراه برنامه ذخیره شده است و آفلاین کار می‌کند. تصاویر بازی در این نسخهٔ عمومی بسته‌بندی نشده‌اند."
+            "en": "All Academy text content, including lessons, quizzes, and references, is stored with the app and works offline.",
+            "fa": "همهٔ محتوای متنی آکادمی، شامل درس‌ها، آزمون‌ها و مراجع، همراه برنامه ذخیره شده است و آفلاین کار می‌کند."
           }
         },
         {

@@ -508,8 +508,14 @@ class AcademyLogicTest {
         assertTrue(codexSectionTitle("items", true).contains("اقلام"))
         assertTrue(codexSectionSubtitle("factory", false).contains("facility", ignoreCase = true))
         assertEquals("کدکس", codexSectionKicker("unknown", true))
-        assertEquals("در نسخهٔ عمومی بسته‌بندی نشده", locAssetStatus("not_bundled", true))
-        assertEquals("Not bundled in public build", locAssetStatus("not_bundled", false))
+        assertEquals(
+            if (BuildConfig.BUNDLED_ASSETS) "بسته‌بندی نشده" else "در نسخهٔ عمومی بسته‌بندی نشده",
+            locAssetStatus("not_bundled", true)
+        )
+        assertEquals(
+            if (BuildConfig.BUNDLED_ASSETS) "Not bundled" else "Not bundled in public build",
+            locAssetStatus("not_bundled", false)
+        )
         assertEquals("تصویر محلی بسته‌بندی‌شده", locAssetStatus("bundled_local", true))
         assertTrue(locAssetStatus("missing", false).contains("Missing"))
         assertEquals("کدکس اقلام", codexSectionTitle("items", true))

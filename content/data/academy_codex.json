@@ -6,7 +6,7 @@
   "sources": [
    "Endfield Talos Wiki (https://endfield.wiki.gg) — Cargo tables Items, Enemies, Facilities and wiki pages, reviewed 2026-12-28",
    "Arknights: Endfield official game menus and item descriptions — © Gryphline / Hypergryph",
-   "Community wiki text is CC BY-SA 4.0; game names, trademarks and referenced artwork remain © Gryphline / Hypergryph. No game artwork is bundled in this public build."
+   "Community wiki text is CC BY-SA 4.0; game names, trademarks and artwork remain © Gryphline / Hypergryph."
   ],
   "disclaimer": {
    "en": "Item uses and rates reflect game version 1.7 as reviewed on 2026-12-28. Always compare against the live client after updates.",
@@ -2040,8 +2040,8 @@
    "termFa": "آفلاین‌محور",
    "category": "Basics",
    "definition": {
-    "en": "The app's design principle: bundled lesson text, codex data and progress work without a network; only online content refreshes. Game artwork is not bundled in the public build.",
-    "fa": "اصل طراحی برنامه: متن درس‌ها، داده‌های کدکس و پیشرفت به‌صورت بسته‌بندی‌شده و بدون شبکه کار می‌کنند و فقط محتوای آنلاین به‌روز می‌شود. تصاویر بازی در نسخهٔ عمومی بسته‌بندی نشده‌اند."
+    "en": "The app's design principle: bundled lesson text, codex data and progress work without a network; only online content refreshes.",
+    "fa": "اصل طراحی برنامه: متن درس‌ها، داده‌های کدکس و پیشرفت به‌صورت بسته‌بندی‌شده و بدون شبکه کار می‌کنند و فقط محتوای آنلاین به‌روز می‌شود."
    },
    "gameVersion": "1.7",
    "lastUpdated": "2026-12-28",

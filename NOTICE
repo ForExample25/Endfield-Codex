@@ -6,9 +6,13 @@ license texts are provided in THIRD_PARTY_NOTICES.md and inside the app under
 Settings → Open Source Licenses (bundled offline, generated from the actual
 release dependency graph at build time).
 
-This public repository is source-and-text only and bundles no official game
-artwork, icons, textures, videos, animations or third-party-downloaded media.
-Unavailable images show neutral placeholders.
+This public repository contains source code, text data, fonts and project
+vectors only and bundles no prebuilt APK and no official game artwork, icons,
+textures, videos, animations or third-party-downloaded media. Source-only
+builds show neutral placeholders where an image is unavailable. A complete full
+APK, including official game artwork/icons and guide images for unofficial
+non-commercial fan use, is built locally from a private external asset store
+and published as a GitHub Release asset with its SHA-256 checksum.
 
 Arknights: Endfield and all related game names, logos, icons, artwork,
 character designs, text, data and videos are the property of Gryphline /

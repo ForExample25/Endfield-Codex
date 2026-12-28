@@ -388,8 +388,11 @@ private fun ImageBlockView(block: ImageBlock) {
                     fontWeight = FontWeight.Bold
                 )
                 Tag(
-                    if (exists) t("Bundled image", "تصویر بسته‌بندی‌شده")
-                    else t("Placeholder — not bundled", "جانگهدار — بسته‌بندی نشده"),
+                    when {
+                        exists -> t("Bundled image", "تصویر بسته‌بندی‌شده")
+                        BuildConfig.BUNDLED_ASSETS -> t("Placeholder shown", "جانگهدار نمایش داده می‌شود")
+                        else -> t("Placeholder — not bundled", "جانگهدار — بسته‌بندی نشده")
+                    },
                     icon = if (exists) R.drawable.ic_image else R.drawable.ic_image_off,
                     tint = if (exists) AcademyGreen else Amber
                 )

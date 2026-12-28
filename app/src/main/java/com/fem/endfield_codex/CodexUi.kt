@@ -32,7 +32,11 @@ import androidx.compose.ui.unit.sp
 // ------------------------------------------------------------------ shared codex helpers
 
 internal fun locAssetStatus(status: String, fa: Boolean): String = when (status) {
-    "not_bundled" -> if (fa) "در نسخهٔ عمومی بسته‌بندی نشده" else "Not bundled in public build"
+    "not_bundled" -> if (BuildConfig.BUNDLED_ASSETS) {
+        if (fa) "بسته‌بندی نشده" else "Not bundled"
+    } else {
+        if (fa) "در نسخهٔ عمومی بسته‌بندی نشده" else "Not bundled in public build"
+    }
     "bundled_local" -> if (fa) "تصویر محلی بسته‌بندی‌شده" else "Bundled local asset"
     "missing" -> if (fa) "ناموجود — جانگهدار جایگزین" else "Missing — placeholder shown"
     "needs_verification" -> if (fa) "نیازمند بررسی" else "Needs verification"
@@ -85,7 +89,7 @@ internal fun CodexMetaPanel(
                         if (!exists) " · " + t("placeholder shown", "جانگهدار نمایش داده می‌شود") else "",
                     valueColor = when {
                         exists -> AcademyGreen
-                        assetStatus == "not_bundled" -> Amber
+                        assetStatus == "not_bundled" -> if (BuildConfig.BUNDLED_ASSETS) Color(0xFFE5483A) else Amber
                         else -> Color(0xFFE5483A)
                     }
                 )
@@ -157,9 +161,12 @@ fun LazyListScope.codexHubItems(
                     fontWeight = FontWeight.Black
                 )
                 Text(
-                    t(
-                        "Every entry's text, rarity, category and sources are stored offline. Game artwork is not bundled in this public build, so neutral placeholders are shown where an image is unavailable.",
-                        "متن، کمیابی، دسته و منابع همهٔ مدخل‌ها به‌صورت آفلاین ذخیره شده‌اند. تصاویر بازی در این نسخهٔ عمومی بسته‌بندی نشده‌اند، بنابراین هرجا تصویری موجود نباشد جانگهدار خنثی نمایش داده می‌شود."
+                    if (BuildConfig.BUNDLED_ASSETS) t(
+                        "Every entry's text, rarity, category, sources and artwork are stored offline.",
+                        "متن، کمیابی، دسته، منابع و تصویر همهٔ مدخل‌ها به‌صورت آفلاین ذخیره شده‌اند."
+                    ) else t(
+                        "Every entry's text, rarity, category and sources are stored offline. Game artwork is not bundled in this source-only build, so neutral placeholders are shown where an image is unavailable.",
+                        "متن، کمیابی، دسته و منابع همهٔ مدخل‌ها به‌صورت آفلاین ذخیره شده‌اند. تصاویر بازی در این نسخهٔ منبع‌محور بسته‌بندی نشده‌اند، بنابراین هرجا تصویری موجود نباشد جانگهدار خنثی نمایش داده می‌شود."
                     ),
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,

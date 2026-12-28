@@ -422,9 +422,12 @@ private fun CatalogHeader(segment: Int, onSegment: (Int) -> Unit) {
         PageHeader(
             t("DATABASE", "پایگاه داده"),
             t("Weapons & gear", "سلاح‌ها و تجهیزات"),
-            t(
-                "All weapons, gear sets and gear pieces with offline text data; artwork shows neutral placeholders in this public build.",
-                "همهٔ سلاح‌ها، ست‌ها و تکه‌های تجهیزات با داده‌های متنی آفلاین؛ تصاویر در این نسخهٔ عمومی جانگهدار خنثی نمایش داده می‌شوند."
+            if (BuildConfig.BUNDLED_ASSETS) t(
+                "All weapons, gear sets and gear pieces with offline text data and bundled artwork for offline viewing.",
+                "همهٔ سلاح‌ها، ست‌ها و تکه‌های تجهیزات با داده‌های متنی و تصاویر همراه برنامه برای نمایش آفلاین."
+            ) else t(
+                "All weapons, gear sets and gear pieces with offline text data; artwork shows neutral placeholders in this source-only build.",
+                "همهٔ سلاح‌ها، ست‌ها و تکه‌های تجهیزات با داده‌های متنی آفلاین؛ تصاویر در این نسخهٔ منبع‌محور جانگهدار خنثی نمایش داده می‌شوند."
             )
         )
         Segmented(

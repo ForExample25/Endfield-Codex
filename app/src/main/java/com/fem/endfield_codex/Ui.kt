@@ -387,7 +387,7 @@ fun rarityColor(rarity: Int): Color = when {
     }
 }
 
-// Generic Lucide category placeholders (not official game icons; official game icons are not bundled).
+// Official game category icons in full builds; Lucide-derived neutral placeholders in source-only builds.
 fun roleIcon(role: String): Int? = when (role) {
     "Guard" -> R.drawable.ic_class_guard
     "Caster" -> R.drawable.ic_class_caster
@@ -1108,9 +1108,12 @@ class MainActivity : ComponentActivity() {
                 }
             }
             Text(
-                t(
-                    "News, videos and gallery images are fetched from the official Arknights: Endfield website, YouTube and X (when configured) and cached on the device; third-party guide sources, copyrights and licenses are credited under Open Source Licenses.\nNo official game artwork, icons, textures, videos or animations are bundled in this public build; unavailable images show neutral placeholders.\nGame names, logos and artwork © Gryphline / Hypergryph.",
-                    "اخبار، ویدیوها و تصاویر گالری از وب‌سایت رسمی Arknights: Endfield، یوتیوب و ایکس (در صورت پیکربندی) دریافت و روی دستگاه ذخیره می‌شوند؛ منابع شخص ثالث، حق نشر و مجوزهای راهنما در بخش «مجوزهای متن‌باز» ذکر شده‌اند.\nهیچ تصویر، آیکون، بافت، ویدیو یا انیمیشن رسمی بازی در این نسخهٔ عمومی بسته‌بندی نشده است؛ تصاویر ناموجود جانگهدار خنثی نمایش می‌دهند.\nنام، نشان‌ها و تصاویر بازی متعلق به Gryphline / Hypergryph است."
+                if (BuildConfig.BUNDLED_ASSETS) t(
+                    "News, videos and gallery images are fetched from the official Arknights: Endfield website, YouTube and X (when configured) and cached on the device; third-party guide sources, copyrights and licenses are credited under Open Source Licenses.\nOfficial game artwork, icons and guide images are bundled locally for offline fan use; showcase videos and HD splash art are optional downloads.\nGame names, logos and artwork © Gryphline / Hypergryph.",
+                    "اخبار، ویدیوها و تصاویر گالری از وب‌سایت رسمی Arknights: Endfield، یوتیوب و ایکس (در صورت پیکربندی) دریافت و روی دستگاه ذخیره می‌شوند؛ منابع شخص ثالث، حق نشر و مجوزهای راهنما در بخش «مجوزهای متن‌باز» ذکر شده‌اند.\nتصاویر، آیکون‌ها و تصویرهای راهنمای رسمی بازی برای استفادهٔ آفلاین هواداران همراه برنامه بسته‌بندی شده‌اند؛ ویدیوهای معرفی و تصویرهای HD اپراتورها دانلودهای اختیاری هستند.\nنام، نشان‌ها و تصاویر بازی متعلق به Gryphline / Hypergryph است."
+                ) else t(
+                    "News, videos and gallery images are fetched from the official Arknights: Endfield website, YouTube and X (when configured) and cached on the device; third-party guide sources, copyrights and licenses are credited under Open Source Licenses.\nNo official game artwork, icons, textures, videos or animations are bundled in this source-only build; unavailable images show neutral placeholders.\nGame names, logos and artwork © Gryphline / Hypergryph.",
+                    "اخبار، ویدیوها و تصاویر گالری از وب‌سایت رسمی Arknights: Endfield، یوتیوب و ایکس (در صورت پیکربندی) دریافت و روی دستگاه ذخیره می‌شوند؛ منابع شخص ثالث، حق نشر و مجوزهای راهنما در بخش «مجوزهای متن‌باز» ذکر شده‌اند.\nهیچ تصویر، آیکون، بافت، ویدیو یا انیمیشن رسمی بازی در این نسخهٔ منبع‌محور بسته‌بندی نشده است؛ تصاویر ناموجود جانگهدار خنثی نمایش می‌دهند.\nنام، نشان‌ها و تصاویر بازی متعلق به Gryphline / Hypergryph است."
                 ),
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
@@ -1997,9 +2000,12 @@ class MainActivity : ComponentActivity() {
     var justCleared by remember { mutableStateOf(false) }
     Group(
         t("Asset & storage", "دارایی‌ها و حافظه"),
-        t(
-            "Showcase animations and HD operator art are optional downloads kept in the app's media cache. Catalog text data works offline without them; this public build bundles no game artwork or media.",
-            "انیمیشن‌های معرفی و تصویرهای HD اپراتورها دانلودهای اختیاری هستند و در حافظهٔ رسانهٔ برنامه نگه داشته می‌شوند. داده‌های متنی کاتالوگ بدون آن‌ها هم آفلاین کار می‌کنند؛ این نسخهٔ عمومی هیچ تصویر یا رسانه‌ای از بازی را بسته‌بندی نمی‌کند."
+        if (BuildConfig.BUNDLED_ASSETS) t(
+            "Showcase animations and HD operator art are optional downloads kept in the app's media cache. Bundled catalog text, icons and artwork work offline without them.",
+            "انیمیشن‌های معرفی و تصویرهای HD اپراتورها دانلودهای اختیاری هستند و در حافظهٔ رسانهٔ برنامه نگه داشته می‌شوند. متن، آیکون‌ها و تصاویر همراه برنامه بدون آن‌ها هم آفلاین کار می‌کنند."
+        ) else t(
+            "Showcase animations and HD operator art are optional downloads kept in the app's media cache. Catalog text data works offline without them; this source-only build bundles no game artwork or media.",
+            "انیمیشن‌های معرفی و تصویرهای HD اپراتورها دانلودهای اختیاری هستند و در حافظهٔ رسانهٔ برنامه نگه داشته می‌شوند. داده‌های متنی کاتالوگ بدون آن‌ها هم آفلاین کار می‌کنند؛ این نسخهٔ منبع‌محور هیچ تصویر یا رسانه‌ای از بازی را بسته‌بندی نمی‌کند."
         )
     ) {
         Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
