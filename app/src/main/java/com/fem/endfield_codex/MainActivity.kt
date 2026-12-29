@@ -226,34 +226,38 @@ internal fun searchKey(s: String): String =
 }
 
 @Composable fun HeroBanner() {
-    Box(
-        Modifier.fillMaxWidth().height(96.dp).clip(Cut)
-            .background(Brush.linearGradient(listOf(Color(0xFF33260E), Color(0xFF1B1E23), Color(0xFF111317))))
-    ) {
-        Canvas(Modifier.matchParentSize()) {
-            val w = size.width
-            val h = size.height
-            val line = Amber.copy(alpha = 0.14f)
-            for (i in -2..11) {
-                drawLine(
-                    line,
-                    Offset(w * 0.46f + i * 34f, h),
-                    Offset(w * 0.74f + i * 34f, 0f),
-                    strokeWidth = 1.dp.toPx()
-                )
+    // Brand banner is always composed left-to-right so the lockup, decoration
+    // rings and watermark stay aligned even when the app UI is in Persian (RTL).
+    CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Ltr) {
+        Box(
+            Modifier.fillMaxWidth().height(96.dp).clip(Cut)
+                .background(Brush.linearGradient(listOf(Color(0xFF33260E), Color(0xFF1B1E23), Color(0xFF111317))))
+        ) {
+            Canvas(Modifier.matchParentSize()) {
+                val w = size.width
+                val h = size.height
+                val line = Amber.copy(alpha = 0.14f)
+                for (i in -2..11) {
+                    drawLine(
+                        line,
+                        Offset(w * 0.46f + i * 34f, h),
+                        Offset(w * 0.74f + i * 34f, 0f),
+                        strokeWidth = 1.dp.toPx()
+                    )
+                }
+                val c = Offset(w - 89.dp.toPx(), h * 0.5f)
+                drawCircle(Amber.copy(alpha = 0.12f), radius = 62.dp.toPx(), center = c, style = Stroke(width = 1.5.dp.toPx()))
+                drawCircle(Amber.copy(alpha = 0.11f), radius = 80.dp.toPx(), center = c, style = Stroke(width = 1.dp.toPx()))
             }
-            val c = Offset(w - 89.dp.toPx(), h * 0.5f)
-            drawCircle(Amber.copy(alpha = 0.12f), radius = 62.dp.toPx(), center = c, style = Stroke(width = 1.5.dp.toPx()))
-            drawCircle(Amber.copy(alpha = 0.11f), radius = 80.dp.toPx(), center = c, style = Stroke(width = 1.dp.toPx()))
+            // Brand logo watermark centred inside the decorative rings.
+            Image(
+                painterResource(R.drawable.ic_codex_logo),
+                contentDescription = null,
+                modifier = Modifier.align(Alignment.CenterEnd).padding(end = 45.dp).size(88.dp),
+                alpha = 0.14f
+            )
+            CodexLockup(Modifier.align(Alignment.CenterStart).padding(start = 20.dp), tileSize = 56.dp)
         }
-        // Endfield Codex lockup and project logo watermark.
-        Icon(
-            painterResource(R.drawable.ic_codex_logo),
-            null,
-            Modifier.align(Alignment.CenterEnd).padding(end = 4.dp).size(96.dp),
-            tint = Amber.copy(alpha = 0.20f)
-        )
-        CodexLockup(Modifier.align(Alignment.CenterStart).padding(start = 20.dp), tileSize = 56.dp)
     }
 }
 

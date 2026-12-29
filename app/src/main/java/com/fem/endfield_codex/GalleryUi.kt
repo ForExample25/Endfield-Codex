@@ -73,7 +73,7 @@ private fun GalleryTile(g: GalleryEntity, onOpen: () -> Unit, modifier: Modifier
                 }
             }
             Column(Modifier.padding(start = 8.dp, end = 8.dp, top = 6.dp, bottom = 8.dp), verticalArrangement = Arrangement.spacedBy(2.dp)) {
-                Text(g.title, style = MaterialTheme.typography.labelLarge, fontWeight = FontWeight.Bold, maxLines = 2, overflow = TextOverflow.Ellipsis)
+                Text(g.title, style = MaterialTheme.typography.labelLarge, fontWeight = FontWeight.Bold, minLines = 2, maxLines = 2, overflow = TextOverflow.Ellipsis)
                 Text(
                     contentSourceShortName(g.sourceId) + if (g.publishedAt > 0) " · " + formatContentDate(g.publishedAt, fa) else "",
                     style = MaterialTheme.typography.labelSmall,

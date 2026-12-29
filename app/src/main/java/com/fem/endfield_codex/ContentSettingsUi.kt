@@ -190,8 +190,8 @@ fun ContentSourcesPanel(vm: ContentViewModel) {
             }
             Text(
                 if (refreshHours <= 0) t(
-                    "Manual only: nothing is fetched automatically. Use the refresh button in News, Videos or Gallery whenever you want new content. Saved content stays available offline.",
-                    "فقط دستی: هیچ محتوایی به‌صورت خودکار دریافت نمی‌شود. هر زمان محتوای جدید می‌خواهید از دکمه به‌روزرسانی در اخبار، ویدیوها یا گالری استفاده کنید. محتوای ذخیره‌شده به‌صورت آفلاین در دسترس است."
+                    "Manual only: nothing is fetched automatically. Use the refresh button in the News section whenever you want new content. Saved content stays available offline.",
+                    "فقط دستی: هیچ محتوایی به‌صورت خودکار دریافت نمی‌شود. هر زمان محتوای جدید می‌خواهید از دکمه به‌روزرسانی در بخش اخبار استفاده کنید. محتوای ذخیره‌شده به‌صورت آفلاین در دسترس است."
                 ) else t(
                     "Background sync uses Android WorkManager (Wi-Fi or mobile data, skipped when offline). The app also checks for updates when opened if the last sync is older than an hour. Saved content is shown instantly.",
                     "همگام‌سازی پس‌زمینه با WorkManager اندروید انجام می‌شود (وای‌فای یا داده همراه، و در حالت آفلاین اجرا نمی‌شود). هنگام بازشدن برنامه هم اگر بیش از یک ساعت از آخرین همگام‌سازی گذشته باشد، به‌روزرسانی بررسی می‌شود. محتوای ذخیره‌شده فوراً نمایش داده می‌شود."

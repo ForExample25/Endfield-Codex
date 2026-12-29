@@ -819,10 +819,13 @@ private fun LessonPrevNext(prev: AcademyLesson?, next: AcademyLesson?, onOpenLes
     val fa = Fa.current
     val prevIcon = if (fa) R.drawable.ic_chevron_right else R.drawable.ic_chevron_left
     val nextIcon = if (fa) R.drawable.ic_chevron_left else R.drawable.ic_chevron_right
-    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+    Row(
+        Modifier.fillMaxWidth().height(IntrinsicSize.Max),
+        horizontalArrangement = Arrangement.spacedBy(10.dp)
+    ) {
         if (prev != null) {
-            Panel(Modifier.weight(1f), onClick = { onOpenLesson(prev.id) }) {
-                Column(Modifier.padding(12.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+            Panel(Modifier.weight(1f).fillMaxHeight(), onClick = { onOpenLesson(prev.id) }) {
+                Column(Modifier.fillMaxWidth().padding(12.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
                     Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(4.dp)) {
                         Icon(painterResource(prevIcon), null, Modifier.size(16.dp), tint = MaterialTheme.colorScheme.primary)
                         Text(
@@ -836,6 +839,7 @@ private fun LessonPrevNext(prev: AcademyLesson?, next: AcademyLesson?, onOpenLes
                         prev.title.t(fa),
                         style = MaterialTheme.typography.titleSmall,
                         fontWeight = FontWeight.Bold,
+                        minLines = 2,
                         maxLines = 2,
                         overflow = TextOverflow.Ellipsis
                     )
@@ -845,8 +849,8 @@ private fun LessonPrevNext(prev: AcademyLesson?, next: AcademyLesson?, onOpenLes
             Spacer(Modifier.weight(1f))
         }
         if (next != null) {
-            Panel(Modifier.weight(1f), onClick = { onOpenLesson(next.id) }) {
-                Column(Modifier.padding(12.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+            Panel(Modifier.weight(1f).fillMaxHeight(), onClick = { onOpenLesson(next.id) }) {
+                Column(Modifier.fillMaxWidth().padding(12.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
                     Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(4.dp)) {
                         Text(
                             t("Next", "درس بعدی"),
@@ -860,6 +864,7 @@ private fun LessonPrevNext(prev: AcademyLesson?, next: AcademyLesson?, onOpenLes
                         next.title.t(fa),
                         style = MaterialTheme.typography.titleSmall,
                         fontWeight = FontWeight.Bold,
+                        minLines = 2,
                         maxLines = 2,
                         overflow = TextOverflow.Ellipsis
                     )

@@ -518,6 +518,7 @@ class MainActivity : ComponentActivity() {
     val openNews: (String) -> Unit = { nav.navigate("news/$it") }
     val openVideo: (String) -> Unit = { nav.navigate("videos/$it") }
     val openGallery: (String) -> Unit = { nav.navigate("gallery/$it") }
+    var newsTab by rememberSaveable { mutableIntStateOf(0) }
     val openAcademyLesson: (String) -> Unit = { nav.navigate("academy/lesson/$it") }
     val openAcademyStage: (String) -> Unit = { nav.navigate("academy/stage/$it") }
     val openCodexSection: (String) -> Unit = { nav.navigate("codex/$it") }
@@ -587,8 +588,6 @@ class MainActivity : ComponentActivity() {
         Triple("home", t("Home", "خانه"), R.drawable.ic_home),
         Triple("guides", t("Guides", "راهنماها"), R.drawable.ic_guides),
         Triple("news", t("News", "اخبار"), R.drawable.ic_news),
-        Triple("videos", t("Videos", "ویدیوها"), R.drawable.ic_film),
-        Triple("gallery", t("Gallery", "گالری"), R.drawable.ic_gallery),
         Triple("settings", t("Settings", "تنظیمات"), R.drawable.ic_settings)
     )
     val catalogTitle = when (route) {
@@ -634,8 +633,13 @@ class MainActivity : ComponentActivity() {
             ) {
                 composable("home") {
                     Home(ops, entries, catalog, contentVm, openOp, openEntry, openWeapon, openSet, openPiece, openNews, openVideo, openGallery) { r ->
-                        // Tab destinations must switch tabs, not stack on top of Home.
-                        if (tabs.any { it.first == r }) tab(r) else nav.navigate(r)
+                        when (r) {
+                            "news" -> { newsTab = 0; tab("news") }
+                            "videos" -> { newsTab = 1; tab("news") }
+                            "gallery" -> { newsTab = 2; tab("news") }
+                            // Tab destinations must switch tabs, not stack on top of Home.
+                            else -> if (tabs.any { it.first == r }) tab(r) else nav.navigate(r)
+                        }
                     }
                 }
                 composable("timeline") { Timeline() }
@@ -728,11 +732,11 @@ class MainActivity : ComponentActivity() {
                         else MissingEntryPane(R.drawable.ic_factory)
                     }
                 }
-                composable("news") { NewsScreen(contentVm, openNews) }
+                composable("news") {
+                    ContentHubScreen(contentVm, newsTab, { newsTab = it }, openNews, openVideo, openGallery)
+                }
                 composable("news/{id}") { b -> NewsDetailScreen(contentVm, b.arguments?.getString("id").orEmpty()) }
-                composable("videos") { VideosScreen(contentVm, openVideo) }
                 composable("videos/{id}") { b -> VideoDetailScreen(contentVm, b.arguments?.getString("id").orEmpty(), openVideo) }
-                composable("gallery") { GalleryScreen(contentVm, openGallery) }
                 composable("gallery/{id}") { b ->
                     GalleryViewerScreen(contentVm, b.arguments?.getString("id").orEmpty()) { nav.popBackStack(); Unit }
                 }
@@ -829,23 +833,29 @@ class MainActivity : ComponentActivity() {
         } else {
             item { HeroBanner() }
             item {
-                Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                Row(
+                    Modifier.fillMaxWidth().height(IntrinsicSize.Max),
+                    horizontalArrangement = Arrangement.spacedBy(10.dp)
+                ) {
                     QuickLinkCard(
                         t("Operators", "اپراتورها"),
                         if (fa) "${persianNumber(ops.size)} اپراتور" else "${ops.size} operators",
-                        R.drawable.ic_operators, Modifier.weight(1f)
+                        R.drawable.ic_operators, Modifier.weight(1f).fillMaxHeight()
                     ) { go("list") }
                     QuickLinkCard(
                         t("Weapons & gear", "سلاح و تجهیزات"),
                         if (fa) "${persianNumber(catalog?.weapons?.size ?: 0)} سلاح" else "${catalog?.weapons?.size ?: 0} weapons",
-                        R.drawable.ic_weapons, Modifier.weight(1f)
+                        R.drawable.ic_weapons, Modifier.weight(1f).fillMaxHeight()
                     ) { go("weapons") }
                 }
             }
             item {
-                Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                    QuickLinkCard(t("Materials", "متریال‌ها"), t("Calculator", "محاسبه‌گر"), R.drawable.ic_package, Modifier.weight(1f)) { go("calc") }
-                    QuickLinkCard(t("Timeline", "خط زمانی"), t("Events", "رویدادها"), R.drawable.ic_clock, Modifier.weight(1f)) { go("timeline") }
+                Row(
+                    Modifier.fillMaxWidth().height(IntrinsicSize.Max),
+                    horizontalArrangement = Arrangement.spacedBy(10.dp)
+                ) {
+                    QuickLinkCard(t("Materials", "متریال‌ها"), t("Calculator", "محاسبه‌گر"), R.drawable.ic_package, Modifier.weight(1f).fillMaxHeight()) { go("calc") }
+                    QuickLinkCard(t("Timeline", "خط زمانی"), t("Events", "رویدادها"), R.drawable.ic_clock, Modifier.weight(1f).fillMaxHeight()) { go("timeline") }
                 }
             }
             val top = ops.filter { it.rarity == 6 }

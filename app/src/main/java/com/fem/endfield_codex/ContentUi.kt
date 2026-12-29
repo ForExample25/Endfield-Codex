@@ -20,6 +20,7 @@ import androidx.compose.foundation.text.selection.SelectionContainer
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.saveable.rememberSaveableStateHolder
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -552,6 +553,51 @@ fun NewsScreen(vm: ContentViewModel, openNews: (String) -> Unit) {
     }
 }
 
+// ------------------------------------------------------------------ Content hub (News / Videos / Gallery)
+
+/**
+ * Single content hub opened from the News bottom-navigation tab. The former
+ * standalone Videos and Gallery tabs now live as sub-tabs inside this section.
+ */
+@Composable
+fun ContentHubScreen(
+    vm: ContentViewModel,
+    selectedTab: Int,
+    onSelectTab: (Int) -> Unit,
+    openNews: (String) -> Unit,
+    openVideo: (String) -> Unit,
+    openGallery: (String) -> Unit
+) {
+    Column(Modifier.fillMaxSize()) {
+        val stateHolder = rememberSaveableStateHolder()
+        Box(
+            Modifier.fillMaxWidth()
+                .background(MaterialTheme.colorScheme.surface)
+                .padding(horizontal = 16.dp, vertical = 10.dp)
+        ) {
+            Segmented(
+                options = listOf(
+                    t("News", "اخبار"),
+                    t("Videos", "ویدیوها"),
+                    t("Gallery", "گالری")
+                ),
+                selected = selectedTab.coerceIn(0, 2),
+                onPick = onSelectTab
+            )
+        }
+        HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
+        Box(Modifier.fillMaxWidth().weight(1f)) {
+            stateHolder.SaveableStateProvider(selectedTab.coerceIn(0, 2)) {
+                when (selectedTab) {
+                    1 -> VideosScreen(vm, openVideo)
+                    2 -> GalleryScreen(vm, openGallery)
+                    else -> NewsScreen(vm, openNews)
+                }
+            }
+        }
+    }
+}
+
 @Composable
 private fun ArticleTextBlock(block: BodyBlock.Text) {
     if (block.heading) {
@@ -808,7 +854,7 @@ private fun UpdateVideoCard(label: String, v: VideoEntity, onOpen: () -> Unit, m
             }
             Column(Modifier.padding(10.dp), verticalArrangement = Arrangement.spacedBy(3.dp)) {
                 Text(label, style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.primary, fontWeight = FontWeight.Bold, maxLines = 1)
-                Text(v.title, style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold, maxLines = 2, overflow = TextOverflow.Ellipsis)
+                Text(v.title, style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold, minLines = 2, maxLines = 2, overflow = TextOverflow.Ellipsis)
                 Text(
                     formatContentDate(v.publishedAt, Fa.current),
                     style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant, maxLines = 1
@@ -889,10 +935,23 @@ fun LatestUpdatesSection(
             }
         }
         if (latestVideo != null) {
-            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                UpdateVideoCard(t("LATEST VIDEO", "آخرین ویدیو"), latestVideo, { openVideo(latestVideo.id) }, Modifier.weight(1f))
+            Row(
+                Modifier.fillMaxWidth().height(IntrinsicSize.Max),
+                horizontalArrangement = Arrangement.spacedBy(10.dp)
+            ) {
+                UpdateVideoCard(
+                    t("LATEST VIDEO", "آخرین ویدیو"),
+                    latestVideo,
+                    { openVideo(latestVideo.id) },
+                    Modifier.weight(1f).fillMaxHeight()
+                )
                 if (latestTrailer != null) {
-                    UpdateVideoCard(t("LATEST TRAILER", "آخرین تریلر"), latestTrailer, { openVideo(latestTrailer.id) }, Modifier.weight(1f))
+                    UpdateVideoCard(
+                        t("LATEST TRAILER", "آخرین تریلر"),
+                        latestTrailer,
+                        { openVideo(latestTrailer.id) },
+                        Modifier.weight(1f).fillMaxHeight()
+                    )
                 }
             }
         }
@@ -984,7 +1043,7 @@ private fun LatestImageTile(g: GalleryEntity, onOpen: () -> Unit) {
 fun QuickLinkCard(title: String, subtitle: String, icon: Int, modifier: Modifier = Modifier, onClick: () -> Unit) {
     Panel(modifier, onClick = onClick) {
         Row(
-            Modifier.fillMaxWidth().padding(14.dp),
+            Modifier.fillMaxWidth().fillMaxHeight().padding(14.dp),
             verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.spacedBy(10.dp)
         ) {

@@ -647,7 +647,7 @@ private fun AchievementBadge(achievement: Achievement, unlocked: Boolean) {
     val fa = Fa.current
     val tint = if (unlocked) AcademyGreen else MaterialTheme.colorScheme.onSurfaceVariant
     Panel(Modifier.width(208.dp)) {
-        Column(Modifier.padding(12.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+        Column(Modifier.fillMaxWidth().padding(12.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 Box(
                     Modifier.size(34.dp).background(tint.copy(alpha = 0.14f), CutSmall),
@@ -657,8 +657,10 @@ private fun AchievementBadge(achievement: Achievement, unlocked: Boolean) {
                 }
                 Text(
                     achievement.title.t(fa),
+                    Modifier.weight(1f),
                     style = MaterialTheme.typography.titleSmall,
                     fontWeight = FontWeight.Bold,
+                    minLines = 2,
                     maxLines = 2,
                     overflow = TextOverflow.Ellipsis
                 )
@@ -667,7 +669,8 @@ private fun AchievementBadge(achievement: Achievement, unlocked: Boolean) {
                 achievement.desc.t(fa),
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
-                maxLines = 3,
+                minLines = 2,
+                maxLines = 2,
                 overflow = TextOverflow.Ellipsis
             )
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(4.dp)) {

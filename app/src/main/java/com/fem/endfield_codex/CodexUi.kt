@@ -263,18 +263,21 @@ fun LazyListScope.codexHubItems(
     }
     item("codex-tools-title") { SectionTitle(t("Companion tools", "ابزارهای همراه")) }
     item("codex-tools") {
-        Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+        Row(
+            Modifier.fillMaxWidth().height(IntrinsicSize.Max),
+            horizontalArrangement = Arrangement.spacedBy(10.dp)
+        ) {
             QuickLinkCard(
                 t("Material calculator", "ماشین‌حساب متریال"),
                 t("Promotion totals", "مجموع ارتقا"),
                 R.drawable.ic_layers,
-                Modifier.weight(1f)
+                Modifier.weight(1f).fillMaxHeight()
             ) { onOpenRoute("calc") }
             QuickLinkCard(
                 t("Weapons & gear", "سلاح‌ها و تجهیزات"),
                 t("Stats & sets", "آمار و ست‌ها"),
                 R.drawable.ic_weapons,
-                Modifier.weight(1f)
+                Modifier.weight(1f).fillMaxHeight()
             ) { onOpenRoute("weapons") }
         }
     }

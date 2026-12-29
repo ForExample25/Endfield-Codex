@@ -14,9 +14,9 @@ behaviour, security, test coverage and current limitations.
 
 | Area | Entry point | Notes |
 | --- | --- | --- |
-| News Center | Bottom nav **News** | Official website news, notices and events; search, category/source filters, Favorites, Read later, incremental loading, "Load older bulletins" paging, refresh + last-sync status, full in-app reader with images and original-source link |
-| Video Center | Bottom nav **Videos** | Official website video library + official YouTube channel Atom feeds (+ optional YouTube Data API v3 through a secure proxy); search, category/source filters, Favorites, sorting newest-first, incremental loading; in-app playback |
-| Media Gallery | Bottom nav **Gallery** | 2-column adaptive grid of official operator artwork, trailer key visuals and bulletin images; search, category/source filters; full-screen pager with pinch/double-tap zoom, pan, previous/next, save-to-Pictures, share link, source info |
+| News Center | Bottom nav **News** → **News** sub-tab | Official website news, notices and events; search, category/source filters, Favorites, Read later, incremental loading, "Load older bulletins" paging, refresh + last-sync status, full in-app reader with images and original-source link |
+| Video Center | Bottom nav **News** → **Videos** sub-tab | Official website video library + official YouTube channel Atom feeds (+ optional YouTube Data API v3 through a secure proxy); search, category/source filters, Favorites, sorting newest-first, incremental loading; in-app playback |
+| Media Gallery | Bottom nav **News** → **Gallery** sub-tab | 2-column adaptive grid of official operator artwork, trailer key visuals and bulletin images; search, category/source filters; full-screen pager with pinch/double-tap zoom, pan, previous/next, save-to-Pictures, share link, source info |
 | Home → Latest Updates | Home | Latest news, latest video, latest official trailer and newest images from the local cache |
 | Settings → Content Sources | Settings | Per-source enable/disable, status, item counts, last sync, Test connection, automatic update interval, secure proxy URL |
 | Background sync | WorkManager | `ContentSyncWorker` + `SyncScheduler`, network-constrained, interval 1/3/6/12/24 h or Manual only |
