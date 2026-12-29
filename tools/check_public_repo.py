@@ -3,7 +3,8 @@
 
 Checks:
   * no tracked APK/AAB, keystore, local.properties, local-config, build output
-  * only the intentional launcher PNGs and 13 OFL font files are tracked media
+  * tracked media is limited to launcher PNGs, 13 OFL fonts and documentation
+    images under docs/assets/ (hero banner + UI screenshots)
   * app/src/main/assets contains no game images/videos or media directories
   * tracked content/data JSON stays sanitized (not_bundled statuses, empty
     optional media URLs, sanitized academy_assets policy/licenses)
@@ -28,8 +29,12 @@ MEDIA_EXT = {
 ALLOWED_MEDIA_RE = (
     re.compile(r"^app/src/main/res/mipmap-[a-z0-9-]+/ic_launcher(_foreground|_round)?\.png$"),
     re.compile(r"^app/src/main/res/font/[a-z0-9_]+\.ttf$"),
+    re.compile(r"^docs/assets/hero-banner\.webp$"),
+    re.compile(r"^docs/assets/screenshots/[a-z0-9-]+\.webp$"),
 )
-ALLOWED_MEDIA_COUNT = 15 + 13  # 5 densities x 3 launcher icons + 13 OFL fonts
+ALLOWED_APP_MEDIA_COUNT = 15 + 13  # 5 densities x 3 launcher icons + 13 OFL fonts
+ALLOWED_DOC_MEDIA_COUNT = 15  # 1 hero banner + 14 UI screenshots
+ALLOWED_MEDIA_COUNT = ALLOWED_APP_MEDIA_COUNT + ALLOWED_DOC_MEDIA_COUNT
 FORBIDDEN_PREFIXES = (
     "release/",
     "dist/",
@@ -85,7 +90,8 @@ def main() -> int:
     if len(media) != ALLOWED_MEDIA_COUNT:
         errors.append(
             f"tracked media allowlist count mismatch: {len(media)} found, "
-            f"expected {ALLOWED_MEDIA_COUNT} (launcher PNGs + OFL TTF fonts)"
+            f"expected {ALLOWED_MEDIA_COUNT} (launcher PNGs + OFL TTF fonts + "
+            f"documentation images)"
         )
 
     # No media or game asset directories in the source asset tree.
@@ -165,7 +171,7 @@ def main() -> int:
 
     print("Public repository check: OK")
     print(f"  tracked files: {len(tracked)}")
-    print(f"  tracked media allowlist: {len(media)} files (15 launcher PNGs + 13 OFL fonts)")
+    print(f"  tracked media allowlist: {len(media)} files (15 launcher PNGs + 13 OFL fonts + 15 docs images)")
     print("  source app/src/main/assets: no game media")
     print("  tracked content/data: sanitized (not_bundled, empty optional media URLs)")
     print("  secrets/release outputs: ignored and untracked")
